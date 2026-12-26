@@ -8,7 +8,7 @@ Study on the website: [vyzkum.kobliha.dev/en/studies/ship-map/](https://vyzkum.k
 
 As on the website:
 
-> Because of it, the European energy model PyPSA-Eur rules out in advance about 40% of the sea that would otherwise be considered for wind turbines. At the same threshold, real traffic would rule out almost nothing. At roughly today’s electricity consumption, though, correcting the map hardly changes the model’s result; we are still calculating higher consumption.
+> Because of the faulty map, the European energy model PyPSA-Eur rules out in advance about 40% of the sea that would otherwise be considered for wind turbines. At the same threshold, real traffic would rule out almost nothing. At roughly today’s electricity consumption, though, correcting the map hardly changes the model’s result; we are still running the model with higher consumption.
 
 | Needed | Result | Gap |
 |---|---|---|
@@ -18,7 +18,7 @@ That the map is faulty is certain even without the line. The line belongs to a d
 
 ### What does not follow from this
 
-- That the excluded sea is free for wind turbines. They do have to keep clear of ships, only according to a correct map.
+- That the excluded sea is free for wind turbines. They do have to keep clear of ships, but on the basis of a correct map.
 - That the error changes electricity bills. The modelled price is not a household price; it leaves out taxes, distribution and suppliers.
 - That the map does not matter. We tested only electricity on its own and roughly today’s consumption. With heating, transport and hydrogen production, more sea may be needed.
 - That the map is fine. It should be corrected either way.
@@ -75,7 +75,7 @@ Columns in `vysledky/evropa.csv`: `zeme` country, `posuzovane_more_km2` assessed
 | Source | Licence and terms |
 |---|---|
 | [Global Shipping Traffic Density](https://datacatalog.worldbank.org/search/dataset/0037580/global-shipping-traffic-density), combined layer from [Zenodo 16894236](https://zenodo.org/records/16894236) | World Bank and IMF, CC BY 4.0 |
-| same source, oil layer *Ship Density - Oil and Gas* | World Bank and IMF, CC BY 4.0; downloaded by hand |
+| same source, oil and gas layer *Ship Density - Oil and Gas* | World Bank and IMF, CC BY 4.0; downloaded by hand |
 | [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities), annual vessel density 2017–2020 | CC BY 4.0 |
 | Marine Regions v12, maritime boundaries ([PyPSA archive](https://data.pypsa.org/workflows/eur)) | CC BY 4.0 |
 | Natura 2000 (same source) | EEA, CC BY 4.0 |
@@ -89,7 +89,7 @@ Downloaded: 25 December 2026. The data are not distributed here and the licence 
 Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
-# first download the oil layer by hand to data/ShipDensity_OilGas.zip
+# first download the oil and gas layer by hand to data/ShipDensity_OilGas.zip
 ./stahni.sh                                   # about 1.3 GB
 uv run pytest -q                              # artificial maps, about a minute, needs no data
 uv run python zkouska.py dopad --povolit-dopad
@@ -110,4 +110,4 @@ A quick demonstration of the fault, for Denmark only, is in [`ukazka/`](ukazka/R
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** The numbers agree, but formally the recalculation did not pass in full. Denmark and Greece were calculated from start to finish by a different program, and the difference is at most 0.013%. All 25 countries went through a coarser calculation from points, and the share of excluded sea does not differ by more than 0.49 points in any of them. But the rule also required the sea area to agree to within 1% in every country. Bulgaria and Bosnia narrowly missed that, so the verdict is “does not agree”. The experiment with the electricity model has no independent recalculation yet.
 - **Critic:** Verdict: stands after changes to the text. The changes have been made. For the experiment with the electricity model it has so far assessed only the plan, not the result.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

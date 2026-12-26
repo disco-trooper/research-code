@@ -22,7 +22,7 @@ The first condition was not a number but a document: a list of the stations wher
 |---|---|---|
 | A list of measured stations with the date of the change | not found | failed |
 | The limit has a documented effect on money | not formally assessed, documented from 2023 | could not be judged |
-| Precision of times, completeness, false tests | not carried out | could not be judged |
+| Precision of times, completeness, placebo tests | not carried out | could not be judged |
 
 ### What does not follow from this
 
@@ -41,7 +41,7 @@ This is a summary in English. The binding version is the Czech original, [PLAN.m
 
 - **Question.** In Belgium a train is late from 6:00 minutes of delay. Are there more arrivals just under 6:00 than a smooth distribution would give, and only where punctuality is measured?
 - **Measure.** δ is the jump at 6:00 for measured arrivals minus the jump for unmeasured arrivals at the same station, on a logarithmic scale. Two-sided 5% test; “no jump” means a 90% interval entirely within ±2%.
-- **Conclusion.** p ≤ 0.05 and the interval not entirely within ±2%: a jump exists. p ≤ 0.05 and entirely within: it exists but is negligible. p > 0.05 and entirely within: no jump. Otherwise: undecided.
+- **Conclusion.** p ≤ 0.05 and the interval not entirely within ±2%: a jump exists. p ≤ 0.05 and entirely within: it exists but is negligible. p > 0.05 and entirely within: no jump. Otherwise: inconclusive.
 - **Limits for the pilot.** Seven conditions, P1 to P7, ordered from the cheapest. The first requires a list of the measured stations with the date of every change, taken from documents of Infrabel, SNCB or the state, for a period of at least 6 years.
 - **Rule.** “Not found” counts as not met. After the first condition not met the pilot ends, and the data for further steps are not downloaded.
 
@@ -81,4 +81,4 @@ There is nothing to run.
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the data were opened.
 - **Critic:** The proposal was assessed before the pilot, but the assessment is not saved separately in the study folder.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

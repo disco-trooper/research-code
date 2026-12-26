@@ -100,4 +100,4 @@ The full run will not start a second time, because the result already exists. To
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** A second program did not recalculate the result; the plan required that only for a finding. The code passed a trial with random numbers.
 - **Critic:** Verdict before the run: run after changes. The four necessary changes are in the plan.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

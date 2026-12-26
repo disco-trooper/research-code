@@ -45,7 +45,7 @@ This is a summary in English. The binding version is the Czech original, [PLAN.m
 
 - **Question.** For how many people from the Baltic region does the German national catalogue (GND) hold a date of birth in the old calendar without admitting it?
 - **Measure.** H is the share of “silent” records (one date, no note on the calendar) in which the GND date equals the old-calendar date from the BBLD dictionary. 95% Wilson interval.
-- **Conclusion.** Interval entirely above 5%: many. Entirely below 5%: few, the data can be used with that caveat. Otherwise: undecided.
+- **Conclusion.** Interval entirely above 5%: many. Entirely below 5%: few, the data can be used with that caveat. Otherwise: inconclusive.
 - **Limits for the pilot.** Twelve rules, P1 to P12. Among others: at least 300 silent records expected in the full run, a GND record obtained for at least 95% of people, the shift not matching the century for at most 5% of pairs in the dictionary (with at least 40 pairs), and at most 2 of 30 people for whom the dictionary and the EEVA database disagree by 10 to 13 days.
 - **Rule.** Continue only if all are met. For the main group the pilot never says whether a date is old or new.
 
@@ -103,4 +103,4 @@ The downloading has pauses and takes hours. Please do not shorten them.
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the main calculation.
 - **Critic:** The proposal was assessed before the pilot, but the assessment is not saved separately in the study folder.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

@@ -48,9 +48,9 @@ This is a summary in English. The binding version is the Czech original, [PLAN.m
 
 - **Question.** Of the US landfills that in 2011 reported closure in 2012–2021, how many stopped accepting waste no later than one year after the reported year? Before that: what does the reported year mean?
 - **Measure.** The share of such landfills with a 95% interval widened for landfills that share an owner. A landfill counts as stopped if in the second year after the date it took in at most 1% of its 2011 tonnes, or if an earlier report marked it as closed and later tonnes do not contradict that.
-- **Conclusion.** Interval entirely above 75%: the year usually comes true. Entirely below 50%: it mostly does not. Otherwise: in between, or undecided. It must hold with all unknown landfills counted as closed and again as open.
+- **Conclusion.** Interval entirely above 75%: the year usually comes true. Entirely below 50%: it mostly does not. Otherwise: in between, or inconclusive. It must hold with all unknown landfills counted as closed and again as open.
 - **Limits for the pilot.** Eight rules, P1 to P8. Among others: meaning of the year determined for at least 14 of 20 landfills and one meaning prevailing in at least 70%, status unknown for at most 10%, tonnes checked against state records for at least 25 of 40, tonnes missing for at most 5% of open landfills, smallest detectable difference at most 15 points, and an independent state record for at least 15 of 20.
-- **Rule.** Continue only if all rules pass.
+- **Rule.** Continue only if all rules pass. If the year mostly means that permitted or built space is full, the question of the full run changes to how often that means closure.
 
 ## What is in the folder
 
@@ -103,4 +103,4 @@ Python 3.12 is enough, with no other libraries.
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the main calculation.
 - **Critic:** The assessment of the proposal led to a stricter check of the tonnes; it is not saved separately in the study folder.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

@@ -45,7 +45,7 @@ This is a summary in English. The binding version is the Czech original, [PLAN.m
 - **Question.** Have roughly 800,000 km of grassy field boundaries disappeared since the fifties, as the state environmental policy says, or rather 49,000 km, as is cited from a book of 1990?
 - **Measure.** The length of grassy or overgrown strips between two fields that are on the old photograph and not on today’s. A mere edge between two fields does not count. The main calculation was to use 600 new squares, corrected for the measured errors, with a 95% interval; a figure would be rejected if it lay outside the interval.
 - **Limits for the pilot.** Stop if fewer than 70% of artificial boundaries 2 m wide are found, fewer than 60% of real surviving ones are found, more than 10% of mere field edges are marked as boundaries, or the lengths from two markings differ by more than 40%. If the two figures count different things, reword the question and have it approved again.
-- **Rule.** Any one of these is enough to stop. No estimate for the whole of Czechia is calculated during the pilot.
+- **Rule.** Any one of the four measured limits is enough to stop. No estimate for the whole of Czechia is calculated during the pilot.
 - **Marking.** `PRAVIDLA.md` holds the rules for marking the photographs, also in Czech.
 
 ## What is in the folder
@@ -102,4 +102,4 @@ LPIS is downloaded by hand to `data/evp_*/`.
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the main calculation.
 - **Critic:** No separate assessment is saved in the study folder.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

@@ -36,7 +36,7 @@ The five most important of eight. The remaining three passed, two of them narrow
 
 ### Limitations
 
-- Emissions are in the same report for only 5.4% of the technical parts, so the yardstick rests on a small piece of the data.
+- Only 5.4% of the roadworthiness inspections have the emissions measurement in the same report, so the yardstick rests on a small piece of the data.
 - The test with the future car is weak; its error is 0.77 points.
 
 ## The plan in brief
@@ -45,7 +45,7 @@ This is a summary in English. The binding version is the Czech original, [PLAN.m
 
 - **Question.** Does an inspector find a defect more or less often when the previous car they inspected themselves had a defect, and is this effect different from the “effect” of a car that a colleague at the same station finished just before?
 - **Measure.** δ is the effect of the inspector’s own previous car minus the effect of the colleague’s previous car, in percentage points. The predecessor’s actual result is replaced by a risk set in advance from the car’s age, mileage and fuel. Two-sided 5% test; the smallest effect of interest is ±0.5 points.
-- **Conclusion.** p ≤ 0.05 and the 90% interval not entirely within ±0.5: the previous car changes the finding. p ≤ 0.05 and entirely within: an effect exists but is negligible. p > 0.05 and entirely within: the effect is negligible. Otherwise: undecided.
+- **Conclusion.** p ≤ 0.05 and the 90% interval not entirely within ±0.5: the previous car changes the finding. p ≤ 0.05 and entirely within: an effect exists but is negligible. p > 0.05 and entirely within: the effect is negligible. Otherwise: inconclusive.
 - **Limits for the pilot.** Eight conditions, P1 to P8. Among others: key fields missing for at most 5% of records, order according to the emissions measurement agreeing for at least 90% of neighbouring pairs, at least 80% of inspector numbers returning the next year, expected error of δ at most 0.17 points, and a test with the *next* car giving p ≥ 0.05 (0.01 to 0.05 means rework, below 0.01 stop).
 - **Rule.** Continue only if all are met; the worst result decides. The pilot never links the assessed car’s defects with the car before it.
 
@@ -98,4 +98,4 @@ $K kod/hlavni.py --umela
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the main calculation.
 - **Critic:** The proposal was assessed before the pilot, but the assessment is not saved separately in the study folder.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

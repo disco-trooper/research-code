@@ -47,9 +47,10 @@ This is a summary in English. The binding version is the Czech original, [PLAN.m
 
 - **Question.** Did Robert FitzRoy determine the wind direction at 8 o’clock the next morning better than a simple rule?
 - **Measure.** δ is FitzRoy’s share of hits minus the share of a rival that combines “tomorrow as today” with the usual wind for the month, always with an equally wide sector.
-- **Conclusion.** A 95% interval without zero means better or worse, and “slightly” if the whole 90% interval stays within 5 points. If it includes zero: “practically the same” when the whole 90% interval is within ±5 points, otherwise undecided. Safeguards for corrected fields and air pressure can turn the conclusion into undecided.
+- **Conclusion.** A 95% interval without zero means better or worse, and “slightly” if the whole 90% interval stays within 5 points. If it includes zero: “practically the same” when the whole 90% interval is within ±5 points, otherwise inconclusive. Safeguards for corrected fields and air pressure can make the result inconclusive.
 - **Limits on artificial weather.** Reversed directions within 0.5 points, a forecaster who knows only the usual wind within ±1 point, smallest detectable difference up to 6 points, bias up to 1 point and coverage of 92–98%.
 - **Rule.** An error in the code may be corrected once. If a limit fails after that: stop. The supplement of 25 December 2026 records the single permitted correction before it was run.
+- **Full run.** The plan also sets six limits, L1 to L6, for the full run, which never took place.
 - **Earlier versions.** The first pilot ended because two transcriptions agreed on only 43% of forecasts. The second met all eleven of its limits. The third plan followed the critic’s assessment and added the condition that then failed.
 
 ## What is in the folder
@@ -103,4 +104,4 @@ The sheets are downloaded by hand in a browser, month by month, to `data/`. The 
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the main calculation.
 - **Critic:** Verdict: run after corrections. The corrections have been made, but one of the new conditions was not met.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

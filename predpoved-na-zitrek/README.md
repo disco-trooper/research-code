@@ -12,7 +12,7 @@ As on the website:
 
 | Needed | Result | Gap |
 |---|---|---|
-| at least 3 points, range above zero | +1.2 points, possibly −0.7 to +3.0 | undecided |
+| at least 3 points, range above zero | +1.2 points, possibly −0.7 to +3.0 | inconclusive |
 
 We decided in advance that an improvement meant at least 3 points, with the whole range above zero. The result was +1.2 points with a range of −0.7 to +3.0. The points say by how many per cent the bureau’s error was smaller than that of a simple rule.
 
@@ -33,7 +33,7 @@ This is a summary in English. The binding version is the Czech original, [PLAN-2
 
 - **Question.** Was the Washington bureau better at forecasting the next day’s rain in eight areas of the eastern US in 1926–1941 than in 1896–1910?
 - **Measure.** By how many per cent the forecast would reduce the squared error of a simple rule that knows the month and yesterday’s rain, if both periods announced rain equally often. The main number is the difference between the periods, in points. A check uses only “rain yes or no”.
-- **Conclusion** (tightened by the addendum before the full reading). Main number and check differ by more than 3 points: undecided. 95% interval above zero, estimate at least 3 points and the check’s 90% interval entirely above zero: improved. 90% intervals of both the main number and the check entirely within ±3 points: practically no change. The mirror image of “improved”: got worse. Otherwise: undecided.
+- **Conclusion** (tightened by the addendum before the full reading). Main number and check differ by more than 3 points: inconclusive. 95% interval above zero, estimate at least 3 points and the check’s 90% interval entirely above zero: improved. 90% intervals of both the main number and the check entirely within ±3 points: practically no change. The mirror image of “improved”: got worse. Otherwise: inconclusive.
 - **Limits.** At least 90% of sheets usable in each period, program and model agreeing on yes or no in at least 95%, at most 3% errors in the third reading of check entries, forecasts swapped between years giving at most 1 point, and a human finding blind at most 3 errors in 100 entries.
 - **Not met as written.** No human made that last check. After the result was known, it was replaced by two language models; the addendum admits this change.
 - **First plan.** It was stopped because a mere change of wording shifted its measure by 1.9 to 2.2 points. The second plan said there would be no third.
@@ -60,7 +60,7 @@ Programs and result files keep their Czech names. The main ones:
 
 `PRAVIDLA-CTENI` reading rules, `POKYN-CTENAR` instructions for the reader, `ostry` full run, `meritko` measure, `priprava` preparation, `davky` batches, `cteni` reading, `clovek` human, `stanice` stations, `umela` artificial forecasts, `sila` statistical power, `meze` limits, `losovani` random draw, `poradi` order.
 
-Columns in `vysledky/cteni-ostre.csv.gz`: `obdobi` period (1 is 1896–1910, 2 is 1926–1941), `den` day, `oblast` area, `program` first reading, `druhe`, `treti` and `konecne` second, third and final reading, `kontrolni` check entry. In `vysledky/VYSLEDEK-2.json`: `rozdil` difference, `chyba` error, `kontrola_ano_ne` yes-or-no check, `zaver` conclusion, `nerozhodnuto` undecided, `stav` status (preliminary until a human meets limit O5).
+Columns in `vysledky/cteni-ostre.csv.gz`: `obdobi` period (1 is 1896–1910, 2 is 1926–1941), `den` day, `oblast` area, `program` first reading, `druhe`, `treti` and `konecne` second, third and final reading, `kontrolni` check entry. In `vysledky/VYSLEDEK-2.json`: `rozdil` difference, `chyba` error, `kontrola_ano_ne` yes-or-no check, `zaver` conclusion, `nerozhodnuto` inconclusive, `stav` status (preliminary until a human meets limit O5).
 
 ## Data
 

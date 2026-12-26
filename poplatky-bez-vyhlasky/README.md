@@ -97,4 +97,4 @@ Order of the other programs: `vzorek.py`, `sbirka.py`, `weby.py`, `skeny.py`, `a
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the main calculation.
 - **Critic:** The proposal was assessed before the pilot, but the assessment is not saved separately in the study folder.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

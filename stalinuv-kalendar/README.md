@@ -101,4 +101,4 @@ With the same data the calculation gives the same file. NOAA keeps correcting it
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** Before the run, the critic recalculated the pilot with its own program: the error, the inserted difference and the false alarms. The final result itself has not been recalculated by a second program; the plan required that only for a finding.
 - **Critic:** Verdict before the run: run after changes. All six changes are in the plan.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

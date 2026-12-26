@@ -96,4 +96,4 @@ The program skips finished steps in `vysledky/ostry/`. To calculate again, delet
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** Agrees. An AI in a separate run wrote a program from the plan alone and got the same number, interval 0.41 to 0.85.
 - **Critic:** Also an AI, in another separate run. Verdict: stands after changes to the text. The opening answer is a sentence from the assessment.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

@@ -46,8 +46,8 @@ The most important of them. All the others passed.
 This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md) and [zkouska-1/PLAN.md](zkouska-1/PLAN.md). They stay in Czech word for word, because they are the evidence of what was decided in advance.
 
 - **Question.** When the signed authors of the US Drought Monitor take over from one another, does the map shift systematically according to who takes over and who leaves, by more than the weather and the previous map would explain?
-- **Measure.** The jump at each change of author: the actual minus the predicted weekly change of the drought index DSCI in nine regions. The real rota is compared with 9,999 shuffled ones, one-sided at 5%. The size is given by τ, the standard deviation of the lean between authors; the smallest τ of interest is 2 points.
-- **Conclusion.** Main test and the confirmation from even and odd years both p ≤ 0.05: the signed author matters. Main test only: a hint without confirmation. Main test above 0.05: differences are small at most if the upper bound of τ is below 2 points, otherwise undecided.
+- **Measure.** The jump at each change of author: the actual minus the predicted weekly change of the drought index DSCI in nine regions. The real rota is compared with 9,999 shuffled ones, one-sided at 5%. The size is given by τ, how much authors’ leanings vary from one to another (standard deviation); the smallest τ of interest is 2 points.
+- **Conclusion.** Main test and the confirmation from even and odd years both p ≤ 0.05: the signed author matters. Main test only: a hint without confirmation. Main test above 0.05: differences are small at most if the upper bound of τ is below 2 points, otherwise inconclusive.
 - **Limits for the pilot.** Among others: at most 1 mismatch in 60 signatures read, author unknown in at most 5% of weeks, at least 300 changes of author, at least 8 authors with 40 or more shifts, false findings at most 8%, detectable τ at most 2 points. Any condition not met means stop.
 - **Second attempt.** The first plan was stopped because the first name in the summary matched the signature in only 53 of 100 weeks. The second plan did not relax any limit and said in advance that failing the limit on authors again would end the study.
 
@@ -68,7 +68,7 @@ Programs and result files keep their Czech names. The main ones:
 
 `zkouska` pilot, `hlavni` main, `stahni` download, `testy` tests, `podpisy` signatures, `pocasi` weather, `jmena` names.
 
-Fields in `vysledky/zkouska-2.json`: `a_cteni_z_obrazu` reading from the image, `b_uplnost` completeness, `autor_neznamy` author unknown, `autoru_s_40_sluzbami` authors with 40 shifts, `c_rozpis_a_pocasi` rota and weather, `d_predpoved` prediction, `e_falesne_a_citlivost` false tests and sensitivity.
+Fields in `vysledky/zkouska-2.json`: `a_cteni_z_obrazu` reading from the image, `b_uplnost` completeness, `autor_neznamy` author unknown, `autoru_s_40_sluzbami` authors with 40 shifts, `c_rozpis_a_pocasi` rota and weather, `d_predpoved` prediction, `e_falesne_a_citlivost` placebo tests and sensitivity.
 
 ## Data
 
@@ -104,4 +104,4 @@ Requires `pdftotext`, `pdftoppm` and `tesseract`.
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the main calculation, so there is nothing to recalculate.
 - **Critic:** No separate assessment is saved in the study folder.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

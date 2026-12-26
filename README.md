@@ -31,7 +31,7 @@ The READMEs are in English. The plans, the code and its comments, and the names 
 
 ## Who did this
 
-AI models prepared the calculations, the checks, the critiques and the texts. “We” means one person and these programs. A human chooses the questions, approves each run and decides what gets published. For none of the studies do we have a record of a human having verified the calculation or the reading of the data. The studies have not been peer reviewed. How we work is described on [the website](https://vyzkum.kobliha.dev/en/how-we-work/).
+AI models prepared the calculations, the checks, the critiques and the texts. “We” means one person and these programs. A human chooses the questions, gives the go-ahead for runs and decides what gets published. For none of the studies do we have a record of a human having verified the calculation or the reading of the data. The studies have not been peer reviewed. How we work is described on [the website](https://vyzkum.kobliha.dev/en/how-we-work/).
 
 ## What to expect
 

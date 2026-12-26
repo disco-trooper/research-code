@@ -35,7 +35,7 @@ We asked: did the test feel harder to those who got harder questions? For it to 
 
 ### Limitations
 
-- For 16,403 pupils there is no record of performance in the introductory part, so they could not be classified. Most of them are from the Emirates.
+- For 16,403 pupils there is no record of performance in the introductory part, so they could not be classified. Most of them are from the United Arab Emirates.
 - We weighted the indicator equally for every pupil. With OECD weights the difference is even smaller, 0.026.
 
 ## The plan in brief
@@ -44,7 +44,7 @@ This is a summary in English. The binding version is the Czech original, [PLAN.m
 
 - **Question.** Do pupils who were given harder reading at random answer questions about their own reading ability differently from pupils with easier reading?
 - **Measure.** The difference in `SCREADCOMP` between the harder and the easier first branch within country × introductory part × performance group. Two-sided 5% test; a difference within ±0.02 SD would count as negligible. This was to be calculated only after the pilot.
-- **Limits for the pilot.** Stop if the shares of the draw differ from the rule by more than 2 points or the pupils’ background by more than 0.05 SD; if the difference in success rate is below 8 points; if the perceived difficulty differs by less than 0.05 SD; if missing questionnaires differ by more than 1 point; or if the error of the estimate is above 0.010 SD.
+- **Limits for the pilot.** Stop if the shares of the draw differ from the rule by more than 2 points or the pupils’ background by more than 0.05 SD; if the difference in success rate is below 8 points per hour of reading test; if the perceived difficulty differs by less than 0.05 SD; if missing questionnaires differ by more than 1 point; or if the error of the estimate is above 0.010 SD.
 - **Rule.** Any one of these is enough to stop. During the pilot the answers that mattered stayed hidden.
 
 ## What is in the folder
@@ -92,4 +92,4 @@ sh kod/spust.sh
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the main calculation.
 - **Critic:** No separate assessment is saved in the study folder.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.

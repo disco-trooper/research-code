@@ -12,17 +12,17 @@ As on the website:
 
 | Needed | Result | Gap |
 |---|---|---|
-| precision of at least ±1 point | ±1.3 points in the best case | error a third larger than allowed |
+| precision of ±1 point or better | ±1.3 points in the best case | error a third larger than allowed |
 
-The satellite’s error had to be limited to at least ±1 point. Even under the most favourable assumptions it would only be ±1.3 points, under cautious ones ±4.1. The dot shows the best case: 1 ÷ 1.3.
+The satellite’s error had to be pinned down to within ±1 point. Even under the most favourable assumptions we could only get to ±1.3 points, under cautious ones ±4.1. The dot shows the best case: 1 ÷ 1.3.
 
 ### Rules written in advance
 
-The plan had five reasons to stop. This one failed first; the other steps were not carried out.
+The plan had five reasons to stop. This was the first to apply; the other steps were not carried out.
 
 | Rule | Result | Verdict |
 |---|---|---|
-| There is an independent measurement that limits the error to at least ±1 point | ±1.3 | failed |
+| There is an independent measurement that pins the error down to within ±1 point | ±1.3 | failed |
 
 ### What does not follow from this
 
@@ -32,7 +32,7 @@ The plan had five reasons to stop. This one failed first; the other steps were n
 ### Limitations
 
 - The disagreement of 10% between the two satellites is an assumption, not a measurement.
-- We counted the surroundings 30–60 km from the burn scar, not the more distant band.
+- Our calculation covered the area 30–60 km from the burn scar, not the band further out.
 
 ## The plan in brief
 
@@ -40,7 +40,7 @@ This is a summary in English. The binding version is the Czech original, [PLAN.m
 
 - **Question.** In the four years after a large fire in Canadian forests, are there more or fewer clouds over the burn scar on summer afternoons than over the surrounding forest?
 - **Measure.** Burn scar minus surroundings, years +1 to +4 minus years −5 to −1, without the year of the fire. This was to be calculated only after the pilot.
-- **Limits for the pilot.** Stop if there are fewer than 60 fires or 30 independent clusters; if two assessments agree on fewer than 90% of points; if a manual check shows a satellite error whose 95% interval does not include zero; if no independent measurement limits the error to at least ±1 point; or if the noise allows only a change above 1 point to be detected.
+- **Limits for the pilot.** Stop if there are fewer than 60 fires or 30 independent clusters; if two assessments agree on fewer than 90% of points; if a manual check shows a satellite error whose 95% interval does not include zero; if no independent measurement pins the error down to within ±1 point; or if the noise allows only a change above 1 point to be detected.
 - **Rule.** Any one of these is enough to stop. The main conclusion could claim only a change larger than the verified error of the satellite.
 
 ## What is in the folder
@@ -89,4 +89,4 @@ uv run kod/prelety.py
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
 - **Independent recalculation:** None. The study ended before the main calculation.
 - **Critic:** The critic’s comment on checking the satellite is included in the plan; there is no separate assessment in the folder.
-- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
+- **What a human verified:** So far we have no record of a human having personally verified anything in this study.
