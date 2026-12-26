@@ -1,0 +1,13 @@
+# stažená data zůstávají jen na disku
+data/*
+**/data/*
+# výjimka: vlastní zmrazený seznam stanic, na který odkazuje plán
+!stalinuv-kalendar/data/seznam_stanic.csv
+!stalinuv-kalendar/data/seznam_stanic.zamek.json
+!stalinuv-kalendar/data/isd_stanice.txt
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+.env
+.env.*

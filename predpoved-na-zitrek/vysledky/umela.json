@@ -1,0 +1,65 @@
+{
+ "0 stejný slovník": {
+  "prumer": 0.2,
+  "zkresleni": 0.2,
+  "chyba_sum": 0.8,
+  "chyba_s_roky": 0.76,
+  "ano_ne": 0.21
+ },
+ "0 slovník 2. období": {
+  "prumer": 1.91,
+  "zkresleni": 1.91,
+  "chyba_sum": 0.77,
+  "chyba_s_roky": null,
+  "ano_ne": -0.55
+ },
+ "0 změna uprostřed": {
+  "prumer": 0.85,
+  "zkresleni": 0.85,
+  "chyba_sum": 0.83,
+  "chyba_s_roky": null,
+  "ano_ne": -0.4
+ },
+ "3 stejný slovník": {
+  "prumer": 3.25,
+  "zkresleni": 0.25,
+  "chyba_sum": 0.81,
+  "chyba_s_roky": 0.82,
+  "ano_ne": 3.01
+ },
+ "3 slovník 2. období": {
+  "prumer": 5.11,
+  "zkresleni": 2.11,
+  "chyba_sum": 0.8,
+  "chyba_s_roky": null,
+  "ano_ne": 1.99
+ },
+ "3 změna uprostřed": {
+  "prumer": 4.13,
+  "zkresleni": 1.13,
+  "chyba_sum": 0.84,
+  "chyba_s_roky": null,
+  "ano_ne": 2.36
+ },
+ "6 stejný slovník": {
+  "prumer": 6.2,
+  "zkresleni": 0.2,
+  "chyba_sum": 0.8,
+  "chyba_s_roky": 0.93,
+  "ano_ne": 5.68
+ },
+ "6 slovník 2. období": {
+  "prumer": 8.19,
+  "zkresleni": 2.19,
+  "chyba_sum": 0.82,
+  "chyba_s_roky": null,
+  "ano_ne": 4.44
+ },
+ "6 změna uprostřed": {
+  "prumer": 7.11,
+  "zkresleni": 1.11,
+  "chyba_sum": 0.73,
+  "chyba_s_roky": null,
+  "ano_ne": 4.9
+ }
+}

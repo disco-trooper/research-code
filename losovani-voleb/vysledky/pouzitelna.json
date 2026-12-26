@@ -1,0 +1,132 @@
+{
+ "radne": {
+  "roky": [
+   {
+    "rok": 2006,
+    "vlastni_urad": 639,
+    "alespon2": 637,
+    "zadny": 111,
+    "vice": 3,
+    "pouzitelna": 523
+   },
+   {
+    "rok": 2010,
+    "vlastni_urad": 637,
+    "alespon2": 637,
+    "zadny": 89,
+    "vice": 5,
+    "pouzitelna": 543
+   },
+   {
+    "rok": 2014,
+    "vlastni_urad": 636,
+    "alespon2": 633,
+    "zadny": 64,
+    "vice": 10,
+    "pouzitelna": 559
+   },
+   {
+    "rok": 2018,
+    "vlastni_urad": 634,
+    "alespon2": 629,
+    "zadny": 75,
+    "vice": 10,
+    "pouzitelna": 544
+   },
+   {
+    "rok": 2022,
+    "vlastni_urad": 632,
+    "alespon2": 626,
+    "zadny": 65,
+    "vice": 13,
+    "pouzitelna": 548
+   },
+   {
+    "rok": 2026,
+    "vlastni_urad": 484,
+    "alespon2": 481,
+    "zadny": 48,
+    "vice": 16,
+    "pouzitelna": 417
+   }
+  ],
+  "celkem": 3134,
+  "bez_znamych": 3127,
+  "ocekavani_nahody": 532.2860598999355,
+  "k_rozdeleni": {
+   "2": 67,
+   "3": 177,
+   "4": 317,
+   "5": 438,
+   "6": 516,
+   "7": 442,
+   "8": 376,
+   "9": 296,
+   "10": 179,
+   "11": 118,
+   "12": 86,
+   "13": 48,
+   "14": 30,
+   "15": 21,
+   "16": 3,
+   "17": 7,
+   "18": 2,
+   "22": 2,
+   "24": 1,
+   "31": 1
+  }
+ },
+ "vcetne_mimoradnych": {
+  "roky": [
+   {
+    "rok": 2006,
+    "vlastni_urad": 647,
+    "alespon2": 645,
+    "zadny": 113,
+    "vice": 3,
+    "pouzitelna": 529
+   },
+   {
+    "rok": 2010,
+    "vlastni_urad": 646,
+    "alespon2": 646,
+    "zadny": 90,
+    "vice": 5,
+    "pouzitelna": 551
+   },
+   {
+    "rok": 2014,
+    "vlastni_urad": 641,
+    "alespon2": 638,
+    "zadny": 64,
+    "vice": 10,
+    "pouzitelna": 564
+   },
+   {
+    "rok": 2018,
+    "vlastni_urad": 642,
+    "alespon2": 637,
+    "zadny": 77,
+    "vice": 10,
+    "pouzitelna": 550
+   },
+   {
+    "rok": 2022,
+    "vlastni_urad": 633,
+    "alespon2": 627,
+    "zadny": 65,
+    "vice": 13,
+    "pouzitelna": 549
+   },
+   {
+    "rok": 2026,
+    "vlastni_urad": 484,
+    "alespon2": 481,
+    "zadny": 48,
+    "vice": 16,
+    "pouzitelna": 417
+   }
+  ],
+  "celkem": 3160
+ }
+}

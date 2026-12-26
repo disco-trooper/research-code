@@ -1,0 +1,130 @@
+{
+ "stejný slovník": {
+  "hlavni": -0.24,
+  "ano_ne": -0.19,
+  "bez_vyhrady": -0.27,
+  "skupiny": -0.05,
+  "informace": -0.15,
+  "cetnost": 0.01
+ },
+ "víc opatrných slov (jako ve zkoušce)": {
+  "hlavni": 0.08,
+  "ano_ne": 0.15,
+  "bez_vyhrady": 0.02,
+  "skupiny": 2.08,
+  "informace": 2.01,
+  "cetnost": -2.58
+ },
+ "totéž, slabá předpověď": {
+  "hlavni": -0.14,
+  "ano_ne": -0.17,
+  "bez_vyhrady": -0.12,
+  "skupiny": 0.97,
+  "informace": 0.85,
+  "cetnost": -1.31
+ },
+ "totéž, silná předpověď": {
+  "hlavni": -0.21,
+  "ano_ne": -0.12,
+  "bez_vyhrady": -0.26,
+  "skupiny": 2.14,
+  "informace": 2.51,
+  "cetnost": -4.74
+ },
+ "opačně: slov ubude": {
+  "hlavni": -0.01,
+  "ano_ne": 0.1,
+  "bez_vyhrady": -0.05,
+  "skupiny": -1.58,
+  "informace": -1.78,
+  "cetnost": 3.05
+ },
+ "změna uprostřed období": {
+  "hlavni": -0.13,
+  "ano_ne": -0.3,
+  "bez_vyhrady": -0.05,
+  "skupiny": 1.1,
+  "informace": 0.98,
+  "cetnost": -1.43
+ },
+ "jen v teplé půlce roku": {
+  "hlavni": -0.1,
+  "ano_ne": 0.05,
+  "bez_vyhrady": -0.17,
+  "skupiny": 0.6,
+  "informace": 0.87,
+  "cetnost": -3.68
+ },
+ "„probably“ náhodně": {
+  "hlavni": -9.49,
+  "ano_ne": 0.07,
+  "bez_vyhrady": -11.98,
+  "skupiny": -2.58,
+  "informace": -1.47,
+  "cetnost": -8.32
+ },
+ "víc se drží včerejška": {
+  "hlavni": 0.27,
+  "ano_ne": 0.16,
+  "bez_vyhrady": 0.29,
+  "skupiny": 1.49,
+  "informace": 1.72,
+  "cetnost": -3.24
+ },
+ "těžké konce": {
+  "hlavni": -2.26,
+  "ano_ne": 0.72,
+  "bez_vyhrady": -1.31,
+  "skupiny": 0.88,
+  "informace": 1.31,
+  "cetnost": -6.29
+ },
+ "šikmý šum": {
+  "hlavni": 0.84,
+  "ano_ne": 8.67,
+  "bez_vyhrady": -0.52,
+  "skupiny": 7.29,
+  "informace": 7.18,
+  "cetnost": -2.43
+ },
+ "silný déšť snáz": {
+  "hlavni": -0.36,
+  "ano_ne": -2.39,
+  "bez_vyhrady": -0.15,
+  "skupiny": 0.58,
+  "informace": 0.61,
+  "cetnost": -2.84
+ },
+ "déšť méně jistý": {
+  "hlavni": 0.03,
+  "ano_ne": -2.61,
+  "bez_vyhrady": 0.35,
+  "skupiny": 0.91,
+  "informace": 0.84,
+  "cetnost": -2.56
+ },
+ "déšť jistější": {
+  "hlavni": 0.18,
+  "ano_ne": 3.13,
+  "bez_vyhrady": -0.19,
+  "skupiny": 3.67,
+  "informace": 3.61,
+  "cetnost": -2.77
+ },
+ "podíly podle oblastí": {
+  "hlavni": -0.11,
+  "ano_ne": -0.02,
+  "bez_vyhrady": -0.14,
+  "skupiny": 1.76,
+  "informace": 1.83,
+  "cetnost": -2.97
+ },
+ "šikmý šum na druhou stranu": {
+  "hlavni": 0.21,
+  "ano_ne": -4.29,
+  "bez_vyhrady": 0.47,
+  "skupiny": 0.45,
+  "informace": 0.31,
+  "cetnost": -2.06
+ }
+}

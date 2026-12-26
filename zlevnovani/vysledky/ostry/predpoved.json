@@ -1,0 +1,15 @@
+{
+ "razitko": "18394fb4c1bf5b1e",
+ "vysledek": {
+  "spotrebitel": {
+   "naskok_trva": 1.965240290695767,
+   "zastavi_se": 2.046924386321131,
+   "trva_napul": 1.8643981259929843
+  },
+  "vyrobce": {
+   "naskok_trva": 1.267295391325228,
+   "zastavi_se": 0.9618823201074898,
+   "trva_napul": 1.009788577271254
+  }
+ }
+}

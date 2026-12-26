@@ -1,0 +1,131 @@
+{
+ "H_mesta_minus_odlehle": {
+  "rozdil": -0.0366,
+  "p": 0.2857,
+  "interval95": [
+   -0.1043,
+   0.0311
+  ]
+ },
+ "ZAVER": "nenašli jsme nic",
+ "mesta": {
+  "rozdil": -0.0204,
+  "p": 0.5639,
+  "interval95": [
+   -0.0895,
+   0.0486
+  ]
+ },
+ "odlehle": {
+  "rozdil": 0.0162,
+  "p": 0.4909,
+  "interval95": [
+   -0.0302,
+   0.0625
+  ]
+ },
+ "mimo_SSSR": {
+  "rozdil": -0.0831,
+  "p": 0.0874,
+  "interval95": [
+   -0.1772,
+   0.011
+  ]
+ },
+ "tezky_prumysl": {
+  "rozdil": -0.0451,
+  "p": 0.4579,
+  "interval95": [
+   -0.1653,
+   0.0752
+  ]
+ },
+ "H_proti_sudym_dnum": {
+  "rozdil": -0.0505,
+  "p": 0.2957,
+  "interval95": [
+   -0.1444,
+   0.0434
+  ]
+ },
+ "H_pred_1936": {
+  "rozdil": -0.035,
+  "p": 0.4963,
+  "interval95": [
+   -0.136,
+   0.066
+  ]
+ },
+ "H_od_1936": {
+  "rozdil": -0.0379,
+  "p": 0.4033,
+  "interval95": [
+   -0.1254,
+   0.0497
+  ]
+ },
+ "TMAX_mesta": {
+  "rozdil": -0.0317,
+  "p": 0.4817,
+  "interval95": [
+   -0.1251,
+   0.0616
+  ]
+ },
+ "TMAX_odlehle": {
+  "rozdil": -0.0089,
+  "p": 0.7548,
+  "interval95": [
+   -0.066,
+   0.0482
+  ]
+ },
+ "TMIN_mesta": {
+  "rozdil": -0.0113,
+  "p": 0.8144,
+  "interval95": [
+   -0.1015,
+   0.079
+  ]
+ },
+ "TMIN_odlehle": {
+  "rozdil": -0.0251,
+  "p": 0.4009,
+  "interval95": [
+   -0.083,
+   0.0329
+  ]
+ },
+ "nedele_mesta": {
+  "rozdil": -0.0673,
+  "p": 0.0806,
+  "interval95": [
+   -0.1422,
+   0.0077
+  ]
+ },
+ "nedele_mesta_minus_odlehle": {
+  "rozdil": -0.0111,
+  "p": 0.767,
+  "interval95": [
+   -0.0836,
+   0.0615
+  ]
+ },
+ "zapis_mesta_volno": {
+  "chybi": 0.0149,
+  "konci_0_nebo_5": 0.2238
+ },
+ "zapis_mesta_ostatni": {
+  "chybi": 0.0152,
+  "konci_0_nebo_5": 0.2243
+ },
+ "zapis_odlehle_volno": {
+  "chybi": 0.0618,
+  "konci_0_nebo_5": 0.236
+ },
+ "zapis_odlehle_ostatni": {
+  "chybi": 0.062,
+  "konci_0_nebo_5": 0.237
+ }
+}

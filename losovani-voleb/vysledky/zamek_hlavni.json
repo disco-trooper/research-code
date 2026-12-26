@@ -1,0 +1,69 @@
+{
+ "zamceno": "2026-12-24T17:35:44+01:00",
+ "data": {
+  "csu/kv2006_reg/csv_od/kvrk.csv": "7d049229d1861febbcdf3b3d09b3de3625d201308eadcaf35cfd426b0f9c643c",
+  "csu/kv2006_reg/csv_od/kvros.csv": "899f54b0ef51242952481b08dad6cf8500b531a6fbb0f8adbe425fd1e6c16eff",
+  "csu/kv2006_reg/csv_od/kvrzcoco.csv": "c33db341e36084b0ab0a2358d5e64bf9d8ee21daec46309bf15829771c5ceb28",
+  "csu/kv2010_reg/csv_od/kvrk.csv": "5a8221ce2ed1c28bebf14bd50e9f0ddd9387a26bfbb17f818dfc59d8b0e13cdf",
+  "csu/kv2010_reg/csv_od/kvros.csv": "c34808def1a98b609189a6941e1bb8b068f0f9bd87717d2a07294887d6df3f31",
+  "csu/kv2010_reg/csv_od/kvrzcoco.csv": "4127ec04cdf4ce6a6459fda2e163a96794dd99677fa1041b4e865a9673b0f38e",
+  "csu/kv2014_reg/csv_od/kvrk.csv": "bf309157dd21bc7a9836f626c5edf24689270e300cf78fa506093d8dd248274d",
+  "csu/kv2014_reg/csv_od/kvros.csv": "382ca4130152b2e48a03073f8e8bf7d42e63bccba32cb6f983f62080e0bf9299",
+  "csu/kv2014_reg/csv_od/kvrzcoco.csv": "7a69050abbeb72c7d72d6c537c0df8e8c6b44115d27b4a3a6ceda0a2ecbb1178",
+  "csu/kv2018_reg/csv_od/kvrk.csv": "51fe5b725f5a5bb40a873f871a11360322deafc6b00874dfe2d5ac472560b03e",
+  "csu/kv2018_reg/csv_od/kvros.csv": "be1970fc1adb8b9a6cfdd0ac856c3b8507a42151840980628b905bff47798af5",
+  "csu/kv2018_reg/csv_od/kvrzcoco.csv": "ff994bdb61ff2dbf3b71e50a87c472822939469d5b994e2c25d087244d31ecba",
+  "csu/kv2022_reg/csv_od/kvrk.csv": "02523a7d6cdb2f80057af709d441934ed0efec2793a68ebeb2fda742bc3e75e6",
+  "csu/kv2022_reg/csv_od/kvros.csv": "6ec271961b2889a6d6d430c0980424366c1008d1c93f616be5911042a4f5c271",
+  "csu/kv2022_reg/csv_od/kvrzcoco.csv": "bc18d348433c40ce90f764aabd4d60317dffbccf308531a98b29554c7d003f14",
+  "csu/kv2026_reg/csv_od/kvrk.csv": "0374d1c5795d0ccc4339e823a79c8c3ad0786327af30fac597ece9cbdeaa6377",
+  "csu/kv2026_reg/csv_od/kvros.csv": "e808f36577fb299c41d9ffd08d080498c01dee1aed2fd4dc83f22a3d951fffcf",
+  "csu/kv2026_reg/csv_od/kvrzcoco.csv": "88a5f2e5402112f03c35fb151a16d8bb16dce92d132d81e9c565566c7786fc25"
+ },
+ "kod": {
+  "kod/hlavni.py": "52eebf268636a8d26e3d831ef6b49f8cf1543cd11edd7a649288b6f6da8361d2",
+  "kod/starosta.py": "4522e6eb7cc69ec0ab1643e2da525ad3d015d722bfd3f5748a752562e77d5a2e",
+  "kod/spolecne.py": "f6dc38421258cfc1ac0c3555d13e3621c1a6f2e5bc2eb039195ef025dc346a58",
+  "kod/pyproject.toml": "598f3c3c50eb865ede14459d86530c920d1fc0dc0fef6660e92a9992dae1231a",
+  "kod/uv.lock": "0d9c9835d9527d87bee3280051980593f8cfe689894d056f8d9bb973474be3dd"
+ },
+ "pocty": {
+  "hlavni": 3191,
+  "s_dvema_znamymi_obcemi": 3198,
+  "po_volbach": {
+   "2006": 523,
+   "2010": 546,
+   "2014": 568,
+   "2018": 554,
+   "2022": 564,
+   "2026": 436
+  },
+  "pro_jine_obce": 11189,
+  "nejsilnejsi_souper": 1884,
+  "ocekavano_nahodou": 542.24,
+  "kriticky_pocet": 578,
+  "presna_hladina": 0.04534059927574718,
+  "k_rozdeleni": {
+   "2": 68,
+   "3": 180,
+   "4": 323,
+   "5": 444,
+   "6": 523,
+   "7": 450,
+   "8": 384,
+   "9": 305,
+   "10": 186,
+   "11": 120,
+   "12": 91,
+   "13": 49,
+   "14": 31,
+   "15": 21,
+   "16": 3,
+   "17": 7,
+   "18": 2,
+   "22": 2,
+   "24": 1,
+   "31": 1
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "vyber_celkem": 166,
+ "termin_2012_2021_pred_vyrazenim": 184,
+ "P2_stav_neznamy": 10,
+ "P2_podil": 0.06,
+ "P3_kapacita_chybi": 1,
+ "P3_podil": 0.006,
+ "vlastniku": 110,
+ "P6_design_efekt": 2.17,
+ "P6_nejmensi_rozdil_bodu": 16.0,
+ "F1_zavrenych": 273,
+ "F1_s_tunami": 0,
+ "F1_podil": 0.0,
+ "F2_otevrenych": 950,
+ "F2_bez_tun": 57,
+ "F2_podil": 0.06,
+ "F2_doplnitelne_z_pozdejsich": 55
+}

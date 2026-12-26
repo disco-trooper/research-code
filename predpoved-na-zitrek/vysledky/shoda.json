@@ -1,0 +1,24 @@
+{
+ "celkem": {
+  "poli": 2320,
+  "ano_ne": 97.2,
+  "tri_stupne": 93.4,
+  "poli_s_destem": 1019,
+  "ano_ne_s_destem": 93.8
+ },
+ "období 1": {
+  "poli": 1128,
+  "ano_ne": 97.2,
+  "tri_stupne": 94.4,
+  "poli_s_destem": 424,
+  "ano_ne_s_destem": 92.7
+ },
+ "období 2": {
+  "poli": 1192,
+  "ano_ne": 97.2,
+  "tri_stupne": 92.5,
+  "poli_s_destem": 595,
+  "ano_ne_s_destem": 94.6
+ },
+ "M2 splněna": true
+}

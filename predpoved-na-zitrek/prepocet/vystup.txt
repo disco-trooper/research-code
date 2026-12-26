@@ -1,0 +1,32 @@
+čtyři stanice: {'WAS': ['USW00013777', 'USC00363711', 'USW00013779', 'USW00013724'], 'MD': ['USW00093725', 'USC00363711', 'USW00013779', 'USW00013724'], 'NJ': ['USW00013779', 'USC00305816', 'USW00094728', 'USW00013777'], 'EPA': ['USW00013724', 'USC00305816', 'USW00094728', 'USW00013777'], 'ENY': ['USW00013779', 'USW00013724', 'USC00363711', 'USW00013777'], 'WNY': ['USC00304844', 'USC00367863', 'USC00331662', 'USC00363711'], 'VA': ['USW00093725', 'USW00013777', 'USC00367863', 'USC00363711'], 'OH': ['USC00338366', 'USC00367863', 'USC00331778', 'USC00301010']}
+sporných polí bez programu: 393
+období 1: listů 5153, použitelných 0.9903, chybějících polí 0.0061
+období 2: listů 5392, použitelných 0.9915, chybějících polí 0.0057
+HLAVNÍ PŘEPOČET                    hlavní +1.14 (SE 0.92) 95% [-0.75; +3.03] 90% [-0.43; +2.71] | kontrola +2.87 (SE 0.98) 90% [+1.20; +4.54] | df 28 | nerozhodnuto
+
+oblast  období1 období2  rozdíl  kontrola  překryv(z)  d1/d2 obd.1   d1/d2 obd.2   q≥1/q≥2 obd.1  obd.2
+WAS     11.51   12.17   +0.66    +3.09      0.44    0.98/0.92   1.10/0.85     0.330/0.190  0.370/0.161
+MD      11.59   12.05   +0.45    +2.63      0.43    0.99/0.92   1.09/0.87     0.329/0.191  0.374/0.171
+NJ      10.58   11.63   +1.05    +3.39      0.36    0.93/0.88   1.06/0.79     0.331/0.212  0.363/0.159
+EPA     10.73   12.09   +1.36    +3.20      0.36    0.94/0.88   1.06/0.85     0.336/0.216  0.374/0.176
+ENY     10.76   13.46   +2.70    +4.21      0.34    0.94/0.86   1.11/0.86     0.359/0.243  0.374/0.192
+WNY      7.41    8.65   +1.24    +1.45      0.35    0.78/0.68   0.85/0.61     0.534/0.385  0.523/0.270
+VA      11.41   11.04   -0.37    +2.23      0.39    1.00/0.90   1.09/0.86     0.321/0.196  0.398/0.195
+OH       6.12    8.14   +2.03    +2.76      0.35    0.68/0.62   0.82/0.64     0.468/0.333  0.476/0.271
+Washington +0.66, ostatních sedm +1.21
+období 1: podíl stupňů 0.624 0.130 0.246; déšť zítra po stupni 0.228 0.494 0.622
+období 2: podíl stupňů 0.594 0.207 0.199; déšť zítra po stupni 0.205 0.539 0.629
+O4 přehozené předpovědi, body (průměr, max z 20): {1: (0.017, 0.032), 2: (0.017, 0.039)}
+
+pravidlo jen měsíc a město         hlavní +1.14 (SE 0.91) 95% [-0.73; +3.00] 90% [-0.41; +2.68] | kontrola +2.87 (SE 0.97) 90% [+1.22; +4.52] | df 28 | nerozhodnuto
+pravidlo jen měsíc                 hlavní +1.26 (SE 0.87) 95% [-0.52; +3.04] 90% [-0.22; +2.74] | kontrola +3.03 (SE 0.94) 90% [+1.43; +4.63] | df 28 | nerozhodnuto
+buňky měsíc×včera×stanice          hlavní +1.13 (SE 0.92) 95% [-0.76; +3.02] 90% [-0.44; +2.70] | kontrola +2.86 (SE 0.99) 90% [+1.18; +4.54] | df 28 | nerozhodnuto
+pravděpodobnosti vlastního období  hlavní +1.14 (SE 0.92) 95% [-0.75; +3.03] 90% [-0.43; +2.71] | kontrola +2.87 (SE 0.98) 90% [+1.20; +4.55] | df 28 | nerozhodnuto
+převod jen na klimatickou četnost  hlavní +1.17 (SE 0.94) 95% [-0.75; +3.09] 90% [-0.43; +2.77] | kontrola +2.93 (SE 1.00) 90% [+1.22; +4.63] | df 28 | nerozhodnuto
+četnost na dolním kraji překryvu   hlavní +0.34 (SE 0.96) 95% [-1.62; +2.30] 90% [-1.29; +1.97] | kontrola +2.87 (SE 0.98) 90% [+1.20; +4.54] | df 28 | nerozhodnuto
+četnost na horním kraji překryvu   hlavní +2.04 (SE 0.98) 95% [+0.04; +4.05] 90% [+0.38; +3.71] | kontrola +2.87 (SE 0.98) 90% [+1.20; +4.54] | df 28 | nerozhodnuto
+proložení v četnosti, ne v probitu hlavní +0.97 (SE 0.93) 95% [-0.95; +2.88] 90% [-0.62; +2.55] | kontrola +2.87 (SE 0.98) 90% [+1.20; +4.54] | df 28 | nerozhodnuto
+vynechávání kalendářních roků      hlavní +1.14 (SE 0.75) 95% [-0.40; +2.68] 90% [-0.14; +2.42] | kontrola +2.87 (SE 0.93) 90% [+1.29; +4.44] | df 29 | nerozhodnuto
+sporná pole = druhe čtení          hlavní +1.15 (SE 0.92) 95% [-0.73; +3.04] 90% [-0.41; +2.72] | kontrola +2.91 (SE 0.97) 90% [+1.25; +4.56] | df 28 | nerozhodnuto
+sporná pole = treti čtení          hlavní +1.12 (SE 0.92) 95% [-0.76; +3.00] 90% [-0.44; +2.68] | kontrola +2.90 (SE 0.98) 90% [+1.23; +4.58] | df 28 | nerozhodnuto
+jen použitelné listy               hlavní +1.15 (SE 0.93) 95% [-0.74; +3.05] 90% [-0.42; +2.73] | kontrola +2.82 (SE 0.99) 90% [+1.14; +4.50] | df 28 | nerozhodnuto

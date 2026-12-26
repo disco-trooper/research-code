@@ -1,0 +1,29 @@
+{
+ "pripadu": 3127,
+ "ocekavani": 532.2860598999356,
+ "kriticky_pocet": 567,
+ "presna_hladina": 0.048699472421379134,
+ "opakovani": 2000,
+ "vlozeno_0": {
+  "nalez_podil": 0.052,
+  "presne": 0.048699472421379134
+ },
+ "vlozeno_0.01": {
+  "nalez_podil": 0.353,
+  "presne": 0.34510836486643115
+ },
+ "vlozeno_0.02": {
+  "nalez_podil": 0.8125,
+  "presne": 0.7957827867942363
+ },
+ "vlozeno_0.025": {
+  "nalez_podil": 0.9215,
+  "presne": 0.9232999386954797
+ },
+ "vlozeno_0.03": {
+  "nalez_podil": 0.9775,
+  "presne": 0.9783777698171965
+ },
+ "podil_pro_silu_80": 0.0205,
+ "horni_mez_95_pri_nule": 0.0135
+}

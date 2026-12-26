@@ -1,0 +1,19 @@
+{
+ "1": {
+  "listu": 5153,
+  "pouzitelnych": 99.4,
+  "shoda_program_a_model": 96.8,
+  "kontrolnich": 150,
+  "kontrola_chyb_procent": 0.0
+ },
+ "2": {
+  "listu": 5392,
+  "pouzitelnych": 99.8,
+  "shoda_program_a_model": 96.3,
+  "kontrolnich": 150,
+  "kontrola_chyb_procent": 0.0
+ },
+ "O1": true,
+ "O2": true,
+ "O3": true
+}

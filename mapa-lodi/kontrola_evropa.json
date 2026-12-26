@@ -1,0 +1,355 @@
+{
+ "země": {
+  "AL": {
+   "more_km2": 12161.04,
+   "W_km2": 11907.400000000001,
+   "pokryti_proc": {
+    "moře": 99.98684323051319,
+    "W": 99.98656297764416
+   },
+   "EMODnet_nuly_ve_W_proc": 2.78583065992576,
+   "pevnina_ve_W_proc": 1.3870219301172306,
+   "W_rozdil_cest_proc": -0.026866894657458448,
+   "lem_proc_W": 0.05041423698053382,
+   "cas_s": 23.7,
+   "pamet_nejvyse_GB": 3.4
+  },
+  "BA": {
+   "more_km2": 13.040000000000001,
+   "W_km2": 12.840000000000002,
+   "pokryti_proc": {
+    "moře": 100.0,
+    "W": 100.0
+   },
+   "EMODnet_nuly_ve_W_proc": 56.38629283489097,
+   "pevnina_ve_W_proc": 47.84440741991959,
+   "W_rozdil_cest_proc": -0.4230494052855988,
+   "lem_proc_W": 1.2618296529968376,
+   "cas_s": 20.0,
+   "pamet_nejvyse_GB": 3.4
+  },
+  "BE": {
+   "more_km2": 3494.2000000000003,
+   "W_km2": 2231.56,
+   "pokryti_proc": {
+    "moře": 99.99999999999999,
+    "W": 100.0
+   },
+   "EMODnet_nuly_ve_W_proc": 0.003584936098514044,
+   "pevnina_ve_W_proc": 0.4830500435987133,
+   "W_rozdil_cest_proc": -0.11185664674730002,
+   "lem_proc_W": 0.09329529755814914,
+   "cas_s": 24.1,
+   "pamet_nejvyse_GB": 3.4
+  },
+  "BG": {
+   "more_km2": 34745.44,
+   "W_km2": 12810.160000000003,
+   "pokryti_proc": {
+    "moře": 99.9457770573635,
+    "W": 99.98688540970605
+   },
+   "EMODnet_nuly_ve_W_proc": 0.35065916428834615,
+   "pevnina_ve_W_proc": 0.17227109531053164,
+   "W_rozdil_cest_proc": -0.01822545256051529,
+   "lem_proc_W": 0.24603403157750225,
+   "cas_s": 23.4,
+   "pamet_nejvyse_GB": 3.4
+  },
+  "DE": {
+   "more_km2": 56554.4,
+   "W_km2": 31161.480000000003,
+   "pokryti_proc": {
+    "moře": 99.52725163736156,
+    "W": 99.81374440495125
+   },
+   "EMODnet_nuly_ve_W_proc": 0.04030617287753984,
+   "pevnina_ve_W_proc": 0.4616804559274188,
+   "W_rozdil_cest_proc": 0.06302345527093892,
+   "lem_proc_W": 0.21276513636134808,
+   "cas_s": 23.7,
+   "pamet_nejvyse_GB": 3.4
+  },
+  "DK": {
+   "more_km2": 104265.48000000001,
+   "W_km2": 85615.56000000001,
+   "pokryti_proc": {
+    "moře": 100.00000000000001,
+    "W": 100.0
+   },
+   "EMODnet_nuly_ve_W_proc": 0.17323953729906114,
+   "pevnina_ve_W_proc": 1.1670849288481229,
+   "W_rozdil_cest_proc": -0.13322961724215107,
+   "lem_proc_W": 0.07246922278862922,
+   "cas_s": 26.2,
+   "pamet_nejvyse_GB": 3.4
+  },
+  "EE": {
+   "more_km2": 36494.68000000001,
+   "W_km2": 29746.360000000004,
+   "pokryti_proc": {
+    "moře": 99.99780789967194,
+    "W": 99.99919317859394
+   },
+   "EMODnet_nuly_ve_W_proc": 4.262571958384152,
+   "pevnina_ve_W_proc": 0.6178003661048005,
+   "W_rozdil_cest_proc": -0.0002798709278181524,
+   "lem_proc_W": 0.10715300129364724,
+   "cas_s": 22.1,
+   "pamet_nejvyse_GB": 3.4
+  },
+  "ES": {
+   "more_km2": 511167.1600000001,
+   "W_km2": 96452.80000000002,
+   "pokryti_proc": {
+    "moře": 99.99517183380873,
+    "W": 99.99452581988288
+   },
+   "EMODnet_nuly_ve_W_proc": 0.14747109467013916,
+   "pevnina_ve_W_proc": 0.5589282009049005,
+   "W_rozdil_cest_proc": -0.033065502768781445,
+   "lem_proc_W": 0.4324143313988005,
+   "cas_s": 47.4,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "FI": {
+   "more_km2": 82527.76000000001,
+   "W_km2": 75250.84000000003,
+   "pokryti_proc": {
+    "moře": 99.91377446813048,
+    "W": 99.94944906927286
+   },
+   "EMODnet_nuly_ve_W_proc": 7.766770444024278,
+   "pevnina_ve_W_proc": 2.4624894403877615,
+   "W_rozdil_cest_proc": -0.5120111395319451,
+   "lem_proc_W": 0.04009535675562059,
+   "cas_s": 25.2,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "FR": {
+   "more_km2": 348462.76000000007,
+   "W_km2": 155086.24000000002,
+   "pokryti_proc": {
+    "moře": 99.79336672877183,
+    "W": 99.87702326138024
+   },
+   "EMODnet_nuly_ve_W_proc": 0.1083010330252381,
+   "pevnina_ve_W_proc": 0.4006897255804742,
+   "W_rozdil_cest_proc": -0.2918467889379137,
+   "lem_proc_W": 0.1488352774220214,
+   "cas_s": 43.7,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "GB": {
+   "more_km2": 673660.8400000001,
+   "W_km2": 516792.12000000005,
+   "pokryti_proc": {
+    "moře": 99.9825075181749,
+    "W": 99.99026300942825
+   },
+   "EMODnet_nuly_ve_W_proc": 2.727704129853993,
+   "pevnina_ve_W_proc": 0.47924309248745617,
+   "W_rozdil_cest_proc": 0.09528798272498848,
+   "lem_proc_W": 0.058169378449624,
+   "cas_s": 54.3,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "GR": {
+   "more_km2": 483105.32000000007,
+   "W_km2": 181089.72000000003,
+   "pokryti_proc": {
+    "moře": 100.0,
+    "W": 100.0
+   },
+   "EMODnet_nuly_ve_W_proc": 1.142218343481894,
+   "pevnina_ve_W_proc": 1.8721836802684375,
+   "W_rozdil_cest_proc": 0.029514815626934338,
+   "lem_proc_W": 0.17817348282025414,
+   "cas_s": 33.4,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "HR": {
+   "more_km2": 55229.16,
+   "W_km2": 45560.16,
+   "pokryti_proc": {
+    "moře": 100.0,
+    "W": 99.99999999999999
+   },
+   "EMODnet_nuly_ve_W_proc": 0.20368672980955294,
+   "pevnina_ve_W_proc": 1.2850896847429727,
+   "W_rozdil_cest_proc": 0.0035225516314178534,
+   "lem_proc_W": 0.10309088080742157,
+   "cas_s": 20.5,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "IE": {
+   "more_km2": 230861.52000000002,
+   "W_km2": 171650.2,
+   "pokryti_proc": {
+    "moře": 99.99592829502294,
+    "W": 99.99918438778398
+   },
+   "EMODnet_nuly_ve_W_proc": 1.7693192317865052,
+   "pevnina_ve_W_proc": 0.300360617897959,
+   "W_rozdil_cest_proc": -0.006255124566954816,
+   "lem_proc_W": 0.06153500336700812,
+   "cas_s": 28.5,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "IT": {
+   "more_km2": 536509.5200000003,
+   "W_km2": 212378.56000000003,
+   "pokryti_proc": {
+    "moře": 99.99253694510394,
+    "W": 99.9988887767202
+   },
+   "EMODnet_nuly_ve_W_proc": 0.5685131305156227,
+   "pevnina_ve_W_proc": 0.6351119544639175,
+   "W_rozdil_cest_proc": 0.010531826948336216,
+   "lem_proc_W": 0.12049614996887392,
+   "cas_s": 44.3,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "LT": {
+   "more_km2": 6861.6,
+   "W_km2": 5555.920000000002,
+   "pokryti_proc": {
+    "moře": 99.84435117173837,
+    "W": 99.97624155855375
+   },
+   "EMODnet_nuly_ve_W_proc": 0.7660297484485019,
+   "pevnina_ve_W_proc": 0.1136254742305882,
+   "W_rozdil_cest_proc": -0.30641897914482125,
+   "lem_proc_W": 0.09512416586197059,
+   "cas_s": 18.6,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "LV": {
+   "more_km2": 28312.920000000002,
+   "W_km2": 23926.440000000002,
+   "pokryti_proc": {
+    "moře": 99.90025755026328,
+    "W": 99.88698694832995
+   },
+   "EMODnet_nuly_ve_W_proc": 1.4506127948829832,
+   "pevnina_ve_W_proc": 0.32286427684834934,
+   "W_rozdil_cest_proc": 0.13331454373344134,
+   "lem_proc_W": 0.04716673440612329,
+   "cas_s": 21.0,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "ME": {
+   "more_km2": 6385.720000000001,
+   "W_km2": 5593.120000000002,
+   "pokryti_proc": {
+    "moře": 99.9655481292634,
+    "W": 99.96066596103783
+   },
+   "EMODnet_nuly_ve_W_proc": 0.2181251251537603,
+   "pevnina_ve_W_proc": 1.344692067516987,
+   "W_rozdil_cest_proc": 0.03076847469932944,
+   "lem_proc_W": 0.14323774601083805,
+   "cas_s": 17.9,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "NL": {
+   "more_km2": 64288.680000000015,
+   "W_km2": 50728.44000000001,
+   "pokryti_proc": {
+    "moře": 96.95423828891803,
+    "W": 99.68767026937948
+   },
+   "EMODnet_nuly_ve_W_proc": 0.4902181103933022,
+   "pevnina_ve_W_proc": 0.3005269874752818,
+   "W_rozdil_cest_proc": -0.014320484803443506,
+   "lem_proc_W": 0.07156925252347346,
+   "cas_s": 21.6,
+   "pamet_nejvyse_GB": 7.1
+  },
+  "NO": {
+   "more_km2": 769044.0000000002,
+   "W_km2": 498370.04000000004,
+   "pokryti_proc": {
+    "moře": 99.99781546959599,
+    "W": 99.99662901084503
+   },
+   "EMODnet_nuly_ve_W_proc": 4.018122758743683,
+   "pevnina_ve_W_proc": 1.145160397630915,
+   "W_rozdil_cest_proc": 0.01363656614303484,
+   "lem_proc_W": 0.014585668284494702,
+   "cas_s": 83.5,
+   "pamet_nejvyse_GB": 8.0
+  },
+  "PL": {
+   "more_km2": 30352.480000000003,
+   "W_km2": 23240.240000000005,
+   "pokryti_proc": {
+    "moře": 99.42330906733156,
+    "W": 99.92358082360596
+   },
+   "EMODnet_nuly_ve_W_proc": 0.7571350381923768,
+   "pevnina_ve_W_proc": 0.20102592209970635,
+   "W_rozdil_cest_proc": -0.0021392312797417533,
+   "lem_proc_W": 0.13960799453980322,
+   "cas_s": 20.3,
+   "pamet_nejvyse_GB": 8.0
+  },
+  "PT": {
+   "more_km2": 237367.96000000002,
+   "W_km2": 34837.76000000001,
+   "pokryti_proc": {
+    "moře": 99.98540662353925,
+    "W": 99.93616122276516
+   },
+   "EMODnet_nuly_ve_W_proc": 0.15592276885769923,
+   "pevnina_ve_W_proc": 0.5090856102523128,
+   "W_rozdil_cest_proc": 0.03274706276610203,
+   "lem_proc_W": 0.36854102467771543,
+   "cas_s": 25.5,
+   "pamet_nejvyse_GB": 8.0
+  },
+  "RO": {
+   "more_km2": 29607.000000000004,
+   "W_km2": 24710.080000000005,
+   "pokryti_proc": {
+    "moře": 99.99013746749078,
+    "W": 99.99967624548361
+   },
+   "EMODnet_nuly_ve_W_proc": 0.08271927893394114,
+   "pevnina_ve_W_proc": 0.01711434544023877,
+   "W_rozdil_cest_proc": -0.028088801501675233,
+   "lem_proc_W": 0.07289786846631507,
+   "cas_s": 20.0,
+   "pamet_nejvyse_GB": 8.0
+  },
+  "SE": {
+   "more_km2": 155935.12,
+   "W_km2": 146724.6,
+   "pokryti_proc": {
+    "moře": 99.90991125026872,
+    "W": 99.9042560006979
+   },
+   "EMODnet_nuly_ve_W_proc": 2.4178631258834575,
+   "pevnina_ve_W_proc": 2.4035408987611824,
+   "W_rozdil_cest_proc": 0.2797687113038725,
+   "lem_proc_W": 0.021977968041397844,
+   "cas_s": 35.8,
+   "pamet_nejvyse_GB": 8.0
+  },
+  "SI": {
+   "more_km2": 213.28000000000003,
+   "W_km2": 202.92000000000002,
+   "pokryti_proc": {
+    "moře": 100.0,
+    "W": 99.99999999999999
+   },
+   "EMODnet_nuly_ve_W_proc": 0.13798541297062883,
+   "pevnina_ve_W_proc": 5.567182837912327,
+   "W_rozdil_cest_proc": 0.12251585272729555,
+   "lem_proc_W": 0.15794669299111774,
+   "cas_s": 21.3,
+   "pamet_nejvyse_GB": 8.0
+  }
+ },
+ "čas_celkem_s": 746.0
+}

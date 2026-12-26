@@ -1,0 +1,45 @@
+{
+ "razitko": "18394fb4c1bf5b1e",
+ "vysledek": {
+  "kod": "padlo střídání",
+  "veta": "Padlo jen úplné střídání vítězů; kolik náskoku vydrží, přesně nevíme.",
+  "dovetky": [
+   "I dokonale stálé tempo by tu kvůli společným ročním výkyvům dalo jen asi 0,67, ne 1."
+  ],
+  "duvody": [],
+  "S": 0.6286105437347851,
+  "interval": [
+   0.39866850252327246,
+   0.8585525849462977
+  ],
+  "Z": 0.674,
+  "padlo_stridani": true,
+  "padlo_stale_tempo": false,
+  "kazda_sada": {
+   "spotrebitel": {
+    "S": 0.7389152308039302,
+    "interval": [
+     0.46203980753141916,
+     1.0157906540764412
+    ]
+   },
+   "vyrobce": {
+    "S": 0.29233755036204734,
+    "interval": [
+     -0.07062153702914331,
+     0.655296637753238
+    ]
+   }
+  },
+  "S_kontrol": {
+   "tri_roky": 0.5805742798248948,
+   "konec_2019": 0.5683185506430211,
+   "poradi": 0.6452767828100042,
+   "bez_vysoke_inflace": 0.6443394592309525,
+   "bez_polska": 0.6312957372827503,
+   "jen_zbozi": 0.8091499062595653,
+   "s_elektronikou": 0.6164462274645286,
+   "bez_peti_nejsilnejsich": 0.7027697995776289
+  }
+ }
+}

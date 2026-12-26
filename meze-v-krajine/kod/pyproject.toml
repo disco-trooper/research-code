@@ -1,0 +1,5 @@
+[project]
+name = "meze-zkouska"
+version = "0.1"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "pandas", "pillow", "shapely", "geopandas", "pyogrio", "tifffile"]

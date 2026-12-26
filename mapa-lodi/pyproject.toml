@@ -1,0 +1,20 @@
+[project]
+name = "mapa-lodi"
+version = "0"
+description = "Zkouška: dopad vadné mapy lodí na PyPSA-Eur, Dánsko a Řecko"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "atlite==0.8.0",
+  "country-converter",
+  "geopandas",
+  "netcdf4",
+  "numpy",
+  "pyproj",
+  "pytest",
+  "rasterio",
+  "shapely",
+  "xarray",
+]
+
+[tool.uv]
+package = false

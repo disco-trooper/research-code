@@ -1,0 +1,11 @@
+# Pět testů oponenta, zapsáno před spuštěním (26. 12. 2026)
+
+Hotová čísla ve VYSLEDEK.md i ve složce `ostry` jsem už četl. Testy 2 a 5 proto vznikly **po** pohledu na roky 1 až 4 a nesou jen popis, ne nový závěr. Nic dalšího nepřidám. Program: `testy.py`, vlastní kód, z autorova běhu bere jen data a losy (otisky `07c6f45f…` a `b6c86fb4…` souhlasí). Intervaly = číslo minus kvantily z týchž 2 000 nových losů.
+
+| | Co počítám | Co by zjištění vyvrátilo |
+|---|---|---|
+| **1. Přepis a pravidla** | Hlavní číslo i interval vlastním kódem, závěr z tabulky dodatku 2, každé popisné číslo v textu (podíl hráčů, obvyklé a nejvyšší štěstí, váha vytrvalých, pandemie). | Interval se liší o víc než 0,05 bodu nebo z tabulky plyne jiný závěr: NEOBSTOJÍ. Jiné číslo v textu: oprava. |
+| **2. Mizí účinek, nebo je 5. rok náhodou nízko?** | Sklon účinku přes roky 1 až 5 (přímka, žádný vybraný zlom), totéž pro 2 až 5; největší skok přes všechny možné zlomy; průměr let 6 až 8 a průměr let 4 až 8 u startů do 31. 5. 2018, kde jsou všechny roky celé. | „Mizí“ smím napsat, jen když je interval přímky 1–5 **i** 2–5 celý pod nulou a roky 6–8 nejsou celé nad nulou. „5. rok je náhodou nízko“, když jsou roky 6–8 celé nad nulou. Jinak: nevíme. Když průměr let 4–8 sahá nad 2,5 bodu, slovo „trvalý“ v hlavní větě neobstojí. |
+| **3. Nejsilnější jiné vysvětlení: měří se vstup do hlavní soutěže, ne hraní** | Dva jiné výsledky v 5. roce: (a) hrál cokoli včetně kvalifikace nebo byl v žebříčku, (b) počet hlavních soutěží. Dva pokusy, proto 97,5% interval. | Některý interval celý nad nulou: „velký účinek vylučujeme“ platí jen pro jednu definici a věta to musí říct hned. U (a) také horní konec nad 2,5 bodu. |
+| **4. Pro koho to platí** | Hlavní výpočet (a) s vahou 1/počet startů, aby každý hráč vážil stejně, (b) bez startů, kterým 5. rok zasahuje do 1. 3. 2020 až 31. 12. 2021. | Horní konec nad 2,5 bodu: „vylučujeme“ se nesmí říct o obyčejném začátečníkovi, popřípadě o běžných letech. Interval celý nad nulou: závěr NEOBSTOJÍ bez výhrady. |
+| **5. Kolik smějí nést roky 1 až 4** | Oprava na 12 doplnění s losem najednou: podíl nových losů, v nichž největší \|číslo/chyba\| z dvanácti přesáhne to pozorované. | Rok s opraveným p pod 0,05 není náhoda a text ho nesmí odbýt slovy „mohl vyjít náhodou“. Nad 0,05: nesmí se o něm mluvit jako o nálezu. |

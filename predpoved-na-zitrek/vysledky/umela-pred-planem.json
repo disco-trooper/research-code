@@ -1,0 +1,56 @@
+{
+ "0 stejný slovník": {
+  "prumer": 0.12,
+  "zkresleni": 0.12,
+  "chyba_sum": 0.8,
+  "chyba_s_roky": 0.8
+ },
+ "0 jiný slovník": {
+  "prumer": 1.26,
+  "zkresleni": 1.26,
+  "chyba_sum": 0.83,
+  "chyba_s_roky": null
+ },
+ "0 změna uprostřed": {
+  "prumer": 0.1,
+  "zkresleni": 0.1,
+  "chyba_sum": 0.81,
+  "chyba_s_roky": null
+ },
+ "3 stejný slovník": {
+  "prumer": 3.26,
+  "zkresleni": 0.26,
+  "chyba_sum": 0.87,
+  "chyba_s_roky": 0.71
+ },
+ "3 jiný slovník": {
+  "prumer": 4.67,
+  "zkresleni": 1.67,
+  "chyba_sum": 0.92,
+  "chyba_s_roky": null
+ },
+ "3 změna uprostřed": {
+  "prumer": 2.84,
+  "zkresleni": -0.16,
+  "chyba_sum": 0.7,
+  "chyba_s_roky": null
+ },
+ "6 stejný slovník": {
+  "prumer": 6.09,
+  "zkresleni": 0.09,
+  "chyba_sum": 0.83,
+  "chyba_s_roky": 0.91
+ },
+ "6 jiný slovník": {
+  "prumer": 7.76,
+  "zkresleni": 1.76,
+  "chyba_sum": 0.88,
+  "chyba_s_roky": null
+ },
+ "6 změna uprostřed": {
+  "prumer": 5.77,
+  "zkresleni": -0.23,
+  "chyba_sum": 0.79,
+  "chyba_s_roky": null
+ }
+}

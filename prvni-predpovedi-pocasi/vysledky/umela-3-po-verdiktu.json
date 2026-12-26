@@ -1,0 +1,145 @@
+{
+ "zaklad, vloženo 0": {
+  "pravda": -0.12977844259027632,
+  "zkresleni": -0.010406447823501724,
+  "kryti": 0.948,
+  "chyba": 1.31469080309244,
+  "chyba_hlasena": 1.3399796425050068,
+  "mdd": 3.7519429990140187,
+  "se_nad_17": 0.008,
+  "f1": -0.21762106842667786,
+  "hruba_sila_rozdil": 0.0,
+  "zavery": {
+   "hůř": 10,
+   "lépe": 6,
+   "nerozhodnuto": 12,
+   "o málo hůř": 5,
+   "o málo lépe": 2,
+   "prakticky stejně": 465
+  }
+ },
+ "zaklad, vloženo 8": {
+  "pravda": 7.9647658771406125,
+  "zkresleni": -0.01824544301513331,
+  "kryti": 0.978,
+  "chyba": 1.4228928399869252,
+  "chyba_hlasena": 1.4935541208109844,
+  "mdd": 4.181951538270756,
+  "se_nad_17": 0.08,
+  "f1": 0.07635622541500868,
+  "hruba_sila_rozdil": 0.0,
+  "zavery": {
+   "lépe": 500
+  }
+ },
+ "zaklad, F2 obvykly": {
+  "prumer": 1.2122061286980712,
+  "rozptyl": 0.5507648250681038,
+  "nad_2_body": 0.065
+ },
+ "zaklad, F2 umi8": {
+  "prumer": -10.248606041331294,
+  "rozptyl": 1.1810585563910467,
+  "nad_2_body": 0.0
+ },
+ "zaklad, F2 stara_chyba": {
+  "prumer": -10.255269019450502,
+  "rozptyl": 1.1831278712770683,
+  "nad_2_body": 0.0
+ },
+ "kraje_shodne, vloženo 0": {
+  "pravda": 0.18973926221987258,
+  "zkresleni": 0.07259293601614031,
+  "kryti": 0.968,
+  "chyba": 1.4035686938274485,
+  "chyba_hlasena": 1.497969250781744,
+  "mdd": 4.194313902188883,
+  "se_nad_17": 0.12,
+  "f1": 0.2609043832567256,
+  "hruba_sila_rozdil": 0.0,
+  "zavery": {
+   "hůř": 6,
+   "lépe": 7,
+   "nerozhodnuto": 31,
+   "prakticky stejně": 456
+  }
+ },
+ "kraje_shodne, vloženo 8": {
+  "pravda": 8.252314872963776,
+  "zkresleni": -0.072414328669403,
+  "kryti": 0.936,
+  "chyba": 1.7373820993247857,
+  "chyba_hlasena": 1.7167359809099694,
+  "mdd": 4.8646698781093995,
+  "se_nad_17": 0.528,
+  "f1": -0.2380939390219981,
+  "hruba_sila_rozdil": 0.0,
+  "zavery": {
+   "lépe": 499,
+   "nerozhodnuto": 1
+  }
+ },
+ "kraje_shodne, F2 obvykly": {
+  "prumer": 1.3254063319637404,
+  "rozptyl": 0.741987963776701,
+  "nad_2_body": 0.175
+ },
+ "kraje_shodne, F2 umi8": {
+  "prumer": -10.2680950108844,
+  "rozptyl": 1.370111288914948,
+  "nad_2_body": 0.0
+ },
+ "kraje_shodne, F2 stara_chyba": {
+  "prumer": -10.167915233935188,
+  "rozptyl": 1.3881629777292976,
+  "nad_2_body": 0.0
+ },
+ "kratka_pamet, vloženo 0": {
+  "pravda": 0.33493685563153786,
+  "zkresleni": -0.05592811957937549,
+  "kryti": 0.948,
+  "chyba": 2.002470413192759,
+  "chyba_hlasena": 2.0585679667467445,
+  "mdd": 5.763990306890884,
+  "se_nad_17": 0.988,
+  "f1": 0.06513802329717806,
+  "hruba_sila_rozdil": 0.0,
+  "zavery": {
+   "hůř": 8,
+   "lépe": 13,
+   "nerozhodnuto": 203,
+   "prakticky stejně": 276
+  }
+ },
+ "kratka_pamet, vloženo 8": {
+  "pravda": 8.459794003497624,
+  "zkresleni": -0.15092800890863067,
+  "kryti": 0.946,
+  "chyba": 1.9825021607481772,
+  "chyba_hlasena": 2.0290245797339157,
+  "mdd": 5.681268823254964,
+  "se_nad_17": 0.99,
+  "f1": 0.3910532422765195,
+  "hruba_sila_rozdil": 0.0,
+  "zavery": {
+   "lépe": 496,
+   "nerozhodnuto": 3,
+   "prakticky stejně": 1
+  }
+ },
+ "kratka_pamet, F2 obvykly": {
+  "prumer": 0.8023837464724605,
+  "rozptyl": 0.3505419375585333,
+  "nad_2_body": 0.0
+ },
+ "kratka_pamet, F2 umi8": {
+  "prumer": -10.385701969886854,
+  "rozptyl": 0.928425378278123,
+  "nad_2_body": 0.0
+ },
+ "kratka_pamet, F2 stara_chyba": {
+  "prumer": -10.505111765891836,
+  "rozptyl": 0.9226445738884769,
+  "nad_2_body": 0.0
+ }
+}

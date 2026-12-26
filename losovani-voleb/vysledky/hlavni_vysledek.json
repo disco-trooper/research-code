@@ -1,0 +1,121 @@
+{
+ "druh": "ostrý běh",
+ "dokonceno": "2026-12-24T17:44:21+01:00",
+ "zamek_sha256": "4b3bb741befef982ac2d386df7f56d148f8d58222110a54019aba52981b57427",
+ "hlavni": {
+  "losovani": 3191,
+  "pozorovano": 562,
+  "ocekavano": 542.24,
+  "p": 0.17627209364676474,
+  "p_opacny_smer": 0.8358296078908509,
+  "odhad_podilu": 0.007459187637414086,
+  "horni_mez_95": 0.020993947982788086
+ },
+ "nalez": false,
+ "zaver": "Odchylku jsme nenašli. Horní mez podílu (95 %): 2.10 %.",
+ "vedlejsi": {
+  "s_dvema_znamymi_obcemi": {
+   "losovani": 3198,
+   "pozorovano": 567,
+   "ocekavano": 543.28,
+   "p": 0.13180885350172528,
+   "p_opacny_smer": 0.8781003885765444,
+   "odhad_podilu": 0.008935725364001768,
+   "horni_mez_95": 0.022490501403808594
+  },
+  "tentyz_urad": {
+   "pro_sebe": {
+    "losovani": 1933,
+    "pozorovano": 288,
+    "ocekavano": 304.06,
+    "p": 0.8543236974298115,
+    "p_opacny_smer": 0.16095008666342744,
+    "odhad_podilu": 0.0,
+    "horni_mez_95": 0.0064241886138916016
+   },
+   "pro_jine_obce": {
+    "losovani": 11189,
+    "pozorovano": 3755,
+    "ocekavano": 3669.16,
+    "p": 0.036508606824965685,
+    "p_opacny_smer": 0.9651366737736822,
+    "odhad_podilu": 0.01141491354791706,
+    "horni_mez_95": 0.022016286849975586
+   }
+  },
+  "nejsilnejsi_souper": {
+   "losovani": 1884,
+   "pozorovano": 343,
+   "ocekavano": 320.16,
+   "p": 0.08084911937283983,
+   "p_opacny_smer": 0.9280181693808532,
+   "odhad_podilu": 0.014604353757314927,
+   "horni_mez_95": 0.032599687576293945
+  },
+  "starosta_na_cisle_2": {
+   "losovani": 3191,
+   "pozorovano": 602,
+   "ocekavano": 542.24,
+   "p": 0.0023637944442845855,
+   "p_opacny_smer": 0.997960566713155,
+   "odhad_podilu": 0.022560607376669862,
+   "horni_mez_95": 0.03646230697631836
+  },
+  "po_volbach": {
+   "2006": {
+    "losovani": 523,
+    "pozorovano": 89,
+    "ocekavano": 94.98,
+    "p": 0.770821423253486,
+    "p_opacny_smer": 0.26619536083866385,
+    "odhad_podilu": 0.0,
+    "horni_mez_95": 0.021391630172729492
+   },
+   "2010": {
+    "losovani": 546,
+    "pozorovano": 80,
+    "ocekavano": 84.69,
+    "p": 0.7306982893474676,
+    "p_opacny_smer": 0.3109909594612782,
+    "odhad_podilu": 0.0,
+    "horni_mez_95": 0.021631240844726562
+   },
+   "2014": {
+    "losovani": 568,
+    "pozorovano": 91,
+    "ocekavano": 85.32,
+    "p": 0.2651099088563923,
+    "p_opacny_smer": 0.7719499495689279,
+    "odhad_podilu": 0.01176187303558311,
+    "horni_mez_95": 0.04366254806518555
+   },
+   "2018": {
+    "losovani": 554,
+    "pozorovano": 93,
+    "ocekavano": 90.61,
+    "p": 0.4073939867211904,
+    "p_opacny_smer": 0.6372855271240313,
+    "odhad_podilu": 0.005159323225401244,
+    "horni_mez_95": 0.03835439682006836
+   },
+   "2022": {
+    "losovani": 564,
+    "pozorovano": 113,
+    "ocekavano": 107.3,
+    "p": 0.2804765418581083,
+    "p_opacny_smer": 0.755095603033802,
+    "odhad_podilu": 0.01247011203865793,
+    "horni_mez_95": 0.04835224151611328
+   },
+   "2026": {
+    "losovani": 436,
+    "pozorovano": 96,
+    "ocekavano": 79.34,
+    "p": 0.02148006302077001,
+    "p_opacny_smer": 0.9840521617926108,
+    "odhad_podilu": 0.046707062195294774,
+    "horni_mez_95": 0.08895397186279297
+   }
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "obrazů se stejnou orientací v obou průchodech": [
+  46,
+  390
+ ],
+ "zkušebních oken s víc než 5 % krajních hodnot": 3,
+ "základ": {
+  "umělé meze 2 m": {
+   "n": 50,
+   "nalezeno": 61.0
+  },
+  "umělé meze všechny": {
+   "n": 100,
+   "nalezeno": 56.5
+  },
+  "dochované": {
+   "n": 70,
+   "nalezeno": 62.1
+  },
+  "styky": {
+   "n": 100,
+   "nalezeno": 6.0
+  }
+ },
+ "bez stejné orientace": {
+  "umělé meze 2 m": {
+   "n": 44,
+   "nalezeno": 62.5
+  },
+  "umělé meze všechny": {
+   "n": 88,
+   "nalezeno": 60.8
+  },
+  "dochované": {
+   "n": 59,
+   "nalezeno": 63.6
+  },
+  "styky": {
+   "n": 88,
+   "nalezeno": 5.7
+  }
+ },
+ "bez oken s krajními hodnotami": {
+  "umělé meze 2 m": {
+   "n": 50,
+   "nalezeno": 61.0
+  },
+  "umělé meze všechny": {
+   "n": 100,
+   "nalezeno": 56.5
+  },
+  "dochované": {
+   "n": 70,
+   "nalezeno": 62.1
+  },
+  "styky": {
+   "n": 97,
+   "nalezeno": 6.2
+  }
+ },
+ "dosah 4 m": {
+  "umělé meze 2 m": {
+   "n": 50,
+   "nalezeno": 61.0
+  },
+  "umělé meze všechny": {
+   "n": 100,
+   "nalezeno": 56.0
+  },
+  "dochované": {
+   "n": 70,
+   "nalezeno": 56.4
+  },
+  "styky": {
+   "n": 100,
+   "nalezeno": 6.0
+  }
+ },
+ "dosah 10 m": {
+  "umělé meze 2 m": {
+   "n": 50,
+   "nalezeno": 63.0
+  },
+  "umělé meze všechny": {
+   "n": 100,
+   "nalezeno": 58.0
+  },
+  "dochované": {
+   "n": 70,
+   "nalezeno": 71.4
+  },
+  "styky": {
+   "n": 100,
+   "nalezeno": 8.5
+  }
+ },
+ "jen třída M": {
+  "umělé meze 2 m": {
+   "n": 50,
+   "nalezeno": 61.0
+  },
+  "umělé meze všechny": {
+   "n": 100,
+   "nalezeno": 56.5
+  },
+  "dochované": {
+   "n": 70,
+   "nalezeno": 51.4
+  },
+  "styky": {
+   "n": 100,
+   "nalezeno": 6.0
+  }
+ },
+ "jakákoli značka": {
+  "umělé meze 2 m": {
+   "n": 50,
+   "nalezeno": 82.0
+  },
+  "umělé meze všechny": {
+   "n": 100,
+   "nalezeno": 80.0
+  },
+  "dochované": {
+   "n": 70,
+   "nalezeno": 80.7
+  },
+  "styky": {
+   "n": 100,
+   "nalezeno": 54.5
+  }
+ },
+ "umělé meze 2 m podle |kontrastu| (0–255)": {
+  "pod 18": {
+   "n": 17,
+   "nalezeno": 11.8
+  },
+  "18 a víc": {
+   "n": 33,
+   "nalezeno": 86.4
+  }
+ }
+}

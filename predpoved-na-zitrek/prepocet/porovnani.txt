@@ -1,0 +1,11 @@
+konečné čtení: liší se 286 polí, z toho mimo sporná 0
+  ze sporných 393 má autor: program=druhé 1 , program=třetí 285 , chybí 107
+období 1: použitelné 99.36%, shoda program–model 96.76%, jen jedno z prvních dvou 3.63%, po třetím chybí 0.39%, kontrolních 150, chyb ano/ne 0, chyb na tři stupně 1
+období 2: použitelné 99.81%, shoda program–model 96.33%, jen jedno z prvních dvou 3.91%, po třetím chybí 0.11%, kontrolních 150, chyb ano/ne 0, chyb na tři stupně 0
+pole stojící jen na dvou modelech Claude proti programu: 7025 (8.3% z 84360)
+
+moje čtení, moje stanice           hlavní +1.14 (SE 0.92) 95% [-0.75; +3.03] 90% [-0.43; +2.71] | kontrola +2.87 (SE 0.98) 90% [+1.20; +4.54] | df 28 | nerozhodnuto
+jeho čtení, moje stanice           hlavní +1.12 (SE 0.92) 95% [-0.77; +3.00] 90% [-0.45; +2.68] | kontrola +2.86 (SE 0.98) 90% [+1.19; +4.54] | df 28 | nerozhodnuto
+jeho čtení, jeho stanice           hlavní +1.11 (SE 0.91) 95% [-0.76; +2.97] 90% [-0.44; +2.65] | kontrola +2.83 (SE 0.98) 90% [+1.17; +4.49] | df 28 | nerozhodnuto
+období 1 a 2 po oblastech: {'ENY': (np.float64(10.58), np.float64(13.42)), 'EPA': (np.float64(10.6), np.float64(12.15)), 'MD': (np.float64(11.62), np.float64(11.92)), 'NJ': (np.float64(10.54), np.float64(11.72)), 'OH': (np.float64(6.12), np.float64(8.06)), 'VA': (np.float64(11.49), np.float64(10.76)), 'WAS': (np.float64(11.57), np.float64(12.16)), 'WNY': (np.float64(7.45), np.float64(8.64))}
+jen déšť bez výhrady: -0.79

@@ -1,0 +1,7 @@
+[project]
+name = "losovani-zkouska"
+version = "0"
+requires-python = ">=3.11"
+dependencies = ["polars", "numpy", "scipy", "pypdf", "requests", "beautifulsoup4", "lxml"]
+[tool.uv]
+package = false

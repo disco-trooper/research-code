@@ -1,0 +1,20 @@
+# prepocet.py
+mesta: QFLAG {' ': 144622, 'I': 38} SFLAG {'r': 126980, 'G': 1984, 'E': 15696}
+odlehle: QFLAG {' ': 501653, 'I': 327, 'O': 3, 'T': 1, 'D': 104, 'G': 1} SFLAG {'r': 469534, 'G': 12535, 'S': 458, 'E': 19562}
+1) chyba mesta 0.0348 odlehle 0.0249 rozdil 0.0359 korelace 0.31
+   vlozeno 0,1: prumer prirustku 0.1002, prukaznych 0.820
+3) plan                     sd 0.0348, korelace s planem 1.00
+3) prumer mesta po dnech    sd 0.0347, korelace s planem 1.00
+3) vahy 1/rozptyl           sd 0.0345, korelace s planem 0.96
+3) jen uplnejsi stanice     sd 0.0448, korelace s planem 0.76
+3) median stanic            sd 0.0398, korelace s planem 0.86
+3) oriznuti 3 sigma         sd 0.0345, korelace s planem 1.00
+3) mesta minus odlehle      sd 0.0359, korelace s planem 0.75
+   aspon jedna varianta 'prukazna': 0.132; bez rozdilu mest a odlehlych 0.109
+2) VAR: nejvetsi vlastni cislo 0.75
+   autokorelace lag 1,2,5,6,7: data [0.272, 0.073, -0.06, -0.079, -0.089] umela [0.224, 0.02, -0.074, -0.075, -0.075]
+   VAR, 1500 opakovani: falesne nalezy p<=.05 0.0540, p<=.01 0.0107, pravidlo 1.96sd 0.0567; chyba se vsemi dny 0.0351; sila 0,1 0.805; pokryti 95% intervalu 0.948
+   placebo 1945-90, 600 oken (prekryvaji se): falesne nalezy p<=.05 0.043; chyba 0.0338; stanic 28-28
+# rozdil_mesta_odlehle.py
+VAR: rozdil falesne 0.060, chyba 0.0344, sila 0,1 0.852, mesta i rozdil soucasne 0.774 (500 opakovani)
+placebo: rozdil falesne 0.053 (300 prekryvajicich se oken)

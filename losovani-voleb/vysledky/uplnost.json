@@ -1,0 +1,86 @@
+{
+ "2006": {
+  "vse": {
+   "zastupitelstev_obvodu": 6390,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  },
+  "vlastni_urad": {
+   "zastupitelstev_obvodu": 659,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  }
+ },
+ "2010": {
+  "vse": {
+   "zastupitelstev_obvodu": 6397,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  },
+  "vlastni_urad": {
+   "zastupitelstev_obvodu": 665,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  }
+ },
+ "2014": {
+  "vse": {
+   "zastupitelstev_obvodu": 6388,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  },
+  "vlastni_urad": {
+   "zastupitelstev_obvodu": 643,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  }
+ },
+ "2018": {
+  "vse": {
+   "zastupitelstev_obvodu": 6389,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  },
+  "vlastni_urad": {
+   "zastupitelstev_obvodu": 637,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  }
+ },
+ "2022": {
+  "vse": {
+   "zastupitelstev_obvodu": 6388,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  },
+  "vlastni_urad": {
+   "zastupitelstev_obvodu": 633,
+   "duplicity": 0,
+   "mezery": 0,
+   "nekladne": 0
+  }
+ },
+ "2026": {
+  "vse": {
+   "zastupitelstev_obvodu": 6394,
+   "duplicity": 0,
+   "mezery": 1,
+   "nekladne": 0
+  },
+  "vlastni_urad": {
+   "zastupitelstev_obvodu": 485,
+   "duplicity": 0,
+   "mezery": 1,
+   "nekladne": 0
+  }
+ }
+}

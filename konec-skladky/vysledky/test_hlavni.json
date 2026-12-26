@@ -1,0 +1,37 @@
+{
+ "skupin": 110,
+ "pokusu": 1000,
+ "podil 0.25, podobnost 0.05": {
+  "pokryti": 0.962,
+  "posun_bodu": 0.01
+ },
+ "podil 0.5, podobnost 0.05": {
+  "pokryti": 0.975,
+  "posun_bodu": -0.13
+ },
+ "podil 0.75, podobnost 0.05": {
+  "pokryti": 0.946,
+  "posun_bodu": 0.27
+ },
+ "podil 0.9, podobnost 0.05": {
+  "pokryti": 0.964,
+  "posun_bodu": 0.02
+ },
+ "podil 0.25, podobnost 0.2": {
+  "pokryti": 0.934,
+  "posun_bodu": 0.38
+ },
+ "podil 0.5, podobnost 0.2": {
+  "pokryti": 0.931,
+  "posun_bodu": -0.18
+ },
+ "podil 0.75, podobnost 0.2": {
+  "pokryti": 0.939,
+  "posun_bodu": -0.06
+ },
+ "podil 0.9, podobnost 0.2": {
+  "pokryti": 0.946,
+  "posun_bodu": 0.06
+ },
+ "P8": true
+}

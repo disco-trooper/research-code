@@ -1,0 +1,32 @@
+{
+ "kalendaru": 5000,
+ "seed": 19311201,
+ "chyba_C": {
+  "prumyslova": 0.0345,
+  "z toho tezky prumysl (A)": 0.0618,
+  "odlehla": 0.0247,
+  "mimo_SSSR": 0.05,
+  "prumyslova minus odlehla": 0.0358,
+  "prumyslova pred 1936": 0.0538,
+  "prumyslova od 1936": 0.0445
+ },
+ "stanic": {
+  "prumyslova": 28,
+  "z toho tezky prumysl (A)": 7,
+  "odlehla": 100,
+  "mimo_SSSR": 81
+ },
+ "vlozeno_0.1": {
+  "prumer": 0.1002,
+  "min": 0.0998,
+  "max": 0.1006,
+  "podil_nalezenych_5pct": 0.822,
+  "kalendaru": 500
+ },
+ "nejmensi_rozdil_80pct_sila": 0.097,
+ "podminky": {
+  "stanice": true,
+  "chyba<=0.05": true,
+  "vlozeno 0.08-0.12": true
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "zaklad, umění 0": {
+  "chyba": 0.56,
+  "mdd": 1.56
+ },
+ "zaklad, umění 0.5": {
+  "chyba": 0.67,
+  "mdd": 1.87
+ },
+ "kraje_shodne, umění 0": {
+  "chyba": 0.6,
+  "mdd": 1.69
+ },
+ "kraje_shodne, umění 0.5": {
+  "chyba": 0.84,
+  "mdd": 2.35
+ },
+ "kraje_shodne_delsi_pamet, umění 0": {
+  "chyba": 0.46,
+  "mdd": 1.29
+ },
+ "kraje_shodne_delsi_pamet, umění 0.5": {
+  "chyba": 0.62,
+  "mdd": 1.74
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "vahy": [
+  0.753,
+  0.247
+ ],
+ "nasobek_chyby": 2.51,
+ "Z": 0.674,
+ "Z_sad": [
+  0.895,
+  0.0
+ ],
+ "otisky": {
+  "prc_hicp_aind.tsv.gz": "33dd456097291515422f36e5851e893a6e4433cb79b90270afb42a32bfac8bc3",
+  "sts_inppd_a.tsv.gz": "8c62e931f05ede6110707502a9bad777479ffd1ac5160a26990e0f457e996aeb",
+  "statcan-18100266.zip": "33c984ca7d2c9e5c8adb98b5bcf4236123a74a990df64f3b7febe96c398eb6c9",
+  "boj/0000.csv": "f6212a56d148270eadcac5675f3af08cc7e62458a4b2bde5013dc789f3882b93",
+  "boj/0100.csv": "04ae523993cddaf8e3b81f585954920c5c46a188e595a449b8e30ce3b5f3fb41",
+  "boj/0200.csv": "ea8bff52f868f865123e706f4429777909ab334f327088b4abbb533a163d2fa0",
+  "boj/0300.csv": "72933eefb778f8664657440a58f9ce62e1c2b3cdb1bb18ffd4285560ff4541ff",
+  "boj/0400.csv": "fe8f71819891921e9ea0d50ab9a5a0fbd02c6a1f928b09554ee4b1a8a3e789d6",
+  "boj/meta.json": "e50086d468d63afaa4a9ae4a7fc9f1d8d9ffcfb0108e84a57931fdcb693ee46e"
+ }
+}

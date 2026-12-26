@@ -1,0 +1,335 @@
+{
+ "popis": {
+  "spotrebitel": {
+   "zemi": 23,
+   "polozek": 66,
+   "skupin": 9,
+   "rad": 1143,
+   "se_znackou": 58,
+   "smerodatna_odchylka_spolecneho_tempa": [
+    1.53,
+    1.61
+   ],
+   "smerodatna_odchylka_vlastniho_tempa_zeme": [
+    1.55,
+    1.27
+   ],
+   "podil_5_nejsilnejsich": 0.362,
+   "latka": {
+    "Z": 0.8945453793185255,
+    "Z_bez_meze": 0.8945453793185255,
+    "obdobi": [
+     {
+      "obdobi": [
+       1996,
+       2005
+      ],
+      "rocni_vykyv": 1.058713244261398,
+      "zavislost_let": 0.3800000000000011
+     },
+     {
+      "obdobi": [
+       2005,
+       2015
+      ],
+      "rocni_vykyv": 1.3224149674672925,
+      "zavislost_let": 0.280000000000001
+     }
+    ]
+   }
+  },
+  "vyrobce": {
+   "zemi": 4,
+   "polozek": 105,
+   "skupin": 12,
+   "rad": 270,
+   "se_znackou": 0,
+   "smerodatna_odchylka_spolecneho_tempa": [
+    0.73
+   ],
+   "smerodatna_odchylka_vlastniho_tempa_zeme": [
+    0.81
+   ],
+   "podil_5_nejsilnejsich": 0.551,
+   "latka": {
+    "Z": 0.0,
+    "Z_bez_meze": -0.2869343582433914,
+    "obdobi": [
+     {
+      "obdobi": [
+       2000,
+       2012
+      ],
+      "rocni_vykyv": 2.633570025873723,
+      "zavislost_let": 0.09000000000000086
+     }
+    ]
+   }
+  }
+ },
+ "nasobky_95": {
+  "skutečné tvary, S=0.0": 2.299120155628192,
+  "skutečné tvary, S=0.25": 2.296495100749801,
+  "skutečné tvary, S=0.5": 2.2780339009745445,
+  "skutečné tvary, S=0.75": 2.2057143557849606,
+  "skutečné tvary, S=1.0": 2.147257703637115,
+  "hladký, S=0.0": 2.5096829218962506,
+  "hladký, S=0.25": 2.473218648849734,
+  "hladký, S=0.5": 2.4170697283251203,
+  "hladký, S=0.75": 2.3977428908400005,
+  "hladký, S=1.0": 2.2021986395047537
+ },
+ "svetu": 4000,
+ "svety": {
+  "skutečné tvary, S=0.0": {
+   "prumer": -0.0,
+   "chyba": 0.087,
+   "pokryti": 0.96825,
+   "nad_pul": 0.0,
+   "pod_pul": 0.9925,
+   "padla_0": 0.0155,
+   "padlo_Z": 1.0,
+   "nevime_nebo_bez_zaveru": 0.00675,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.00675
+   },
+   "vety": {
+    "většina zmizela": 0.986,
+    "bez závěru": 0.00675,
+    "padlo stálé tempo": 0.0065,
+    "oba tábory": 0.00075
+   }
+  },
+  "skutečné tvary, S=0.25": {
+   "prumer": 0.251,
+   "chyba": 0.086,
+   "pokryti": 0.9645,
+   "nad_pul": 0.0,
+   "pod_pul": 0.6465,
+   "padla_0": 0.6485,
+   "padlo_Z": 0.97,
+   "nevime_nebo_bez_zaveru": 0.015,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.00875
+   },
+   "vety": {
+    "většina zmizela": 0.6415,
+    "oba tábory": 0.236,
+    "padlo stálé tempo": 0.084,
+    "padlo střídání": 0.0235,
+    "bez závěru": 0.00875,
+    "nevíme": 0.00625
+   }
+  },
+  "skutečné tvary, S=0.5": {
+   "prumer": 0.5,
+   "chyba": 0.083,
+   "pokryti": 0.96375,
+   "nad_pul": 0.0155,
+   "pod_pul": 0.02075,
+   "padla_0": 0.99475,
+   "padlo_Z": 0.3985,
+   "nevime_nebo_bez_zaveru": 0.00825,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.0055
+   },
+   "vety": {
+    "padlo střídání": 0.579,
+    "oba tábory": 0.375,
+    "většina zmizela": 0.02075,
+    "většina vydržela": 0.0155,
+    "bez závěru": 0.0055,
+    "nevíme": 0.00275,
+    "padlo stálé tempo": 0.0015
+   }
+  },
+  "skutečné tvary, S=0.75": {
+   "prumer": 0.753,
+   "chyba": 0.074,
+   "pokryti": 0.975,
+   "nad_pul": 0.7765,
+   "pod_pul": 0.0,
+   "padla_0": 1.0,
+   "padlo_Z": 0.00125,
+   "nevime_nebo_bez_zaveru": 0.01075,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.01075
+   },
+   "vety": {
+    "většina vydržela": 0.769,
+    "padlo střídání": 0.219,
+    "bez závěru": 0.01075,
+    "oba tábory": 0.00125
+   }
+  },
+  "skutečné tvary, S=1.0": {
+   "prumer": 1.006,
+   "chyba": 0.069,
+   "pokryti": 0.9775,
+   "nad_pul": 0.99825,
+   "pod_pul": 0.0,
+   "padla_0": 1.0,
+   "padlo_Z": 0.0,
+   "nevime_nebo_bez_zaveru": 0.0125,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.0125
+   },
+   "vety": {
+    "většina vydržela": 0.98625,
+    "bez závěru": 0.0125,
+    "padlo střídání": 0.00125
+   }
+  },
+  "skutečné tvary, S=0.674": {
+   "prumer": 0.676,
+   "chyba": 0.077,
+   "pokryti": 0.97375,
+   "nad_pul": 0.437,
+   "pod_pul": 0.0,
+   "padla_0": 1.0,
+   "padlo_Z": 0.0135,
+   "nevime_nebo_bez_zaveru": 0.00775,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.00775
+   },
+   "vety": {
+    "padlo střídání": 0.54575,
+    "většina vydržela": 0.43375,
+    "oba tábory": 0.01275,
+    "bez závěru": 0.00775
+   }
+  },
+  "hladký, S=0.0": {
+   "prumer": 0.001,
+   "chyba": 0.13,
+   "pokryti": 0.957,
+   "nad_pul": 0.0,
+   "pod_pul": 0.891,
+   "padla_0": 0.022,
+   "padlo_Z": 0.97625,
+   "nevime_nebo_bez_zaveru": 0.0605,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.039,
+    "konec 2019 posune S o víc než 0,25": 0.001
+   },
+   "vety": {
+    "většina zmizela": 0.858,
+    "padlo stálé tempo": 0.0735,
+    "bez závěru": 0.03925,
+    "nevíme": 0.02125,
+    "oba tábory": 0.00675,
+    "padlo střídání": 0.00125
+   }
+  },
+  "hladký, S=0.25": {
+   "prumer": 0.252,
+   "chyba": 0.126,
+   "pokryti": 0.9565,
+   "nad_pul": 0.0,
+   "pod_pul": 0.41925,
+   "padla_0": 0.41925,
+   "padlo_Z": 0.80325,
+   "nevime_nebo_bez_zaveru": 0.12175,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.03925,
+    "konec 2019 posune S o víc než 0,25": 0.0005
+   },
+   "vety": {
+    "většina zmizela": 0.407,
+    "padlo stálé tempo": 0.186,
+    "oba tábory": 0.182,
+    "padlo střídání": 0.10325,
+    "nevíme": 0.082,
+    "bez závěru": 0.03975
+   }
+  },
+  "hladký, S=0.5": {
+   "prumer": 0.499,
+   "chyba": 0.116,
+   "pokryti": 0.959,
+   "nad_pul": 0.018,
+   "pod_pul": 0.023,
+   "padla_0": 0.93325,
+   "padlo_Z": 0.27225,
+   "nevime_nebo_bez_zaveru": 0.07225,
+   "duvody_bez_zaveru": {
+    "konec 2019 posune S o víc než 0,25": 0.002,
+    "sady se liší o víc než 0,5": 0.0315
+   },
+   "vety": {
+    "padlo střídání": 0.64375,
+    "oba tábory": 0.222,
+    "nevíme": 0.03925,
+    "bez závěru": 0.033,
+    "padlo stálé tempo": 0.02225,
+    "většina zmizela": 0.02225,
+    "většina vydržela": 0.0175
+   }
+  },
+  "hladký, S=0.75": {
+   "prumer": 0.752,
+   "chyba": 0.099,
+   "pokryti": 0.958,
+   "nad_pul": 0.57775,
+   "pod_pul": 0.0,
+   "padla_0": 0.9995,
+   "padlo_Z": 0.00575,
+   "nevime_nebo_bez_zaveru": 0.03025,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.0295,
+    "konec 2019 posune S o víc než 0,25": 0.00125,
+    "tříleté hranice posunou S o víc než 0,25": 0.00125
+   },
+   "vety": {
+    "většina vydržela": 0.56425,
+    "padlo střídání": 0.4,
+    "bez závěru": 0.03,
+    "oba tábory": 0.0055,
+    "nevíme": 0.00025
+   }
+  },
+  "hladký, S=1.0": {
+   "prumer": 1.007,
+   "chyba": 0.089,
+   "pokryti": 0.96425,
+   "nad_pul": 0.99225,
+   "pod_pul": 0.0,
+   "padla_0": 0.999,
+   "padlo_Z": 0.0,
+   "nevime_nebo_bez_zaveru": 0.03125,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.031,
+    "tříleté hranice posunou S o víc než 0,25": 0.00375,
+    "konec 2019 posune S o víc než 0,25": 0.00075
+   },
+   "vety": {
+    "většina vydržela": 0.964,
+    "bez závěru": 0.03125,
+    "padlo střídání": 0.00475
+   }
+  },
+  "hladký, S=0.674": {
+   "prumer": 0.674,
+   "chyba": 0.105,
+   "pokryti": 0.9575,
+   "nad_pul": 0.27175,
+   "pod_pul": 0.0,
+   "padla_0": 0.99675,
+   "padlo_Z": 0.0265,
+   "nevime_nebo_bez_zaveru": 0.036,
+   "duvody_bez_zaveru": {
+    "sady se liší o víc než 0,5": 0.0325,
+    "konec 2019 posune S o víc než 0,25": 0.00125,
+    "tříleté hranice posunou S o víc než 0,25": 0.00125
+   },
+   "vety": {
+    "padlo střídání": 0.67475,
+    "většina vydržela": 0.26275,
+    "bez závěru": 0.0335,
+    "oba tábory": 0.02625,
+    "nevíme": 0.0025,
+    "padlo stálé tempo": 0.00025
+   }
+  }
+ }
+}

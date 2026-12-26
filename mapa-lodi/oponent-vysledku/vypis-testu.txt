@@ -1,0 +1,119 @@
+=== TEST 1: kolik A by přešlo práh i se správnými počty, % A (nejvýhodnější odhad)
+GB 0.000 0.000 0.003 0.031 0.143 nejvyšší h/km²/měsíc ve W 23929
+NO 0.000 0.000 0.016 0.133 0.496 nejvyšší h/km²/měsíc ve W 34149
+IT 0.000 0.000 0.005 0.050 0.188 nejvyšší h/km²/měsíc ve W 21522
+GR 0.000 0.000 0.005 0.041 0.212 nejvyšší h/km²/měsíc ve W 37030
+SE 0.000 0.000 0.003 0.050 0.156 nejvyšší h/km²/měsíc ve W 11930
+FR 0.000 0.000 0.002 0.034 0.132 nejvyšší h/km²/měsíc ve W 45647
+ES 0.000 0.001 0.012 0.097 0.319 nejvyšší h/km²/měsíc ve W 53343
+DK 0.000 0.001 0.014 0.063 0.249 nejvyšší h/km²/měsíc ve W 39334
+IE 0.000 0.000 0.000 0.014 0.049 nejvyšší h/km²/měsíc ve W 14250
+FI 0.000 0.000 0.006 0.084 0.232 nejvyšší h/km²/měsíc ve W 7838
+HR 0.000 0.000 0.009 0.029 0.099 nejvyšší h/km²/měsíc ve W 8207
+NL 0.000 0.002 0.023 0.082 1.123 nejvyšší h/km²/měsíc ve W 35719
+PT 0.000 0.000 0.001 0.040 0.194 nejvyšší h/km²/měsíc ve W 11735
+DE 0.000 0.000 0.023 0.116 0.539 nejvyšší h/km²/měsíc ve W 16770
+EE 0.000 0.000 0.004 0.038 0.151 nejvyšší h/km²/měsíc ve W 5348
+RO 0.000 0.000 0.027 0.046 0.285 nejvyšší h/km²/měsíc ve W 14230
+LV 0.000 0.000 0.001 0.012 0.073 nejvyšší h/km²/měsíc ve W 5267
+PL 0.000 0.000 0.005 0.010 0.057 nejvyšší h/km²/měsíc ve W 13820
+BG 0.000 0.000 0.003 0.053 0.256 nejvyšší h/km²/měsíc ve W 6284
+AL 0.000 0.000 0.000 0.028 0.165 nejvyšší h/km²/měsíc ve W 4259
+LT 0.000 0.000 0.036 0.107 0.405 nejvyšší h/km²/měsíc ve W 11045
+ME 0.000 0.000 0.060 0.060 0.133 nejvyšší h/km²/měsíc ve W 10035
+BE 0.000 0.000 0.000 0.024 1.153 nejvyšší h/km²/měsíc ve W 11538
+SI 0.000 0.000 0.000 0.477 11.041 nejvyšší h/km²/měsíc ve W 3986
+BA – – – – – nejvyšší h/km²/měsíc ve W 423
+CELEK 0.0000 0.0002 0.0079 0.0598 0.2554 km² [0.0000e+00 2.0000e+00 7.6800e+01 5.8150e+02 2.4828e+03] četnosti (1, 10, 60, 360, 1800)
+nejvyšší hodnota 53343 -> 3.95 milionu hlášení při 1/h; nutná četnost 5.3/h
+5 % A by prošlo až při 28726 hlášeních za hodinu
+
+=== TEST 2: podíl nadprahových buněk v pořadí, kontrola posunutým řádkem
+GB 882094 v pořadí 70.7 %, kontrola 0.01 % ZČÁSTI
+NO 973321 v pořadí 75.8 %, kontrola 0.01 % ZČÁSTI
+IT 456488 v pořadí 68.8 %, kontrola 0.02 % ZČÁSTI
+GR 415569 v pořadí 72.7 %, kontrola 0.01 % ZČÁSTI
+SE 458081 v pořadí 77.4 %, kontrola 0.02 % ZČÁSTI
+FR 346752 v pořadí 76.4 %, kontrola 0.05 % ZČÁSTI
+ES 266597 v pořadí 71.0 %, kontrola 0.04 % ZČÁSTI
+DK 313804 v pořadí 62.5 %, kontrola 0.01 % ZČÁSTI
+IE 151575 v pořadí 88.3 %, kontrola 0.01 % ZČÁSTI
+FI 179784 v pořadí 85.9 %, kontrola 0.09 % ZČÁSTI
+HR 112741 v pořadí 77.0 %, kontrola 0.03 % ZČÁSTI
+NL 125409 v pořadí 44.2 %, kontrola 0.00 % NEPROKÁZÁNA
+PT 93476 v pořadí 71.8 %, kontrola 0.04 % ZČÁSTI
+DE 104354 v pořadí 52.2 %, kontrola 0.01 % ZČÁSTI
+EE 108593 v pořadí 81.7 %, kontrola 0.11 % ZČÁSTI
+RO 68840 v pořadí 85.5 %, kontrola 0.01 % ZČÁSTI
+LV 74443 v pořadí 89.0 %, kontrola 0.05 % ZČÁSTI
+PL 63196 v pořadí 81.0 %, kontrola 0.04 % ZČÁSTI
+BG 42651 v pořadí 86.0 %, kontrola 0.02 % ZČÁSTI
+AL 25800 v pořadí 86.6 %, kontrola 0.03 % ZČÁSTI
+LT 17725 v pořadí 83.2 %, kontrola 0.01 % ZČÁSTI
+ME 8523 v pořadí 85.3 %, kontrola 0.01 % ZČÁSTI
+BE 7175 v pořadí 13.9 %, kontrola 0.00 % NEPROKÁZÁNA
+SI 500 v pořadí 23.4 %, kontrola 0.00 % NEPROKÁZÁNA
+BA žádná nadprahová buňka
+
+=== TEST 3: klidné vyřazené moře: nejmenší možné / skutečné / náhodné, km²; podíl nejmenšího ve skutečném
+práh 0.25: [  9430. 173019. 364104.] nutných 5.5 %, proti náhodě -52.5 %, klidné ztraceno 16.7 %, rušné ztraceno 57.0 %
+práh 1: [320787. 525578. 678400.] nutných 61.0 %, proti náhodě -22.5 %, klidné ztraceno 29.4 %, rušné ztraceno 68.5 %
+   GB 111413.0 124070.0 143535.0 nutných 89.8 %
+   NO 102898.0 114458.0 125567.0 nutných 89.9 %
+   IT 74619.0 86898.0 89988.0 nutných 85.9 %
+   GR 81585.0 85011.0 89523.0 nutných 96.0 %
+   SE 57697.0 61432.0 65321.0 nutných 93.9 %
+   FR 54392.0 60449.0 63360.0 nutných 90.0 %
+   ES 42469.0 47123.0 49158.0 nutných 90.1 %
+   DK 37445.0 40085.0 43381.0 nutných 93.4 %
+   IE 26410.0 26986.0 28048.0 nutných 97.9 %
+   FI 21612.0 23161.0 24561.0 nutných 93.3 %
+   HR 18850.0 21018.0 21622.0 nutných 89.7 %
+   NL 12153.0 13702.0 17994.0 nutných 88.7 %
+   PT 15649.0 17416.0 17905.0 nutných 89.9 %
+   DE 10656.0 12833.0 13745.0 nutných 83.0 %
+   EE 14512.0 14719.0 15623.0 nutných 98.6 %
+   RO 14598.0 14663.0 14783.0 nutných 99.6 %
+   LV 11646.0 11698.0 11990.0 nutných 99.6 %
+   PL 9664.0 9998.0 10348.0 nutných 96.7 %
+   BG 8818.0 8866.0 8952.0 nutných 99.4 %
+   AL 5724.0 5782.0 5825.0 nutných 99.0 %
+   LT 2660.0 2708.0 2825.0 nutných 98.2 %
+   ME 1760.0 1881.0 1873.0 nutných 93.6 %
+   BE 0.0 218.0 305.0 nutných 0.0 %
+   SI 0.0 7.0 25.0 nutných 0.0 %
+   BA 0.0 0.0 0.0 –
+práh 3: [737229. 805181. 866254.] nutných 91.6 %, proti náhodě -7.1 %, klidné ztraceno 36.5 %, rušné ztraceno 70.9 %
+práh 10: [919422. 935101. 948837.] nutných 98.3 %, proti náhodě -1.4 %, klidné ztraceno 39.1 %, rušné ztraceno 70.1 %
+
+=== TEST 4a: text proti CSV
+řádků 27, chyb 0
+
+=== TEST 4b, 4c: přepočet čísel a verdiktů
+   GB sleduje pevný
+   NO sleduje pevný
+   IT nerozliší mění se: 0,25=sleduje, 1=sleduje
+   GR sleduje mění se: 10=nerozliší
+   SE sleduje mění se: 10=nerozliší
+   FR nerozliší mění se: 0,25=sleduje, 1=sleduje, 10=sleduje, 2017=sleduje
+   ES nerozliší mění se: 0,25=sleduje, 1=sleduje
+   DK sleduje pevný
+   IE sleduje pevný
+   FI jen lodě mění se: 1=sleduje, 2018=sleduje, 2019=sleduje
+   HR nerozliší mění se: 0,25=jen lodě, 1=jen lodě
+   NL sleduje pevný
+   PT nerozliší mění se: 0,25=sleduje
+   DE nerozliší mění se: 0,25=sleduje, 1=sleduje
+   EE sleduje pevný
+   RO sleduje pevný
+   LV sleduje pevný
+   PL sleduje pevný
+   BG nerozliší mění se: 0,25=sleduje
+   AL sleduje mění se: 2019=nerozliší
+   LT sleduje mění se: 10=nerozliší
+   ME nerozliší pevný
+   BE sleduje mění se: 10=nerozliší
+  ROZDÍL SI [0.     0.     0.     0.     0.     0.     0.     0.     0.0197]
+největší rozdíl 4b: 0.019712 p. b.
+25 zemí W 2441636 A 971962 L 39.808 H−F 0.2972 přínos 0.2184 verdikt sleduje, shoda 72.6 % -> země se liší
+bez DK a GR W 2174930 A 819786 L 37.693 H−F 0.3011 přínos 0.2216 verdikt sleduje, shoda 69.2 % -> země se liší

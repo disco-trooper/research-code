@@ -1,0 +1,55 @@
+{
+ "P1 druh data v BBLD (300)": {
+  "neúplné": 42,
+  "neoznačené": 250,
+  "dvojice": 8
+ },
+ "P1 druh data v BBLD (prvních 200)": {
+  "neúplné": 30,
+  "neoznačené": 164,
+  "dvojice": 6
+ },
+ "P2 GND nalezeno": "300 z 300",
+ "GND skupiny (300)": {
+  "tiché": 60,
+  "bez data": 236,
+  "přiznané": 4
+ },
+ "P1/P8/P10 hlavní skupina": {
+  "skupina bez data": 4,
+  "skupina tiché": 1,
+  "jedno z obou": 1,
+  "falešný posun": 0,
+  "skupina přiznané": 1
+ },
+ "P4 dvojice v BBLD podle století": {
+  "sedí": 8,
+  "nesedí (13 dnů)": 2,
+  "nesedí (12 dnů)": 2
+ },
+ "EEVA posun podle století": {
+  "sedí": 56
+ },
+ "P5 neoznačené datum BBLD proti EEVA": {
+  "BBLD = staré": 30,
+  "EEVA bez dvojice": 4,
+  "BBLD = nové": 14,
+  "BBLD bez jednoho neoznačeného data": 7,
+  "jiný rozdíl": 1,
+  "BBLD označené, nesouhlasí": 3,
+  "BBLD označené, souhlasí": 1
+ },
+ "mimo plán: EEVA jako pravda, zakryto": {
+  "skupina bez data": 23,
+  "skupina tiché": 30,
+  "jedno z obou": 23,
+  "falešný posun": 0,
+  "skupina přiznané": 3,
+  "jiné": 7
+ },
+ "P9 cizina": {
+  "stejné": 21,
+  "jiný rozdíl": 1,
+  "o 11–13 dnů": 3
+ }
+}

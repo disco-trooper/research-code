@@ -1,0 +1,792 @@
+{
+ "vzorek": {
+  "zaku_celkem": 612004,
+  "na_pocitaci_bez_UH": 547406,
+  "s_prvni_vetvi": 546143,
+  "s_vetvi_bez_vykonu": 16403,
+  "s_vykonem_bez_vetve": 0,
+  "zeme_bez_vykonu_%": {
+   "ARE": 65.4,
+   "HKG": 2.5,
+   "BGR": 1.8,
+   "KOR": 1.6,
+   "ISR": 1.5,
+   "PAN": 1.4,
+   "AUT": 1.3,
+   "COL": 1.3
+  },
+  "v_analyze": 529740,
+  "zemi": 71,
+  "bunek": 3408,
+  "podil_cteni_prvni_%": 49.9885
+ },
+ "1_los": {
+  "podily": [
+   {
+    "RDESIGN": 1.0,
+    "RCORE_PERF": 1.0,
+    "size": 93550,
+    "tezka_%": 10.015,
+    "odchylka_b": 0.015
+   },
+   {
+    "RDESIGN": 1.0,
+    "RCORE_PERF": 2.0,
+    "size": 196263,
+    "tezka_%": 49.9783,
+    "odchylka_b": -0.0217
+   },
+   {
+    "RDESIGN": 1.0,
+    "RCORE_PERF": 3.0,
+    "size": 107737,
+    "tezka_%": 89.9737,
+    "odchylka_b": -0.0263
+   },
+   {
+    "RDESIGN": 2.0,
+    "RCORE_PERF": 1.0,
+    "size": 31033,
+    "tezka_%": 10.1537,
+    "odchylka_b": 0.1537
+   },
+   {
+    "RDESIGN": 2.0,
+    "RCORE_PERF": 2.0,
+    "size": 65167,
+    "tezka_%": 49.8565,
+    "odchylka_b": -0.1435
+   },
+   {
+    "RDESIGN": 2.0,
+    "RCORE_PERF": 3.0,
+    "size": 35990,
+    "tezka_%": 89.6916,
+    "odchylka_b": -0.3084
+   }
+  ],
+  "nejvetsi_odchylka_b": 0.3084,
+  "nejvetsi_odchylka_podle_uvodni_casti_b": 1.0937,
+  "zeme_x_varianta_x_vykon": 426,
+  "z nich |z|>3": 1,
+  "rozptyl_z (cekano 1)": 0.9644,
+  "nejvetsi |z|": [
+   {
+    "CNT": "MAR",
+    "RDESIGN": 2.0,
+    "RCORE_PERF": 1.0,
+    "mean": 0.1357,
+    "size": 700,
+    "z": 3.1497
+   },
+   {
+    "CNT": "QAZ",
+    "RDESIGN": 1.0,
+    "RCORE_PERF": 2.0,
+    "mean": 0.5268,
+    "size": 2635,
+    "z": 2.7468
+   },
+   {
+    "CNT": "FRA",
+    "RDESIGN": 2.0,
+    "RCORE_PERF": 1.0,
+    "mean": 0.1467,
+    "size": 300,
+    "z": 2.6943
+   },
+   {
+    "CNT": "MAC",
+    "RDESIGN": 2.0,
+    "RCORE_PERF": 2.0,
+    "mean": 0.4397,
+    "size": 473,
+    "z": -2.6209
+   },
+   {
+    "CNT": "QRT",
+    "RDESIGN": 2.0,
+    "RCORE_PERF": 1.0,
+    "mean": 0.0584,
+    "size": 291,
+    "z": -2.3644
+   }
+  ]
+ },
+ "1_puvod_SD": {
+  "ESCS": {
+   "vse": {
+    "rozdil": 0.0026,
+    "chyba": 0.0033,
+    "n": 516969
+   },
+   "varianta A": {
+    "rozdil": 0.0023,
+    "chyba": 0.0038,
+    "n": 387942
+   },
+   "varianta B": {
+    "rozdil": 0.0034,
+    "chyba": 0.0066,
+    "n": 129027
+   },
+   "čtení v 1. hodině": {
+    "rozdil": 0.0046,
+    "chyba": 0.0046,
+    "n": 258247
+   },
+   "čtení ve 2. hodině": {
+    "rozdil": 0.0001,
+    "chyba": 0.0046,
+    "n": 258722
+   },
+   "slabí": {
+    "rozdil": 0.0037,
+    "chyba": 0.0095,
+    "n": 120516
+   },
+   "střední": {
+    "rozdil": 0.0036,
+    "chyba": 0.0038,
+    "n": 255506
+   },
+   "silní": {
+    "rozdil": -0.0037,
+    "chyba": 0.0081,
+    "n": 140947
+   }
+  },
+  "PAREDINT": {
+   "vse": {
+    "rozdil": -0.0037,
+    "chyba": 0.0033,
+    "n": 512514
+   },
+   "varianta A": {
+    "rozdil": -0.0034,
+    "chyba": 0.0039,
+    "n": 384574
+   },
+   "varianta B": {
+    "rozdil": -0.0047,
+    "chyba": 0.0067,
+    "n": 127940
+   },
+   "čtení v 1. hodině": {
+    "rozdil": -0.0031,
+    "chyba": 0.0047,
+    "n": 256070
+   },
+   "čtení ve 2. hodině": {
+    "rozdil": -0.0049,
+    "chyba": 0.0047,
+    "n": 256444
+   },
+   "slabí": {
+    "rozdil": 0.0028,
+    "chyba": 0.0104,
+    "n": 119372
+   },
+   "střední": {
+    "rozdil": -0.0041,
+    "chyba": 0.0039,
+    "n": 253245
+   },
+   "silní": {
+    "rozdil": -0.0072,
+    "chyba": 0.0078,
+    "n": 139897
+   }
+  },
+  "HISEI": {
+   "vse": {
+    "rozdil": 0.0028,
+    "chyba": 0.0034,
+    "n": 488744
+   },
+   "varianta A": {
+    "rozdil": 0.0027,
+    "chyba": 0.0039,
+    "n": 366902
+   },
+   "varianta B": {
+    "rozdil": 0.0029,
+    "chyba": 0.0068,
+    "n": 121842
+   },
+   "čtení v 1. hodině": {
+    "rozdil": 0.003,
+    "chyba": 0.0047,
+    "n": 244152
+   },
+   "čtení ve 2. hodině": {
+    "rozdil": 0.0024,
+    "chyba": 0.0049,
+    "n": 244592
+   },
+   "slabí": {
+    "rozdil": 0.005,
+    "chyba": 0.0097,
+    "n": 108759
+   },
+   "střední": {
+    "rozdil": 0.0039,
+    "chyba": 0.004,
+    "n": 242968
+   },
+   "silní": {
+    "rozdil": -0.0047,
+    "chyba": 0.0084,
+    "n": 137017
+   }
+  },
+  "HOMEPOS": {
+   "vse": {
+    "rozdil": 0.0058,
+    "chyba": 0.0033,
+    "n": 519551
+   },
+   "varianta A": {
+    "rozdil": 0.0047,
+    "chyba": 0.0038,
+    "n": 389859
+   },
+   "varianta B": {
+    "rozdil": 0.0089,
+    "chyba": 0.0066,
+    "n": 129692
+   },
+   "čtení v 1. hodině": {
+    "rozdil": 0.0092,
+    "chyba": 0.0046,
+    "n": 259512
+   },
+   "čtení ve 2. hodině": {
+    "rozdil": 0.002,
+    "chyba": 0.0046,
+    "n": 260039
+   },
+   "slabí": {
+    "rozdil": 0.0019,
+    "chyba": 0.0102,
+    "n": 121427
+   },
+   "střední": {
+    "rozdil": 0.0074,
+    "chyba": 0.0038,
+    "n": 256717
+   },
+   "silní": {
+    "rozdil": 0.001,
+    "chyba": 0.0082,
+    "n": 141407
+   }
+  },
+  "dívka (podíl)": {
+   "vse": {
+    "rozdil": 0.002,
+    "chyba": 0.0017,
+    "n": 529738
+   },
+   "varianta A": {
+    "rozdil": 0.0018,
+    "chyba": 0.0019,
+    "n": 397549
+   },
+   "varianta B": {
+    "rozdil": 0.0024,
+    "chyba": 0.0033,
+    "n": 132189
+   },
+   "čtení v 1. hodině": {
+    "rozdil": 0.0013,
+    "chyba": 0.0024,
+    "n": 264807
+   },
+   "čtení ve 2. hodině": {
+    "rozdil": 0.0027,
+    "chyba": 0.0024,
+    "n": 264931
+   },
+   "slabí": {
+    "rozdil": 0.0046,
+    "chyba": 0.0047,
+    "n": 124582
+   },
+   "střední": {
+    "rozdil": 0.0007,
+    "chyba": 0.002,
+    "n": 261429
+   },
+   "silní": {
+    "rozdil": 0.006,
+    "chyba": 0.0044,
+    "n": 143727
+   }
+  }
+ },
+ "2_uspesnost_b": {
+  "uspech": {
+   "vse": {
+    "rozdil": -9.0729,
+    "chyba": 0.048,
+    "n": 529529
+   },
+   "varianta A": {
+    "rozdil": -10.6434,
+    "chyba": 0.0544,
+    "n": 397471
+   },
+   "varianta B": {
+    "rozdil": -4.3331,
+    "chyba": 0.0956,
+    "n": 132058
+   },
+   "čtení v 1. hodině": {
+    "rozdil": -9.0385,
+    "chyba": 0.0656,
+    "n": 264688
+   },
+   "čtení ve 2. hodině": {
+    "rozdil": -9.1299,
+    "chyba": 0.0686,
+    "n": 264841
+   },
+   "slabí": {
+    "rozdil": -7.1703,
+    "chyba": 0.1171,
+    "n": 124375
+   },
+   "střední": {
+    "rozdil": -9.6209,
+    "chyba": 0.0586,
+    "n": 261429
+   },
+   "silní": {
+    "rozdil": -7.9553,
+    "chyba": 0.0943,
+    "n": 143725
+   }
+  },
+  "uspech_vse": {
+   "vse": {
+    "rozdil": -9.4654,
+    "chyba": 0.0489,
+    "n": 529740
+   },
+   "varianta A": {
+    "rozdil": -11.0707,
+    "chyba": 0.0553,
+    "n": 397550
+   },
+   "varianta B": {
+    "rozdil": -4.6235,
+    "chyba": 0.0971,
+    "n": 132190
+   },
+   "čtení v 1. hodině": {
+    "rozdil": -9.502,
+    "chyba": 0.0671,
+    "n": 264809
+   },
+   "čtení ve 2. hodině": {
+    "rozdil": -9.45,
+    "chyba": 0.0691,
+    "n": 264931
+   },
+   "slabí": {
+    "rozdil": -7.0388,
+    "chyba": 0.1155,
+    "n": 124583
+   },
+   "střední": {
+    "rozdil": -9.926,
+    "chyba": 0.0588,
+    "n": 261430
+   },
+   "silní": {
+    "rozdil": -9.242,
+    "chyba": 0.1065,
+    "n": 143727
+   }
+  },
+  "uspech_zodpovezene": {
+   "vse": {
+    "rozdil": -9.236,
+    "chyba": 0.0458,
+    "n": 529168
+   },
+   "varianta A": {
+    "rozdil": -10.803,
+    "chyba": 0.0519,
+    "n": 397115
+   },
+   "varianta B": {
+    "rozdil": -4.5085,
+    "chyba": 0.0914,
+    "n": 132053
+   },
+   "čtení v 1. hodině": {
+    "rozdil": -9.1496,
+    "chyba": 0.0626,
+    "n": 264523
+   },
+   "čtení ve 2. hodině": {
+    "rozdil": -9.3434,
+    "chyba": 0.0654,
+    "n": 264645
+   },
+   "slabí": {
+    "rozdil": -7.7499,
+    "chyba": 0.1196,
+    "n": 124016
+   },
+   "střední": {
+    "rozdil": -9.7534,
+    "chyba": 0.0557,
+    "n": 261428
+   },
+   "silní": {
+    "rozdil": -7.9105,
+    "chyba": 0.0887,
+    "n": 143724
+   }
+  }
+ },
+ "2_nedosazene_ulohy": {
+  "rozdil": 0.3829,
+  "chyba": 0.0114,
+  "n": 529740
+ },
+ "2_PISADIFF_SD": {
+  "vse": {
+   "rozdil": 0.038,
+   "chyba": 0.0034,
+   "n": 489917
+  },
+  "varianta A": {
+   "rozdil": 0.0407,
+   "chyba": 0.0039,
+   "n": 367515
+  },
+  "varianta B": {
+   "rozdil": 0.03,
+   "chyba": 0.0067,
+   "n": 122402
+  },
+  "čtení v 1. hodině": {
+   "rozdil": 0.0297,
+   "chyba": 0.0048,
+   "n": 244698
+  },
+  "čtení ve 2. hodině": {
+   "rozdil": 0.0471,
+   "chyba": 0.0047,
+   "n": 245219
+  },
+  "slabí": {
+   "rozdil": 0.0045,
+   "chyba": 0.0106,
+   "n": 106204
+  },
+  "střední": {
+   "rozdil": 0.0401,
+   "chyba": 0.004,
+   "n": 244725
+  },
+  "silní": {
+   "rozdil": 0.0532,
+   "chyba": 0.0079,
+   "n": 138988
+  }
+ },
+ "2_PISADIFF_kontroly": {
+  "korelace s úspěšností (čekáno záporná)": -0.297,
+  "země = 1": {
+   "rozdil": 0.0358,
+   "chyba": 0.004,
+   "n": 489917
+  },
+  "váhy žáků OECD": {
+   "rozdil": 0.0256,
+   "chyba": 0.0084,
+   "n": 489917
+  },
+  "bez Emirátů": {
+   "rozdil": 0.0385,
+   "chyba": 0.0034,
+   "n": 483680
+  },
+  "jen země se SCREADCOMP": {
+   "rozdil": 0.0388,
+   "chyba": 0.0034,
+   "n": 477239
+  },
+  "varianta A, střední": {
+   "rozdil": 0.041,
+   "chyba": 0.0046,
+   "n": 183668
+  }
+ },
+ "2_uspesnost_kontroly": {
+  "země = 1": {
+   "rozdil": -9.0675,
+   "chyba": 0.056,
+   "n": 529529
+  },
+  "bez Emirátů": {
+   "rozdil": -9.0985,
+   "chyba": 0.0482,
+   "n": 522870
+  }
+ },
+ "3_chybi_b": {
+  "SCREADCOMP": {
+   "podil_%": 7.0875,
+   "zeme_bez_skaly": [
+    "BLR",
+    "RUS"
+   ],
+   "rozdil": {
+    "vse": {
+     "rozdil": 0.179,
+     "chyba": 0.0808,
+     "n": 516428
+    },
+    "varianta A": {
+     "rozdil": 0.1113,
+     "chyba": 0.0942,
+     "n": 387550
+    },
+    "varianta B": {
+     "rozdil": 0.3835,
+     "chyba": 0.1595,
+     "n": 128878
+    },
+    "čtení v 1. hodině": {
+     "rozdil": 0.2599,
+     "chyba": 0.1163,
+     "n": 258122
+    },
+    "čtení ve 2. hodině": {
+     "rozdil": 0.1133,
+     "chyba": 0.113,
+     "n": 258306
+    },
+    "slabí": {
+     "rozdil": -0.2005,
+     "chyba": 0.3196,
+     "n": 122107
+    },
+    "střední": {
+     "rozdil": 0.2461,
+     "chyba": 0.0909,
+     "n": 254379
+    },
+    "silní": {
+     "rozdil": 0.1715,
+     "chyba": 0.1573,
+     "n": 139942
+    }
+   }
+  },
+  "SCREADDIFF": {
+   "podil_%": 6.8754,
+   "zeme_bez_skaly": [
+    "MAR",
+    "MYS"
+   ],
+   "rozdil": {
+    "vse": {
+     "rozdil": 0.1024,
+     "chyba": 0.0788,
+     "n": 516946
+    },
+    "varianta A": {
+     "rozdil": 0.0597,
+     "chyba": 0.0918,
+     "n": 387859
+    },
+    "varianta B": {
+     "rozdil": 0.2312,
+     "chyba": 0.1572,
+     "n": 129087
+    },
+    "čtení v 1. hodině": {
+     "rozdil": 0.1806,
+     "chyba": 0.1143,
+     "n": 258402
+    },
+    "čtení ve 2. hodině": {
+     "rozdil": 0.0506,
+     "chyba": 0.1107,
+     "n": 258544
+    },
+    "slabí": {
+     "rozdil": -0.2388,
+     "chyba": 0.3216,
+     "n": 119645
+    },
+    "střední": {
+     "rozdil": 0.1423,
+     "chyba": 0.0894,
+     "n": 254709
+    },
+    "silní": {
+     "rozdil": 0.1893,
+     "chyba": 0.1506,
+     "n": 142592
+    }
+   }
+  },
+  "celý dotazník": {
+   "podil_%": 1.7724,
+   "rozdil": {
+    "vse": {
+     "rozdil": 0.0791,
+     "chyba": 0.0414,
+     "n": 529740
+    },
+    "varianta A": {
+     "rozdil": 0.0843,
+     "chyba": 0.0494,
+     "n": 397550
+    },
+    "varianta B": {
+     "rozdil": 0.0637,
+     "chyba": 0.0806,
+     "n": 132190
+    },
+    "čtení v 1. hodině": {
+     "rozdil": 0.1184,
+     "chyba": 0.061,
+     "n": 264809
+    },
+    "čtení ve 2. hodině": {
+     "rozdil": 0.0434,
+     "chyba": 0.0594,
+     "n": 264931
+    },
+    "slabí": {
+     "rozdil": -0.004,
+     "chyba": 0.1381,
+     "n": 124583
+    },
+    "střední": {
+     "rozdil": 0.0956,
+     "chyba": 0.0484,
+     "n": 261430
+    },
+    "silní": {
+     "rozdil": 0.0679,
+     "chyba": 0.1021,
+     "n": 143727
+    }
+   }
+  }
+ },
+ "4_rozptyl": {
+  "SCREADCOMP": {
+   "zemi": 76,
+   "SD_min": 0.6723,
+   "SD_median": 0.9379,
+   "SD_max": 1.1395
+  },
+  "SCREADDIFF": {
+   "zemi": 75,
+   "SD_min": 0.7474,
+   "SD_median": 0.9729,
+   "SD_max": 1.1587
+  }
+ },
+ "4_chyba_SD": {
+  "umělá": {
+   "žák = 1": {
+    "vse": 0.0035,
+    "1. hodina": 0.005,
+    "2. hodina": 0.005,
+    "varianta A": 0.0041,
+    "rozdíl hodin": 0.0072
+   },
+   "země = 1": {
+    "vse": 0.0041,
+    "1. hodina": 0.0058,
+    "2. hodina": 0.0058,
+    "varianta A": 0.0048,
+    "rozdíl hodin": 0.0082
+   }
+  },
+  "JOYREAD": {
+   "žák = 1": {
+    "vse": 0.0035,
+    "1. hodina": 0.0049,
+    "2. hodina": 0.0049,
+    "varianta A": 0.0041,
+    "rozdíl hodin": 0.0069
+   },
+   "země = 1": {
+    "vse": 0.0041,
+    "1. hodina": 0.0059,
+    "2. hodina": 0.0059,
+    "varianta A": 0.0048,
+    "rozdíl hodin": 0.0084
+   }
+  }
+ },
+ "4_vyplnenych": {
+  "vse": 479826,
+  "1. hodina": 239648,
+  "2. hodina": 240178,
+  "varianta A": 359910
+ },
+ "5_vlozeny_efekt": {
+  "bez_bunek_vyjde": 0.348,
+  "vse": {
+   "prumer": 0.03,
+   "SD": 0.0036,
+   "nalezeno_%": 100.0,
+   "planý_nález_při_nule_%": 5.4,
+   "při_nule_celý_95%_interval_v_±0,02_%": 100.0
+  },
+  "1. hodina": {
+   "prumer": 0.0298,
+   "SD": 0.0048,
+   "nalezeno_%": 100.0,
+   "planý_nález_při_nule_%": 3.8,
+   "při_nule_celý_95%_interval_v_±0,02_%": 96.6
+  },
+  "2. hodina": {
+   "prumer": 0.0301,
+   "SD": 0.0051,
+   "nalezeno_%": 100.0,
+   "planý_nález_při_nule_%": 4.6,
+   "při_nule_celý_95%_interval_v_±0,02_%": 96.0
+  }
+ },
+ "verdikty": {
+  "podíly losu: odchylka > 2 b": [
+   0.3084,
+   true
+  ],
+  "původ: rozdíl > 0,05 SD": [
+   0.0058,
+   true
+  ],
+  "úspěšnost: |rozdíl| < 8 b": [
+   -9.0729,
+   true
+  ],
+  "PISADIFF: |rozdíl| < 0,05 SD": [
+   0.038,
+   false
+  ],
+  "chybějící: |rozdíl| > 1 b": [
+   0.179,
+   true
+  ],
+  "chyba > 0,010 SD": [
+   0.0035,
+   true
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "test_druhy_vypocet": "rozdíl pod 1e-9, skupin 15",
+ "test_znama_odpoved": {
+  "skutečné tvary 0": -0.002,
+  "skutečné tvary 0.5": 0.499,
+  "skutečné tvary 1": 1.002,
+  "hladký 0": -0.0,
+  "hladký 0.5": 0.5,
+  "hladký 1": 1.003
+ },
+ "test_latka": "S 0.750, laťka 0.743",
+ "test_vety": "23 případů",
+ "test_predpoved_proti_vete": "4 případy",
+ "test_hranice": "tříleté hranice podle plánu",
+ "test_doprovodna_cisla": "desetina 1 a 0, předpověď vybere správné pravidlo",
+ "test_preruseni": "6 násilných ukončení, 14 souborů totožných, cizí mezivýsledek odmítnut",
+ "test_pojistka": "bez --schvaleno nic nespočítá"
+}

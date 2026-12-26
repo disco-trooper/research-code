@@ -1,0 +1,103 @@
+# úplný výpis jediného ostrého výpočtu, 2026-12-26 08:42:47, commit 2d951cf
+$ shasum -a 256 -c vysledky/SCHVALENO-2.txt
+kod/ostry.py: OK
+kod/davky.py: OK
+kod/sila2.py: OK
+kod/meritko2.py: OK
+kod/meritko.py: OK
+kod/umela2.py: OK
+kod/stanice.py: OK
+kod/cti.py: OK
+kod/pravidla.py: OK
+kod/priprava.py: OK
+kod/vysledekA.py: OK
+kod/slovnik.txt: OK
+poradi.csv: OK
+# otisk všech souborů druhého a třetího čtení
+82baa7dd771f4f38059627e52dfd63c323c45f575aa36f70ce70c7b1315115cf  -
+6519a8bc4fcdcf1f8e9630efcbac1c1993fc4ae6696883ed07e791520ed3945b  -
+$ kod/ostry.py 31
+{
+ "1": {
+  "listu": 5153,
+  "pouzitelnych": 99.4,
+  "shoda_program_a_model": 96.8,
+  "kontrolnich": 150,
+  "kontrola_chyb_procent": 0.0
+ },
+ "2": {
+  "listu": 5392,
+  "pouzitelnych": 99.8,
+  "shoda_program_a_model": 96.3,
+  "kontrolnich": 150,
+  "kontrola_chyb_procent": 0.0
+ },
+ "O1": true,
+ "O2": true,
+ "O3": true
+}
+{
+ "falesny_test": [
+  -0.06,
+  0.04
+ ],
+ "O4": true,
+ "chyba": 0.91,
+ "rozdil": 1.1619550166885686,
+ "interval95": [
+  -0.6953269241804776,
+  3.019236957557615
+ ],
+ "interval90": [
+  -0.3806409703320601,
+  2.7045510037091973
+ ],
+ "obdobi": [
+  10.039401310305099,
+  11.201356326993666
+ ],
+ "oblasti": {
+  "WAS": [
+   11.644048097819773,
+   12.30479781320854
+  ],
+  "MD": [
+   11.691662039889811,
+   12.072490660151205
+  ],
+  "NJ": [
+   10.534851550136933,
+   11.791111867955005
+  ],
+  "EPA": [
+   10.582347160301929,
+   12.184229508925473
+  ],
+  "ENY": [
+   10.554911364184846,
+   13.46109419346817
+  ],
+  "WNY": [
+   7.537918408948589,
+   8.754376993922978
+  ],
+  "VA": [
+   11.627096362252406,
+   10.93054877897849
+  ],
+  "OH": [
+   6.142375498906497,
+   8.112200799339472
+  ]
+ },
+ "kontrola_ano_ne": 2.8306332062954147,
+ "kontrola_chyba": 0.9746829559884174,
+ "jen_bez_vyhrady": -0.7809754612220146,
+ "vyznam_opatrnych_slov": [
+  0.677383357370254,
+  0.7897175983812258
+ ],
+ "zaver": "nerozhodnuto",
+ "stav": "PŘEDBĚŽNÉ, dokud člověk nesplní mez O5"
+}
+# návratový kód 0

@@ -1,0 +1,17 @@
+{
+ "razitko": "18394fb4c1bf5b1e",
+ "vysledek": {
+  "spotrebitel": {
+   "pripadu": 226,
+   "tehdy_%_rocne": -1.7591218131758937,
+   "potom_%_rocne": -1.4328437197860955,
+   "zustalo": 0.8145221718325804
+  },
+  "vyrobce": {
+   "pripadu": 27,
+   "tehdy_%_rocne": -0.7373515393048528,
+   "potom_%_rocne": -0.24835551018437355,
+   "zustalo": 0.336821037111435
+  }
+ }
+}

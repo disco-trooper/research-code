@@ -1,0 +1,45 @@
+== T1
+celek                                          hl  +1.15 se 0.90 95% -0.69 až +2.99 90% -0.38 až +2.68 období [10.07, 11.22]
+celek                                          an  +2.84 se 0.97 95% +0.85 až +4.83 90% +1.19 až +4.49 období [11.21, 14.05]
+celek                                          bez -0.79 se 0.90 95% -2.63 až +1.05 90% -2.32 až +0.74 období [8.27, 7.47]
+{'WAS': [11.7, 12.3], 'MD': [11.7, 12.1], 'NJ': [10.6, 11.8], 'EPA': [10.6, 12.2], 'ENY': [10.6, 13.5], 'WNY': [7.6, 8.8], 'VA': [11.6, 11.0], 'OH': [6.2, 8.1]}
+bez WAS [ 9.84 11.07]
+polí 84360 listů 10545 dva modely proti programu 7025 8.33
+období 1 chybí konečné % 0.39 stupně % [np.float64(62.1), np.float64(13.0), np.float64(24.6)]
+období 2 chybí konečné % 0.11 stupně % [np.float64(59.1), np.float64(20.9), np.float64(19.9)]
+období 1 správně ano/ne % 69.8 bez výhrady=ano % 70.0 vždy sucho % 64.0 zachycený déšť % 60.4 planý % 42.3 déšť po stupni 0/1/2 % [np.float64(22.8), np.float64(49.4), np.float64(62.1)]
+období 2 správně ano/ne % 70.8 bez výhrady=ano % 69.2 vždy sucho % 64.1 zachycený déšť % 66.3 planý % 41.7 déšť po stupni 0/1/2 % [np.float64(20.5), np.float64(54.0), np.float64(62.9)]
+skutečná úspora čtvercové chyby, skupiny slov (měřítko 1. plánu) [np.float64(11.59), np.float64(14.34)]
+== T2 bez sporných polí
+bez polí dvou modelů proti programu            hl  +1.19 se 0.81 95% -0.47 až +2.85 90% -0.19 až +2.57 období [10.15, 11.33]
+bez polí dvou modelů proti programu            an  +2.68 se 0.86 95% +0.92 až +4.44 90% +1.22 až +4.14 období [11.43, 14.11]
+bez polí dvou modelů proti programu            bez -0.51 se 0.86 95% -2.27 až +1.25 90% -1.97 až +0.95 období [8.3, 7.79]
+jen druhé čtení                                hl  +1.20 se 0.91 95% -0.66 až +3.06 90% -0.35 až +2.75 období [10.03, 11.24]
+jen druhé čtení                                an  +2.88 se 0.96 95% +0.91 až +4.85 90% +1.25 až +4.51 období [11.18, 14.06]
+jen druhé čtení                                bez -0.64 se 0.92 95% -2.52 až +1.24 90% -2.20 až +0.92 období [8.25, 7.61]
+jen program                                    hl  +0.85 se 0.82 95% -0.83 až +2.53 90% -0.54 až +2.24 období [8.96, 9.81]
+jen program                                    an  +2.01 se 0.87 95% +0.23 až +3.79 90% +0.53 až +3.49 období [10.2, 12.21]
+jen program                                    bez -0.54 se 0.79 95% -2.16 až +1.08 90% -1.88 až +0.80 období [7.25, 6.71]
+== T4
+období 1 déšť % [33.8, 33.1, 32.8, 34.1, 31.5, 46.5, 32.0, 43.4] 35.9 setrvačnost 19.9 pravidlo proti měsíci % 0.11 podíl ≥1 mm a 2,5 mm % [np.float64(27.8), np.float64(21.2)]
+období 2 déšť % [33.3, 33.6, 33.1, 33.4, 33.8, 45.2, 34.4, 40.5] 35.9 setrvačnost 18.7 pravidlo proti měsíci % 0.14 podíl ≥1 mm a 2,5 mm % [np.float64(27.5), np.float64(20.7)]
+déšť aspoň 1 mm                                hl  +0.87 se 0.89 95% -0.95 až +2.69 90% -0.64 až +2.38 období [9.28, 10.15]
+déšť aspoň 1 mm                                an  +2.50 se 0.93 95% +0.60 až +4.40 90% +0.92 až +4.08 období [10.02, 12.52]
+déšť aspoň 1 mm                                bez -1.08 se 0.94 95% -3.01 až +0.85 90% -2.68 až +0.52 období [7.83, 6.75]
+déšť aspoň 2,5 mm                              hl  +0.40 se 0.82 95% -1.28 až +2.08 90% -0.99 až +1.79 období [8.34, 8.74]
+déšť aspoň 2,5 mm                              an  +1.85 se 0.82 95% +0.17 až +3.53 90% +0.46 až +3.24 období [8.73, 10.58]
+déšť aspoň 2,5 mm                              bez -1.39 se 0.95 95% -3.34 až +0.56 90% -3.01 až +0.23 období [7.33, 5.95]
+[np.int64(1896), np.int64(1897), np.int64(1898), np.int64(1899), np.int64(1900), np.int64(1901), np.int64(1902), np.int64(1903), np.int64(1904), np.int64(1905), np.int64(1906), np.int64(1907), np.int64(1908), np.int64(1909), np.int64(1910)] [np.int64(1926), np.int64(1927), np.int64(1928), np.int64(1929), np.int64(1930), np.int64(1931), np.int64(1932), np.int64(1933), np.int64(1934), np.int64(1935), np.int64(1936), np.int64(1937), np.int64(1938), np.int64(1939), np.int64(1940)]
+uvnitř 1. období: 1896–1902 → 1904–1910        hl  +0.73 se 1.06 95% -1.58 až +3.04 90% -1.16 až +2.62 období [9.8, 10.53]
+uvnitř 1. období: 1896–1902 → 1904–1910        an  +0.70 se 1.25 95% -2.03 až +3.42 90% -1.53 až +2.92 období [10.8, 11.51]
+uvnitř 2. období: 1926–1932 → 1934–1940        hl  +0.88 se 1.37 95% -2.11 až +3.87 90% -1.56 až +3.32 období [11.48, 12.36]
+uvnitř 2. období: 1926–1932 → 1934–1940        an  +2.19 se 1.10 95% -0.21 až +4.59 90% +0.23 až +4.15 období [13.6, 15.8]
+== T5
+období 1 jmenovaná část % 11.8 z toho s deštěm v citaci % 9.9 probably v citaci % 9.5 podle oblastí část % {'WAS': np.float64(0.1), 'MD': np.float64(4.2), 'NJ': np.float64(6.1), 'EPA': np.float64(8.6), 'ENY': np.float64(18.0), 'WNY': np.float64(15.9), 'VA': np.float64(15.8), 'OH': np.float64(26.1)}
+období 2 jmenovaná část % 21.7 z toho s deštěm v citaci % 17.8 probably v citaci % 18.0 podle oblastí část % {'WAS': np.float64(0.0), 'MD': np.float64(21.3), 'NJ': np.float64(9.4), 'EPA': np.float64(21.1), 'ENY': np.float64(38.3), 'WNY': np.float64(18.7), 'VA': np.float64(31.2), 'OH': np.float64(33.7)}
+T5a bez polí s jmenovanou částí                hl  +2.57 se 1.12 95% +0.28 až +4.86 90% +0.66 až +4.48 období [10.99, 13.56]
+T5a bez polí s jmenovanou částí                an  +4.93 se 1.07 95% +2.74 až +7.12 90% +3.11 až +6.75 období [12.25, 17.18]
+T5a bez polí s jmenovanou částí                bez -0.00 se 1.14 95% -2.33 až +2.33 90% -1.94 až +1.94 období [9.01, 9.0]
+T5b část státu se přehlíží                     hl  -0.55 se 0.74 95% -2.07 až +0.97 90% -1.81 až +0.71 období [9.64, 9.09]
+T5b část státu se přehlíží                     an  +1.84 se 0.83 95% +0.14 až +3.54 90% +0.43 až +3.25 období [10.57, 12.41]
+T5b část státu se přehlíží                     bez -1.81 se 0.72 95% -3.28 až -0.34 90% -3.03 až -0.59 období [7.93, 6.12]

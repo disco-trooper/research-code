@@ -1,0 +1,205 @@
+{
+ "P1_chybi_%": {
+  "technik": 0.0,
+  "stanice": 0.0,
+  "od": 0.9856187063633097,
+  "do": 0.9858344958994594,
+  "druh": 0.0,
+  "registrace (M1)": 0.0,
+  "nájezd (M1)": 0.035666653386529766,
+  "nájezd 0 (M1)": 0.0,
+  "palivo (M1)": 92.7033236388334,
+  "konec před začátkem": 0.0,
+  "začátek v jiný den": 0.9856187063633097
+ },
+ "P2_cas": {
+  "sousedních dvojic": 825881,
+  "překryv %": 1.2040475564881623,
+  "kratší než 5 min % (M1)": 0.015029497767453718,
+  "délka M1 kvantily 5/25/50/75/95": [
+   19.6,
+   23.0,
+   26.2,
+   29.8,
+   36.5
+  ],
+  "pauza kvantily 5/25/50/75/95": [
+   0.2,
+   3.1,
+   8.4,
+   22.0,
+   69.2
+  ],
+  "pauza do 10 s %": 2.6184159703395524,
+  "emisní dvojic": 25245,
+  "pořadí souhlasí %": 86.5359477124183,
+  "podíl sekund = 0 %": 1.6442335772786512,
+  "technická po emisích %": 95.59777759753428,
+  "podíl technických částí s emisemi v témže protokolu %": 5.373916303073362,
+  "emise souběžně s technickou částí jiného auta, skutečný čas %": 52.325817179008844,
+  "emise souběžně s technickou částí jiného auta, posunutý čas %": 51.43563954903074
+ },
+ "P3_technik": {
+  "technikodnů": 91811,
+  "více stanic %": 0.4389452244284454,
+  "překryv na dvou stanicích %": 0.0010891941052815022,
+  "návrat čísel": {
+   "2022->2023": [
+    1943,
+    97.63252702007206
+   ],
+   "2023->2024": [
+    1950,
+    97.84615384615385
+   ],
+   "2024->2025": [
+    2038,
+    96.12365063788027
+   ]
+  },
+  "aut na technikoden, medián a 99 %": [
+   10.0,
+   24.0
+  ]
+ },
+ "podíl se závadou a s vážnou závadou podle roku (celostátně) %": {
+  "2022": [
+   66.86857760951865,
+   6.123000849880244
+  ],
+  "2023": [
+   65.99302088196428,
+   5.8198881125521265
+  ],
+  "2024": [
+   44.728339804961905,
+   7.496220766517474
+  ],
+  "2025": [
+   44.361486783817874,
+   7.292369525038871
+  ]
+ },
+ "riziko": {
+  "podíl se závadou %": 54.80832833711919,
+  "AUC": 0.8171767724057517,
+  "sklon kalibrace": 0.9863430335701701,
+  "sd rizika (body)": 28.068107462022674,
+  "sd rizika značky (body)": 7.335915718160889,
+  "sklon kalibrace se značkou": 0.9844974607567958
+ },
+ "parovani": {
+  "dnů": 39,
+  "hodnotitelných M1": 355269,
+  "má vlastní předchozí %": 90.74757437322141,
+  "předchozí je opakovaná %": 5.164734272545115,
+  "předchozí není M1 %": 20.586666170385673,
+  "má kolegovo předchozí %": 94.77241189070817,
+  "vybráno": 112288,
+  "vybráno %": 31.606472841705862,
+  "pauza vlastní / kolega, medián min": [
+   7.783333333333333,
+   7.8
+  ],
+  "stejná značka a model vlastní / kolega %": [
+   1.3981175177015894,
+   1.307121394515588
+  ],
+  "stejný park vlastní / kolega %": [
+   0.05213319557531351,
+   0.026856494690313017
+  ],
+  "riziko: vybraná / ostatní": [
+   0.5629936201827724,
+   0.5587737441010564
+  ],
+  "korelace rizik vlastní / kolega": [
+   0.10841845406230702,
+   0.04740810308833256
+  ]
+ },
+ "rozptyl": {
+  "sd technikoden celkem (body)": 18.424490878276867,
+  "z toho stanice a den": 12.93289364523423
+ },
+ "F2": {
+  "odhad": 0.23645427944946484,
+  "chyba": 0.1453173180517316,
+  "p": 0.10469701535364655,
+  "vlastní, kolega": [
+   0.13739871983828814,
+   -0.0990555596111767
+  ]
+ },
+ "F1": {
+  "aut": 114778,
+  "odhad": 1.7801927120598586,
+  "chyba": 0.7698811308302519,
+  "p": 0.0214017631015472,
+  "vlastní, kolega": [
+   0.5393941241386894,
+   -1.2407985879211691
+  ]
+ },
+ "F3": {
+  "opakování": 400,
+  "průměr": 0.00954522884995165,
+  "sd": 0.6599377568714068,
+  "průměrná chyba podle stanic": 0.7107599242655734,
+  "zamítnuto % (5% test)": 4.5
+ },
+ "P4_P8": {
+  "dnů zkoušky": 38,
+  "dnů celkem": 948,
+  "chyba celého období": 0.1321267053943471,
+  "zjistitelný účinek 80 %": 0.36995477510417185,
+  "potvrzení zanedbatelnosti při nule %": 96.7584276204985,
+  "vloženo 2.0": {
+   "nalezeno průměrně": 2.030165895435067,
+   "najde se % při chybě celého období": 100.0
+  },
+  "vloženo 0.5": {
+   "nalezeno průměrně": 0.510641352860984,
+   "najde se % při chybě celého období": 96.0
+  }
+ },
+ "chyba celého období odhadnutá z 10 / 20 dnů": {
+  "10": 0.15816590115527654,
+  "20": 0.1583493918541415
+ },
+ "P5": {
+  "vloženo 0.0": {
+   "zkreslení": 0.05778299372966322,
+   "chyba simulace": 0.020568079369573337,
+   "sd": 0.8227231747829334,
+   "pokrytí 95 % intervalu": 94.125,
+   "skutečně vložený účinek po oříznutí na 0–1": 0.0009939373674432528,
+   "zkreslení proti skutečně vloženému": 0.05678905636221996,
+   "pokrytí skutečně vloženého": 94.125,
+   "přímé porovnání nálezů: vlastní, kolega": [
+    -8.542690972499065,
+    0.8494460730983946
+   ]
+  },
+  "vloženo 2.0": {
+   "zkreslení": -0.29016465123654944,
+   "chyba simulace": 0.020599459920839974,
+   "sd": 0.823978396833599,
+   "pokrytí 95 % intervalu": 93.5625,
+   "skutečně vložený účinek po oříznutí na 0–1": 1.6745875395253362,
+   "zkreslení proti skutečně vloženému": 0.03524780923811443,
+   "pokrytí skutečně vloženého": 94.6875,
+   "přímé porovnání nálezů: vlastní, kolega": [
+    -6.925347074060835,
+    0.8563876411018252
+   ]
+  }
+ },
+ "P4_rozhodující": {
+  "chyba celého období": 0.16496942288294214,
+  "zjistitelný účinek 80 %": 0.46191438407223795,
+  "síla pro 0,5 bodu %": 85.78848644057655,
+  "síla pro 2 body %": 100.0,
+  "potvrzení zanedbatelnosti při nule %": 83.42117777490436
+ }
+}

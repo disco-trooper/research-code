@@ -1,0 +1,275 @@
+{
+ "soubory": {
+  "shipdensity_global.zip": {
+   "bajtu": 534907254,
+   "sha256": "bbfd60d7a35e81541c4922e31b03676ec7eebf09edc131cf2e95f15bdb8be8d0",
+   "otisk_zdroje": true
+  },
+  "GEBCO_2014_2D.nc": {
+   "bajtu": 36548697,
+   "sha256": "3b4a9d5c8de1666a6a63a59a18109b99de4afe2fabfced6521644f52c1cbd95b",
+   "otisk_zdroje": true
+  },
+  "World_EEZ_v12_20231025_LR.zip": {
+   "bajtu": 26358854,
+   "sha256": "5be66b2b2038b489ee9ad1675ae9c1ef3ac7b10fa016e6a6e8796fb37d31e55a",
+   "otisk_zdroje": true
+  },
+  "natura.tiff": {
+   "bajtu": 27852863,
+   "sha256": "509d1b75f79177e9d63ed62431586969e2df40fc7a7fb86a580a62bcfccf256d",
+   "otisk_zdroje": true
+  },
+  "ref-nuts-2021-01m.geojson.zip": {
+   "bajtu": 184483756,
+   "sha256": "cb73e1d621ad02d9b9edcbe339232e964bf5301a85325a154273918686090e0b",
+   "otisk_zdroje": true
+  },
+  "ShipDensity_OilGas.zip": {
+   "bajtu": 21450048,
+   "sha256": "ba2d2e4135d1f0a79c7765c2069212876ce78f4b8119b144d848161dfc1d0a12",
+   "otisk_zdroje": false
+  },
+  "EMODnet_HA_Vessel_Density_allAvg.zip": {
+   "bajtu": 476655475,
+   "sha256": "b110fe99cf54bb685324a849be17bd689eb357d12614670cb77dd7046654231f",
+   "otisk_zdroje": false
+  }
+ },
+ "rastry": {
+  "lodní mapa, celek": {
+   "rozmer": [
+    72006,
+    33998
+   ],
+   "typ": "int32",
+   "crs": "4326",
+   "krok": [
+    0.005,
+    -0.005
+   ],
+   "rozsah": [
+    -180.0153,
+    -84.9874,
+    180.0147,
+    85.0026
+   ],
+   "nodata": 2147483647.0
+  },
+  "lodní mapa, výřez": {
+   "rozmer": [
+    11000,
+    8000
+   ],
+   "typ": "int32",
+   "crs": "4326",
+   "krok": [
+    0.005,
+    -0.005
+   ],
+   "rozsah": [
+    -12.5003,
+    32.5026,
+    42.4997,
+    72.5026
+   ],
+   "nodata": 2147483647.0
+  },
+  "GEBCO": {
+   "rozmer": [
+    7920,
+    4920
+   ],
+   "typ": "float32",
+   "crs": null,
+   "krok": [
+    0.008333333333333335,
+    -0.008333333333333335
+   ],
+   "rozsah": [
+    -21.0,
+    32.0,
+    45.0,
+    73.0
+   ],
+   "nodata": NaN
+  },
+  "Natura": {
+   "rozmer": [
+    49578,
+    46249
+   ],
+   "typ": "uint8",
+   "crs": "3035",
+   "krok": [
+    100.0,
+    -100.0
+   ],
+   "rozsah": [
+    2232800.0,
+    1075900.0,
+    7190600.0,
+    5700800.0
+   ],
+   "nodata": null
+  },
+  "emodnet_2017": {
+   "rozmer": [
+    7508,
+    6431
+   ],
+   "typ": "float32",
+   "crs": "3035",
+   "krok": [
+    1000.0,
+    -1000.0
+   ],
+   "rozsah": [
+    -623000.0,
+    604000.0,
+    6885000.0,
+    7035000.0
+   ],
+   "nodata": -3.4028234663852886e+38
+  },
+  "emodnet_2018": {
+   "rozmer": [
+    7508,
+    6431
+   ],
+   "typ": "float32",
+   "crs": "3035",
+   "krok": [
+    1000.0,
+    -1000.0
+   ],
+   "rozsah": [
+    -623000.0,
+    604000.0,
+    6885000.0,
+    7035000.0
+   ],
+   "nodata": -3.4028234663852886e+38
+  },
+  "emodnet_2019": {
+   "rozmer": [
+    7508,
+    6431
+   ],
+   "typ": "float32",
+   "crs": "3035",
+   "krok": [
+    1000.0,
+    -1000.0
+   ],
+   "rozsah": [
+    -623000.0,
+    604000.0,
+    6885000.0,
+    7035000.0
+   ],
+   "nodata": -3.4028234663852886e+38
+  },
+  "emodnet_2020": {
+   "rozmer": [
+    7508,
+    6431
+   ],
+   "typ": "float32",
+   "crs": "3035",
+   "krok": [
+    1000.0,
+    -1000.0
+   ],
+   "rozsah": [
+    -623000.0,
+    604000.0,
+    6885000.0,
+    7035000.0
+   ],
+   "nodata": -3.4028234663852886e+38
+  }
+ },
+ "lodní mapa, hodnoty": {
+  "zapornych": 0,
+  "bez_hodnoty": 0,
+  "nenulovych": 21879219
+ },
+ "ropná vrstva": {
+  "nenulovych": 1555594,
+  "zacatek": [
+   1,
+   2,
+   1,
+   3,
+   1,
+   4,
+   2,
+   5,
+   3,
+   1,
+   4,
+   6,
+   7
+  ]
+ },
+ "země": {
+  "DK": {
+   "more_km2": 104265.48000000001,
+   "more_rozdil_cest_proc": -0.10726395864569804,
+   "pokryti_more_proc": 100.00000000000001,
+   "pokryti_W_proc": 100.0,
+   "EMODnet_nuly_ve_W_proc": {
+    "2017": 0.17323953729906114,
+    "2018": 0.12525760504282166,
+    "2019": 0.036675576262072,
+    "2020": 0.09432864773646288
+   },
+   "EMODnet_nejvyssi": 35679.0908203125,
+   "W_rozdil_cest_bez_lemu_proc": -0.13322961724215107,
+   "W_rozdil_cest_bez_lemu_po_druzich_proc": [
+    -0.0029133525064617416,
+    -0.14528994355522684,
+    -0.4464556510715201
+   ],
+   "W_rozdil_cest_s_lemem_po_druzich_proc": [
+    0.7591814847831113,
+    0.07592150858555247,
+    -3.6088114408265204
+   ]
+  },
+  "GR": {
+   "more_km2": 483105.32000000007,
+   "more_rozdil_cest_proc": 0.0034699803348026137,
+   "pokryti_more_proc": 100.0,
+   "pokryti_W_proc": 100.0,
+   "EMODnet_nuly_ve_W_proc": {
+    "2017": 0.9004818164167464,
+    "2018": 1.0223440623796867,
+    "2019": 0.7667580467847651,
+    "2020": 1.142218343481894
+   },
+   "EMODnet_nejvyssi": 28978.30126953125,
+   "W_rozdil_cest_bez_lemu_proc": 0.029514815626934338,
+   "W_rozdil_cest_bez_lemu_po_druzich_proc": [
+    -0.045635716762371104,
+    0.3031614801689342,
+    0.029598493575222484
+   ],
+   "W_rozdil_cest_s_lemem_po_druzich_proc": [
+    4.032923946124267,
+    5.526353950453622,
+    -0.646062778082912
+   ]
+  }
+ },
+ "časy_s": {
+  "otisky": 2.1,
+  "výřez lodní mapy": 40.2,
+  "ropná vrstva": 26.4,
+  "EMODnet a tvary": 8.1,
+  "technický popis": 5.8,
+  "cesta A s lemem a bez lemu": 41.4,
+  "cesta B": 12.3
+ }
+}

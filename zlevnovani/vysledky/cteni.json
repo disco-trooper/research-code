@@ -1,0 +1,30 @@
+{
+ "spotrebitel": {
+  "hodnot": 900,
+  "shodnych": 900,
+  "temp": 90,
+  "mesicni_chybi": 0,
+  "do_0,1": 90,
+  "nejvetsi_rozdil": 0.013
+ },
+ "vyrobce": {
+  "hodnot": 780,
+  "shodnych": 780,
+  "temp": 60,
+  "mesicni_chybi": 0,
+  "do_0,1": 60,
+  "nejvetsi_rozdil": 0.008
+ },
+ "svedsko": {
+  "rad": 23,
+  "temp": 41,
+  "do_0,3": 40,
+  "median": 0.006,
+  "nad_0,3": [
+   [
+    "C2711",
+    0.86
+   ]
+  ]
+ }
+}
