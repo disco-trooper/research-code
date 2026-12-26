@@ -93,7 +93,7 @@ The full run will not start a second time, because the result already exists. To
 
 - **We do not publish the names of the two municipalities known beforehand**, and the main calculation leaves them out. Without the names the program counts 3,198 draws and 567 number ones (p = 0.13), which is a secondary calculation also found in `hlavni_vysledek.json`. With the names in the file `data/zname_obce.json` it gives the published 562 out of 3,191.
 - Five programs (`02`, `03`, `07`, `12` and `hlavni.py`) therefore differ in a few lines from those that ran. Of these, only `hlavni.py` is in the lock, so its fingerprint does not match. Program 07 reads the serial numbers for the second round of searching from `data/nejiste.txt`, which is not included (numbers on one line, separated by a space).
-- **Manual check** of 100 mayors and of the records of draws from 50 towns: the tables contain names of people and municipalities, so only the totals are published. Programs 04 and 07 called a search engine whose results change.
+- **The check** of 100 mayors and of the records of draws from 50 towns was done by an AI model: the tables contain names of people and municipalities, so only the totals are published. Programs 04 and 07 called a search engine whose results change.
 
 ## Who prepared and checked it
 

@@ -75,7 +75,7 @@ Ostrý běh se podruhé nespustí, výsledek už existuje. Kdo ho chce zopakovat
 
 - **Jména dvou předem známých obcí** nezveřejňujeme, hlavní výpočet je vynechává. Bez nich program spočítá 3 198 losování a 567 jedniček (p = 0,13), tedy vedlejší výpočet, který je i v `hlavni_vysledek.json`. Se jmény v souboru `data/zname_obce.json` vyjde zveřejněných 562 z 3 191.
 - Pět programů (`02`, `03`, `07`, `12` a `hlavni.py`) se proto v pár řádcích liší od těch, které běžely. V zámku je z nich jen `hlavni.py`, jeho otisk tedy nesedí. Program 07 čte pořadová čísla pro druhé kolo hledání z `data/nejiste.txt`, který přiložený není (čísla na jednom řádku, oddělená mezerou).
-- **Ruční ověření** 100 starostů a protokolů z 50 měst: tabulky obsahují jména lidí a obcí, zveřejněné jsou jen součty. Programy 04 a 07 volaly vyhledávač, jehož výsledky se mění.
+- **Ověření** 100 starostů a protokolů z 50 měst dělal model AI: tabulky obsahují jména lidí a obcí, zveřejněné jsou jen součty. Programy 04 a 07 volaly vyhledávač, jehož výsledky se mění.
 
 ## Kdo to připravil a zkontroloval
 

@@ -31,7 +31,7 @@ Nejdůležitější z nich. První tři se měřily na starých listech, ostatn�
 
 ### Co z toho neplyne
 
-- Že FitzRoy předpovídal špatně, ani že dobře. Úspěšnost nikdo nespočítal.
+- Že FitzRoy předpovídal špatně, ani že dobře. Úspěšnost jsme nespočítali.
 - Nic o jeho výstrahách před bouřkami. Ty jsme nezkoumali.
 - Že otázka nemá odpověď. S jinou kontrolou by šlo začít znovu, ale s novým plánem.
 
@@ -77,7 +77,7 @@ Listy se stahují ručně v prohlížeči po měsících do `data/`. Přepisy vo
 ## Co chybí a co se nedá zopakovat
 
 - **Přepisy listů** se neuložily do historie verzí a přiložené nejsou, zůstaly jen součty. Nový přepis stejnými modely nemusí vyjít stejně.
-- Úspěšnost FitzRoyových předpovědí nikdo nespočítal.
+- Úspěšnost FitzRoyových předpovědí jsme nespočítali.
 
 ## Kdo to připravil a zkontroloval
 

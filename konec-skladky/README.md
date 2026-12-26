@@ -96,7 +96,7 @@ Python 3.12 is enough, with no other libraries.
 
 - **We left the names of the landfills and links to the evidence** out of `vyznam.csv`. The order of landfills is set by `kod/spolecne.py`, so they can be traced from EPA data.
 - **The comparison of tonnes with state records** (11 of 40) is not included, as it rests on individual landfills.
-- State permits and reports were searched for by hand and are not distributed.
+- State permits and reports were searched for one by one by an AI model and are not distributed.
 
 ## Who prepared and checked it
 

@@ -18,7 +18,7 @@ Chybu družice bylo potřeba omezit aspoň na ±1 bod. I za nejpříznivějšíc
 
 ### Pravidla napsaná předem
 
-Plán měl pět důvodů ke konci. Tenhle padl první, ostatní kroky už se nedělaly.
+Plán měl pět důvodů ke konci. Tenhle nastal první, ostatní kroky už se nedělaly.
 
 | Pravidlo | Vyšlo | Verdikt |
 |---|---|---|

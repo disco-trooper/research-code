@@ -8,7 +8,7 @@ Studie na webu: [vyzkum.kobliha.dev/studie/stesti-losu/](https://vyzkum.kobliha.
 
 Stejně jako na webu:
 
-> Když los dá začínajícímu tenistovi lehčí soupeře, za pět let to na jeho šanci hrát hlavní turnaje skoro není znát: u obvyklého losu jde nejspíš o méně než tři desetiny procentního bodu ze čtyřiceti. Malou výhodu tím nevylučujeme a nulu jsme nedokázali.
+> Když los dá začínajícímu tenistovi lehčí soupeře, za pět let to na jeho šanci hrát ještě hlavní soutěž nějakého turnaje skoro není znát: u obvyklého losu jde nejspíš o méně než tři desetiny procentního bodu ze čtyřiceti. Malou výhodu tím nevylučujeme a nulu jsme nedokázali.
 
 | Potřeba | Vyšlo | Rozdíl |
 |---|---|---|

@@ -35,15 +35,15 @@ U každé z 30 vylosovaných obcí jsme hledali na jejím webu, jestli poplatek 
 
 - Pět ze 30 znamená 17 %, s intervalem od 6 do 35 %. Ani horní mez nesahá k polovině.
 - Vyhláška se dá přehlédnout, třeba když ji vydala obec, která se mezitím sloučila s jinou.
-- Všechno čtení dělal program. Člověk obce zatím nekontroloval.
+- Všechno čtení dělal model AI. Člověk obce zatím nekontroloval.
 
 ## Co je ve složce
 
 | Soubor | Obsah |
 |---|---|
-| `PLAN.md` | plán zkoušky; dva oddíly o dopisech obcím a ruční kontrole jsou vypuštěné |
+| `PLAN.md` | plán zkoušky; dva oddíly o dopisech obcím a o kontrole člověkem, která neproběhla, jsou vypuštěné |
 | `kod/vzorek.py`, `kod/sbirka.py`, `kod/weby.py`, `kod/skeny.py`, `kod/archiv.py` | losování, Sbírka předpisů, weby obcí, skeny a archiv |
-| `kod/doklady.py`, `kod/souhrn.py` | podklady k ručnímu čtení a součty |
+| `kod/doklady.py`, `kod/souhrn.py` | podklady, které pak četl model AI, a součty |
 | `kod/pravidla.py` | jak často by pravidla zastavila dobrou studii náhodou |
 
 **Kdy vznikl plán:** 25. 12. 2026 10:47, zkouška skončila týž den. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
@@ -70,7 +70,7 @@ Pořadí ostatních programů: `vzorek.py`, `sbirka.py`, `weby.py`, `skeny.py`, 
 
 ## Co chybí a co se nedá zopakovat
 
-- **Seznam obcí, uložené stránky a ruční zařazení** nezveřejňujeme, týkají se konkrétních obcí. Bez ručního zařazení `souhrn.py` neběží, čísla 5 a 14 ze 30 tedy odsud ověřit nejdou.
+- **Seznam obcí, uložené stránky a zařazení jednotlivých obcí (dělal ho model AI)** nezveřejňujeme, týkají se konkrétních obcí. Bez zařazení `souhrn.py` neběží, čísla 5 a 14 ze 30 tedy odsud ověřit nejdou.
 - Weby obcí se mění, dnešní čtení by dopadlo jinak.
 - Kolik z rozhodnutých obcí poplatek bez vyhlášky vybíralo, neříkáme ani tady.
 

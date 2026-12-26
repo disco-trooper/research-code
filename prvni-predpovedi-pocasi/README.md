@@ -31,7 +31,7 @@ The most important of them. The first three were measured on the old sheets, the
 
 ### What does not follow from this
 
-- That FitzRoy forecast badly, or that he forecast well. Nobody calculated the success rate.
+- That FitzRoy forecast badly, or that he forecast well. We did not calculate the success rate.
 - Anything about his storm warnings. We did not examine those.
 - That the question has no answer. With a different check it would be possible to start again, but with a new plan.
 
@@ -97,7 +97,7 @@ The sheets are downloaded by hand in a browser, month by month, to `data/`. The 
 ## What is missing and what cannot be repeated
 
 - **The transcriptions of the sheets** were not saved to version history and are not included; only totals remain. A new transcription by the same models may not come out the same.
-- Nobody has calculated the success rate of FitzRoy’s forecasts.
+- We did not calculate the success rate of FitzRoy’s forecasts.
 
 ## Who prepared and checked it
 

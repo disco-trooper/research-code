@@ -35,7 +35,7 @@ For each of 30 randomly drawn municipalities we searched its website for whether
 
 - Five out of 30 is 17%, with an interval from 6 to 35%. Not even the upper limit reaches a half.
 - A bylaw can be overlooked, for example when it was issued by a municipality that has since merged with another.
-- All the reading was done by a program. No human has checked the municipalities yet.
+- All the reading was done by an AI model. No human has checked the municipalities yet.
 
 ## The plan in brief
 
@@ -51,9 +51,9 @@ This is a summary in English. The binding version is the Czech original, [PLAN.m
 
 | File | Contents |
 |---|---|
-| `PLAN.md` | plan of the pilot; two sections, on letters to municipalities and on a manual check, are left out |
+| `PLAN.md` | plan of the pilot; two sections, on letters to municipalities and on a check by a human that did not take place, are left out |
 | `kod/vzorek.py`, `kod/sbirka.py`, `kod/weby.py`, `kod/skeny.py`, `kod/archiv.py` | random draw, the Collection of Legal Regulations, municipal websites, scans and archive |
-| `kod/doklady.py`, `kod/souhrn.py` | material for the manual reading, and totals |
+| `kod/doklady.py`, `kod/souhrn.py` | material that an AI model then read, and totals |
 | `kod/pravidla.py` | how often the rules would stop a good study by chance |
 
 **When the plan was written:** 25 December 2026 10:47, the pilot ended the same day. The times come from the original private repository. This public history is younger and does not prove them on its own.
@@ -88,7 +88,7 @@ Order of the other programs: `vzorek.py`, `sbirka.py`, `weby.py`, `skeny.py`, `a
 
 ## What is missing and what cannot be repeated
 
-- **We do not publish the list of municipalities, the saved pages or the manual classification**, because they concern particular municipalities. Without the manual classification `souhrn.py` does not run, so the figures 5 and 14 out of 30 cannot be verified from here.
+- **We do not publish the list of municipalities, the saved pages or the classification of individual municipalities (done by an AI model)**, because they concern particular municipalities. Without the classification `souhrn.py` does not run, so the figures 5 and 14 out of 30 cannot be verified from here.
 - Municipal websites change; reading them today would turn out differently.
 - How many of the municipalities decided collected the fee without a bylaw is something we do not say here either.
 

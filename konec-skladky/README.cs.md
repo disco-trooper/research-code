@@ -78,7 +78,7 @@ Stačí Python 3.12 bez dalších knihoven.
 
 - **Jména skládek a odkazy na doklady** jsme z `vyznam.csv` vypustili. Pořadí skládek určuje `kod/spolecne.py`, dá se tedy dohledat z dat EPA.
 - **Srovnání tun se státními doklady** (11 ze 40) přiložené není, stojí na jednotlivých skládkách.
-- Povolení a zprávy států se hledaly ručně a nešíří se.
+- Povolení a zprávy států hledal model AI jednotlivě a nešíří se.
 
 ## Kdo to připravil a zkontroloval
 

@@ -36,7 +36,7 @@ Pět nejdůležitějších z osmi. Zbylá tři prošla, dvě z nich těsně nebo
 
 ### Omezení
 
-- Emise jsou v témže protokolu jen u 5,4 % technických částí, měřítko tedy stojí na malém kusu dat.
+- Emise jsou v témže protokolu jen u 5,4 % technických prohlídek, měřítko tedy stojí na malém kusu dat.
 - Zkouška s budoucím autem je slabá, její chyba je 0,77 bodu.
 
 ## Co je ve složce
