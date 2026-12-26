@@ -1,65 +1,85 @@
-# Záleží na technické kontrole na autě, které šlo na řadu před vámi?
+# At a roadworthiness test, does it matter which car went before yours?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/poradi-na-stk/](https://vyzkum.kobliha.dev/studie/poradi-na-stk/) · zastaveno, uzavřeno 24. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/inspection-order/](https://vyzkum.kobliha.dev/en/studies/inspection-order/) · stopped, closed 24 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Nevíme. Neuměli jsme dost spolehlivě ověřit, v jakém pořadí auta šla.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We don’t know. We could not verify reliably enough in what order the cars went.
+
+| Needed | Result | Gap |
 |---|---|---|
-| aspoň 90 % dvojic ve stejném pořadí | 86,5 % | chybělo 3,5 bodu |
+| at least 90% of pairs in the same order | 86.5% | short by 3.5 points |
 
-Celá otázka stojí na tom, které auto šlo před kterým. Pořadí jsme si proto ověřili podle času emisního měření. Shodnout se mělo aspoň 90 % dvojic, shodlo se 86,5 %.
+The whole question depends on which car went before which. So we checked the order against the time of the emissions measurement. At least 90% of pairs were supposed to agree; 86.5% did.
 
-### Pravidla napsaná předem
+### Rules written in advance
 
-Pět nejdůležitějších z osmi. Zbylá tři prošla, dvě z nich těsně nebo s výhradou.
+The five most important of eight. The remaining three passed, two of them narrowly or with a reservation.
 
-| Pravidlo | Vyšlo | Verdikt |
+| Rule | Result | Verdict |
 |---|---|---|
-| Čas chybí nejvýš u 5 % záznamů | 1,0 % | prošlo |
-| Pořadí podle emisí souhlasí aspoň u 90 % dvojic | 86,5 % | neprošlo |
-| Číslo technika je stálé, další rok se vrátí aspoň 80 % | 96–98 % | prošlo |
-| Auto z budoucnosti nemá vliv (p aspoň 0,05) | p = 0,021 | neprošlo |
-| Vložený účinek 2 body se najde | ve 100 % pokusů | prošlo |
+| Time missing for at most 5% of records | 1.0% | passed |
+| Order according to emissions agrees for at least 90% of pairs | 86.5% | failed |
+| The inspector’s number is stable, at least 80% return the next year | 96–98% | passed |
+| A car from the future has no effect (p at least 0.05) | p = 0.021 | failed |
+| An inserted effect of 2 points is found | in 100% of trials | passed |
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že na autě před vámi nezáleží, ani že záleží.
-- Že technici pracují špatně. Nic takového jsme neměřili a jednotlivé techniky ani stanice nehodnotíme.
-- Že auta jsou od roku 2024 v lepším stavu.
+- That the car ahead of you does not matter, or that it does.
+- That inspectors do a bad job. We measured nothing of the kind, and we do not assess individual inspectors or stations.
+- That cars have been in better condition since 2024.
 
-### Omezení
+### Limitations
 
-- Emise jsou v témže protokolu jen u 5,4 % technických částí, měřítko tedy stojí na malém kusu dat.
-- Zkouška s budoucím autem je slabá, její chyba je 0,77 bodu.
+- Emissions are in the same report for only 5.4% of the technical parts, so the yardstick rests on a small piece of the data.
+- The test with the future car is weak; its error is 0.77 points.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md). It stays in Czech word for word, because it is the evidence of what was decided in advance.
+
+- **Question.** Does an inspector find a defect more or less often when the previous car they inspected themselves had a defect, and is this effect different from the “effect” of a car that a colleague at the same station finished just before?
+- **Measure.** δ is the effect of the inspector’s own previous car minus the effect of the colleague’s previous car, in percentage points. The predecessor’s actual result is replaced by a risk set in advance from the car’s age, mileage and fuel. Two-sided 5% test; the smallest effect of interest is ±0.5 points.
+- **Conclusion.** p ≤ 0.05 and the 90% interval not entirely within ±0.5: the previous car changes the finding. p ≤ 0.05 and entirely within: an effect exists but is negligible. p > 0.05 and entirely within: the effect is negligible. Otherwise: undecided.
+- **Limits for the pilot.** Eight conditions, P1 to P8. Among others: key fields missing for at most 5% of records, order according to the emissions measurement agreeing for at least 90% of neighbouring pairs, at least 80% of inspector numbers returning the next year, expected error of δ at most 0.17 points, and a test with the *next* car giving p ≥ 0.05 (0.01 to 0.05 means rework, below 0.01 stop).
+- **Rule.** Continue only if all are met; the worst result decides. The pilot never links the assessed car’s defects with the car before it.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md` | plán zkoušky |
-| `kod/vyber_dnu.py`, `kod/nacti.py` | losování dnů a načtení s okamžitým zakrytím VIN, techniků a stanic |
-| `kod/zkouska.py`, `kod/spolecne.py` | zkouška |
-| `kod/hlavni.py` | hlavní výpočet, běžel jen na umělých datech |
-| `vysledky/zkouska.json` | celostátní součty zkoušky |
+| `PLAN.md` | plan of the pilot |
+| `kod/vyber_dnu.py`, `kod/nacti.py` | random draw of days, and loading with VINs, inspectors and stations hidden immediately |
+| `kod/zkouska.py`, `kod/spolecne.py` | pilot |
+| `kod/hlavni.py` | main calculation, ran only on artificial data |
+| `vysledky/zkouska.json` | nationwide totals of the pilot |
 
-**Kdy vznikl plán:** 24. 12. 2026 20:04, zkouška skončila týž večer. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** 24 December 2026 20:04, the pilot ended the same evening. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`vyber_dnu` selection of days, `nacti` load, `spolecne` shared functions, `zkouska` pilot, `hlavni` main; the option `--umela` means artificial data.
+
+Fields in `vysledky/zkouska.json`: `chybi` missing, `cas` time, `technik` inspector, `stanice` station, `nájezd` mileage, `palivo` fuel, `pořadí souhlasí %` order agrees, `překryv` overlap, `závadou` with a defect.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [Prohlídky vozidel STK a SME](https://istp.data.md.gov.cz/api/lkod) | Ministerstvo dopravy, otevřená data bez omezení užití |
+| [Inspections of vehicles at STK (roadworthiness) and SME (emissions) stations](https://istp.data.md.gov.cz/api/lkod) | Czech Ministry of Transport, open data with no restrictions on use |
 
-Staženo: 24. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí.
+Downloaded: 24 December 2026. The data are not distributed here and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
 K='uv run --no-project --with numpy --with pandas --with scipy --with scikit-learn --with pyarrow python'
@@ -67,15 +87,15 @@ $K kod/vyber_dnu.py && $K kod/nacti.py && $K kod/zkouska.py
 $K kod/hlavni.py --umela
 ```
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- Záznamy prohlídek nešíříme ani zakryté.
-- Náhradní čísla techniků a stanic vznikají při každém načtení nově, losované části zkoušky se proto mohou v posledních číslicích lišit.
-- Hlavní výsledek nikdo nespočítal.
+- We do not distribute the inspection records, not even masked ones.
+- Substitute numbers for inspectors and stations are generated anew at each loading, so the randomly drawn parts of the pilot may differ in the last digits.
+- Nobody has calculated the main result.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Žádný. Studie skončila před hlavním výpočtem.
-- **Oponent:** Návrh dostal posudek před zkouškou, ve složce studie ale samostatně uložený není.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** None. The study ended before the main calculation.
+- **Critic:** The proposal was assessed before the pilot, but the assessment is not saved separately in the study folder.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.

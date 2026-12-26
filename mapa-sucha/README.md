@@ -1,87 +1,107 @@
-# Záleží u mapy sucha na tom, kdo ji zrovna kreslí?
+# Does it matter who happens to be drawing the drought map?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/mapa-sucha/](https://vyzkum.kobliha.dev/studie/mapa-sucha/) · zastaveno, uzavřeno 24. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/drought-map/](https://vyzkum.kobliha.dev/en/studies/drought-map/) · stopped, closed 24 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Nevíme. Potřebovali jsme aspoň osm autorů s dost službami a našli jsme sedm.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We don’t know. We needed at least eight authors with enough shifts and found seven.
+
+| Needed | Result | Gap |
 |---|---|---|
-| aspoň 8 autorů, kteří sloužili 40krát | 7 autorů | chyběl jeden autor |
+| at least 8 authors who served 40 times | 7 authors | one author short |
 
-Předem jsme si určili, že potřebujeme aspoň 8 lidí s 40 a více službami. Méně lidí by závěr o „lidech, kteří mapu kreslí“ neuneslo. Bylo jich 7. Osmý měl 32 služeb.
+We decided in advance that we needed at least 8 people with 40 or more shifts. Fewer people would not support a conclusion about “the people who draw the map”. There were 7. The eighth had 32 shifts.
 
-### Pravidla napsaná předem
+### Rules written in advance
 
-Nejdůležitější z nich. Všechna ostatní prošla.
+The most important of them. All the others passed.
 
-| Pravidlo | Vyšlo | Verdikt |
+| Rule | Result | Verdict |
 |---|---|---|
-| Podpis přečtený z obrázku a z textu se liší nejvýš u 1 z 60 map | 0 | prošlo |
-| Autor neznámý nejvýš v 5 % týdnů | 3,6 % | prošlo |
-| Aspoň 300 střídání | 832 | prošlo |
-| Aspoň 8 autorů s 40 službami | 7 | neprošlo |
-| Falešných poplachů nejvýš 8 % | 6,3 % | prošlo |
-| Zachytitelný rozdíl nejvýš 2 body | 0,8 | prošlo |
+| Signature read from the image and from the text differs for at most 1 of 60 maps | 0 | passed |
+| Author unknown in at most 5% of weeks | 3.6% | passed |
+| At least 300 changes of author | 832 | passed |
+| At least 8 authors with 40 shifts | 7 | failed |
+| False alarms at most 8% | 6.3% | passed |
+| Detectable difference at most 2 points | 0.8 | passed |
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že na autorovi nezáleží. Hlavní výpočet neproběhl.
-- Že na autorovi záleží. Ani náznak jsme neviděli, protože jsme se nedívali.
-- Nic o jednotlivých autorech. Jejich odchylky ani počty služeb podle jména nezveřejňujeme.
+- That the author does not matter. The main calculation never took place.
+- That the author does matter. We did not see even a hint, because we did not look.
+- Anything about individual authors. We do not publish their deviations or numbers of shifts by name.
 
-### Omezení
+### Limitations
 
-- Podpis může patřit jednomu z dvojice, která mapu připravovala. Kdo ji opravdu kreslil, se z něj nepozná.
-- Mapy v archivu nejsou z doby vydání, podpis do nich mohla doplnit databáze.
-- 596 týdnů s jediným jménem v souhrnu nemá podpis stažený. V 80 kontrolovaných týdnech souhlasil vždy.
+- The signature may belong to one of a pair who prepared the map. It does not tell you who actually drew it.
+- The maps in the archive do not date from the time of publication; the signature may have been added to them by the database.
+- For 596 weeks with a single name in the summary, the signature was not downloaded. In the 80 weeks we checked, it always agreed.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md) and [zkouska-1/PLAN.md](zkouska-1/PLAN.md). They stay in Czech word for word, because they are the evidence of what was decided in advance.
+
+- **Question.** When the signed authors of the US Drought Monitor take over from one another, does the map shift systematically according to who takes over and who leaves, by more than the weather and the previous map would explain?
+- **Measure.** The jump at each change of author: the actual minus the predicted weekly change of the drought index DSCI in nine regions. The real rota is compared with 9,999 shuffled ones, one-sided at 5%. The size is given by τ, the standard deviation of the lean between authors; the smallest τ of interest is 2 points.
+- **Conclusion.** Main test and the confirmation from even and odd years both p ≤ 0.05: the signed author matters. Main test only: a hint without confirmation. Main test above 0.05: differences are small at most if the upper bound of τ is below 2 points, otherwise undecided.
+- **Limits for the pilot.** Among others: at most 1 mismatch in 60 signatures read, author unknown in at most 5% of weeks, at least 300 changes of author, at least 8 authors with 40 or more shifts, false findings at most 8%, detectable τ at most 2 points. Any condition not met means stop.
+- **Second attempt.** The first plan was stopped because the first name in the summary matched the signature in only 53 of 100 weeks. The second plan did not relax any limit and said in advance that failing the limit on authors again would end the study.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `zkouska-1/` | první plán, tehdejší programy a výsledek (53 ze 100 týdnů) |
-| `PLAN.md` | druhý plán, autor podle podpisu na mapě |
-| `kod/` | programy druhé zkoušky; `hlavni.py` na skutečném rozpisu nikdy neběžel |
-| `vysledky/zkouska-2.json` | souhrnná čísla druhé zkoušky |
+| `zkouska-1/` | first plan, the programs of the time and the result (53 of 100 weeks) |
+| `PLAN.md` | second plan, author taken from the signature on the map |
+| `kod/` | programs of the second pilot; `hlavni.py` never ran on the real rota |
+| `vysledky/zkouska-2.json` | summary numbers of the second pilot |
 
-**Kdy vznikl plán:** první plán (`zkouska-1/PLAN.md`) 24. 12. 2026 21:19, první zkouška skončila 22:15; druhý plán (`PLAN.md`) 22:22, druhá zkouška 22:59. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** first plan (`zkouska-1/PLAN.md`) 24 December 2026 21:19, first pilot ended 22:15; second plan (`PLAN.md`) 22:22, second pilot 22:59. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`zkouska` pilot, `hlavni` main, `stahni` download, `testy` tests, `podpisy` signatures, `pocasi` weather, `jmena` names.
+
+Fields in `vysledky/zkouska-2.json`: `a_cteni_z_obrazu` reading from the image, `b_uplnost` completeness, `autor_neznamy` author unknown, `autoru_s_40_sluzbami` authors with 40 shifts, `c_rozpis_a_pocasi` rota and weather, `d_predpoved` prediction, `e_falesne_a_citlivost` false tests and sensitivity.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
 | [U.S. Drought Monitor](https://droughtmonitor.unl.edu/) | The U.S. Drought Monitor is jointly produced by the National Drought Mitigation Center at the University of Nebraska-Lincoln, the U.S. Department of Agriculture, the National Oceanic and Atmospheric Administration and NASA. Data courtesy of NDMC. |
-| [NOAA nClimGrid-Daily](https://doi.org/10.25921/c4gt-r169) | NOAA, bez omezení, žádá citaci |
+| [NOAA nClimGrid-Daily](https://doi.org/10.25921/c4gt-r169) | NOAA, no restrictions, asks for a citation |
 
-Staženo: 24. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí.
+Downloaded: 24 December 2026. The data are not distributed here and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
 mkdir -p zkouska-1/data
-python zkouska-1/kod/stahni.py jmena   # stejně pak mapa, pocasi, podpisy
+python zkouska-1/kod/stahni.py jmena   # then the same with mapa, pocasi, podpisy
 uv run --no-project --with numpy --with numba python zkouska-1/kod/zkouska.py
-cp -R zkouska-1/data data              # druhá zkouška navazuje na podpisy z první
+cp -R zkouska-1/data data              # the second pilot builds on the signatures from the first
 python kod/stahni.py podpisy
 uv run --no-project --with numpy --with numba python kod/zkouska.py
 ```
 
-Potřebuje `pdftotext`, `pdftoppm` a `tesseract`.
+Requires `pdftotext`, `pdftoppm` and `tesseract`.
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- **Jména autorů map, jejich rozpis a počty služeb jednotlivých lidí podle jména** nezveřejňujeme. Programy je při běhu stáhnou z veřejného webu do `data/`.
-- Hlavní výsledek nikdo nespočítal.
+- **We do not publish the names of the map’s authors, their rota or the numbers of shifts of individual people by name.** When run, the programs download them from the public website to `data/`.
+- Nobody has calculated the main result.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Žádný. Studie skončila před hlavním výpočtem, není co přepočítávat.
-- **Oponent:** Ve složce studie není samostatný posudek uložený.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** None. The study ended before the main calculation, so there is nothing to recalculate.
+- **Critic:** No separate assessment is saved in the study folder.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.

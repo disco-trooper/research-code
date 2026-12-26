@@ -1,80 +1,100 @@
-# Vybírají obce poplatky, ke kterým jim zanikla vyhláška?
+# Do Czech municipalities collect fees whose bylaw has lapsed?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/poplatky-bez-vyhlasky/](https://vyzkum.kobliha.dev/studie/poplatky-bez-vyhlasky/) · zastaveno, uzavřeno 25. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/fees-without-a-bylaw/](https://vyzkum.kobliha.dev/en/studies/fees-without-a-bylaw/) · stopped, closed 25 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Nevíme. Na webech obcí dnes většinou nejde poznat, co vybíraly loni. Rozhodnout jsme uměli u pěti obcí ze třiceti.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We don’t know. Today’s municipal websites mostly do not show what a municipality collected last year. We could decide for five municipalities out of thirty.
+
+| Needed | Result | Gap |
 |---|---|---|
-| aspoň 10 rozhodnutých obcí z 30 | 5 obcí | chybělo pět obcí |
+| at least 10 municipalities decided out of 30 | 5 municipalities | five municipalities short |
 
-U každé z 30 vylosovaných obcí jsme hledali na jejím webu, jestli poplatek v roce 2025 vybírala. Rozhodnout to šlo u 5. Při 9 a méně měla studie skončit.
+For each of 30 randomly drawn municipalities we searched its website for whether it collected the fee in 2025. It could be decided for 5. At 9 or fewer the study was to end.
 
-### Pravidla napsaná předem
+### Rules written in advance
 
-| Pravidlo | Vyšlo | Verdikt |
+| Rule | Result | Verdict |
 |---|---|---|
-| Rozhodnout jde aspoň u 10 obcí z 30 | 5 | neprošlo |
-| Program se splete nejvýš u 2 obcí z 20 | 0 | prošlo |
-| Web chybí nebo zakazuje čtení nejvýš u 11 obcí | 1 | prošlo |
-| Licence dovolí zveřejnit součty | dovolí | prošlo |
+| It can be decided for at least 10 municipalities out of 30 | 5 | failed |
+| The program is wrong for at most 2 municipalities out of 20 | 0 | passed |
+| Website missing or barring access for at most 11 municipalities | 1 | passed |
+| The licence allows totals to be published | it does | passed |
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že obce vybírají poplatky neoprávněně. Ani že nevybírají.
-- Že obec bez záznamu v souboru vyhlášku nemá. Jedna ze 30 ji ve skutečnosti měla.
-- Nic o konkrétní obci a nic o tom, jestli by se peníze musely vracet.
+- That municipalities collect fees without authority. Nor that they do not.
+- That a municipality without an entry in the file has no bylaw. One of the 30 did in fact have one.
+- Anything about a particular municipality, or about whether the money would have to be returned.
 
-### Omezení
+### Limitations
 
-- Pět ze 30 znamená 17 %, s intervalem od 6 do 35 %. Ani horní mez nesahá k polovině.
-- Vyhláška se dá přehlédnout, třeba když ji vydala obec, která se mezitím sloučila s jinou.
-- Všechno čtení dělal program. Člověk obce zatím nekontroloval.
+- Five out of 30 is 17%, with an interval from 6 to 35%. Not even the upper limit reaches a half.
+- A bylaw can be overlooked, for example when it was issued by a municipality that has since merged with another.
+- All the reading was done by a program. No human has checked the municipalities yet.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md). It stays in Czech word for word, because it is the evidence of what was decided in advance.
+
+- **Background.** A Czech municipality may introduce a fee for dogs or household waste only by a bylaw (*vyhláška*). Bylaws issued before 1 January 2022 had to be entered in a national collection within three years, otherwise they lapsed.
+- **Question.** How many municipalities collected a fee for dogs or waste for the year 2025 although they had no valid bylaw for it?
+- **Measure.** One case is a municipality and a fee. Both must hold: the municipality itself published a rate or a call for payment explicitly for 2025, and the collection holds no bylaw introducing the fee that was in force at any time in 2025. Disputed situations are counted separately.
+- **Stopping rules.** Stop if 9 or fewer of 30 municipalities can be decided; if the program wrongly reports a missing bylaw for at least 3 of 20; if the website is missing or forbids access for at least 12 of 30; or if a licence does not allow totals to be published.
+- **Rule.** The pilot reports only for how many municipalities the question can be decided, not how many of them are cases.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md` | plán zkoušky; dva oddíly o dopisech obcím a ruční kontrole jsou vypuštěné |
-| `kod/vzorek.py`, `kod/sbirka.py`, `kod/weby.py`, `kod/skeny.py`, `kod/archiv.py` | losování, Sbírka předpisů, weby obcí, skeny a archiv |
-| `kod/doklady.py`, `kod/souhrn.py` | podklady k ručnímu čtení a součty |
-| `kod/pravidla.py` | jak často by pravidla zastavila dobrou studii náhodou |
+| `PLAN.md` | plan of the pilot; two sections, on letters to municipalities and on a manual check, are left out |
+| `kod/vzorek.py`, `kod/sbirka.py`, `kod/weby.py`, `kod/skeny.py`, `kod/archiv.py` | random draw, the Collection of Legal Regulations, municipal websites, scans and archive |
+| `kod/doklady.py`, `kod/souhrn.py` | material for the manual reading, and totals |
+| `kod/pravidla.py` | how often the rules would stop a good study by chance |
 
-**Kdy vznikl plán:** 25. 12. 2026 10:47, zkouška skončila týž den. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** 25 December 2026 10:47, the pilot ended the same day. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`vzorek` sample, `sbirka` the national collection of bylaws, `weby` websites, `skeny` scans, `archiv` archive, `doklady` evidence, `souhrn` summary, `pravidla` rules. In the plan, *psi* are dogs, *odpad* is waste and *obec* is a municipality.
+
+There are no result files here.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [Monitor Státní pokladny](https://monitor.statnipokladna.gov.cz/datovy-katalog/licence) | Ministerstvo financí, podmínky v odkazu |
-| [Soubor obecně závazných vyhlášek](https://obecnivyhlasky.cz/data) | CC BY 4.0 |
-| [Sbírka právních předpisů územních samosprávných celků](https://sbirkapp.gov.cz) | licence neuvedena |
+| [State Treasury Monitor](https://monitor.statnipokladna.gov.cz/datovy-katalog/licence) | Czech Ministry of Finance, terms at the link |
+| [File of generally binding municipal bylaws](https://obecnivyhlasky.cz/data) | CC BY 4.0 |
+| [Collection of Legal Regulations of Local Authorities](https://sbirkapp.gov.cz) | no licence stated |
 
-Staženo: 25. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí.
+Downloaded: 25 December 2026. The data are not distributed here and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
-python kod/pravidla.py   # pravděpodobnosti pravidel, data nepotřebuje
+python kod/pravidla.py   # probabilities of the rules, needs no data
 ```
 
-Pořadí ostatních programů: `vzorek.py`, `sbirka.py`, `weby.py`, `skeny.py`, `archiv.py`, `doklady.py`, `souhrn.py`. Vstupní soubory Monitoru a vyhlášek se stahují ručně do `data/`.
+Order of the other programs: `vzorek.py`, `sbirka.py`, `weby.py`, `skeny.py`, `archiv.py`, `doklady.py`, `souhrn.py`. The input files from the Monitor and the bylaw file are downloaded by hand to `data/`.
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- **Seznam obcí, uložené stránky a ruční zařazení** nezveřejňujeme, týkají se konkrétních obcí. Bez ručního zařazení `souhrn.py` neběží, čísla 5 a 14 ze 30 tedy odsud ověřit nejdou.
-- Weby obcí se mění, dnešní čtení by dopadlo jinak.
-- Kolik z rozhodnutých obcí poplatek bez vyhlášky vybíralo, neříkáme ani tady.
+- **We do not publish the list of municipalities, the saved pages or the manual classification**, because they concern particular municipalities. Without the manual classification `souhrn.py` does not run, so the figures 5 and 14 out of 30 cannot be verified from here.
+- Municipal websites change; reading them today would turn out differently.
+- How many of the municipalities decided collected the fee without a bylaw is something we do not say here either.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Žádný. Studie skončila před hlavním výpočtem.
-- **Oponent:** Návrh dostal posudek před zkouškou, ve složce studie ale samostatně uložený není.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** None. The study ended before the main calculation.
+- **Critic:** The proposal was assessed before the pilot, but the assessment is not saved separately in the study folder.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.

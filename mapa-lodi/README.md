@@ -1,91 +1,113 @@
-# Kolik moře vezme větrníkům vadná mapa lodí?
+# How much sea does a faulty shipping map take away from wind turbines?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/mapa-lodi/](https://vyzkum.kobliha.dev/studie/mapa-lodi/) · dopočítáno, uzavřeno 25. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/ship-map/](https://vyzkum.kobliha.dev/en/studies/ship-map/) · completed, closed 25 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Evropský energetický model PyPSA-Eur kvůli ní předem škrtne asi 40 % moře, které by jinak pro větrníky připadalo v úvahu. Skutečný provoz by při stejném prahu neškrtl skoro nic. Výsledek modelu se ale opravou při zhruba dnešní spotřebě elektřiny skoro nezmění, větší spotřebu teprve počítáme.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> Because of it, the European energy model PyPSA-Eur rules out in advance about 40% of the sea that would otherwise be considered for wind turbines. At the same threshold, real traffic would rule out almost nothing. At roughly today’s electricity consumption, though, correcting the map hardly changes the model’s result; we are still calculating higher consumption.
+
+| Needed | Result | Gap |
 |---|---|---|
-| stejný závěr pro země s aspoň 75 % moře | země s 72,6 % moře | chybělo 2,4 bodu |
+| the same conclusion for countries with at least 75% of the sea | countries with 72.6% of the sea | short by 2.4 points |
 
-Že je mapa vadná, je jisté i bez čáry. Čára patří k jiné otázce: jestli jde o všech 25 zemích říct jednu větu. Předem jsme chtěli stejný závěr pro země s aspoň 75 % moře. Vyšlo 72,6 %, a tak píšeme „země se liší“.
+That the map is faulty is certain even without the line. The line belongs to a different question: whether one sentence can be said about all 25 countries. We decided in advance that we wanted the same conclusion for countries with at least 75% of the sea. The result was 72.6%, so we write “countries differ”.
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že je vyřazené moře volné pro větrníky. Lodím se vyhnout musí, jen podle správné mapy.
-- Že chyba mění účty za elektřinu. Modelová cena není cena pro domácnost, chybí v ní daně, distribuce i obchodníci.
-- Že na mapě nezáleží. Vyzkoušeli jsme jen samotnou elektřinu a zhruba dnešní spotřebu. S teplem, dopravou a výrobou vodíku může být moře potřeba víc.
-- Že je mapa v pořádku. Opravit se má tak jako tak.
-- Že jsou špatně studie, které model používají. Mohly mít jiné nastavení nebo jinou spotřebu.
-- Nic o zemích mimo tabulku. Chybí třeba Turecko, Ukrajina a Island.
+- That the excluded sea is free for wind turbines. They do have to keep clear of ships, only according to a correct map.
+- That the error changes electricity bills. The modelled price is not a household price; it leaves out taxes, distribution and suppliers.
+- That the map does not matter. We tested only electricity on its own and roughly today’s consumption. With heating, transport and hydrogen production, more sea may be needed.
+- That the map is fine. It should be corrected either way.
+- That the studies using the model are wrong. They may have had different settings or different consumption.
+- Anything about countries outside the table. Turkey, Ukraine and Iceland, for example, are missing.
 
-### Omezení
+### Limitations
 
-- Jak čísla v mapě vznikla, nevíme jistě. Počítadlo je vysvětlení, které na ně sedí.
-- Evropská mapa EMODnet taky není pravda sama. Nula v ní může znamenat špatný příjem signálu, ve Finsku jich je 7,8 %.
-- Model počítá po menších oblastech. Vyřazená plocha se tím změní nejvýš o 0,7 % moře, ve Slovinsku o 1,0 %.
-- Pokus s modelem má jeden rok počasí a celou Evropu shrnuje do 50 bodů sítě. O konkrétním moři nic neříká.
-- Práh 3 hodiny pro rušné moře pochází z cizí studie. Podle ní šlo o hodiny za rok, ne za měsíc. Proto uvádíme i ostatní prahy.
+- We do not know for certain how the numbers in the map came about. A counter is an explanation that fits them.
+- The European EMODnet map is not the truth itself either. A zero in it can mean poor signal reception; in Finland zeros make up 7.8%.
+- The model calculates in smaller regions. That changes the excluded area by at most 0.7% of the sea, and by 1.0% in Slovenia.
+- The experiment with the model uses one year of weather and condenses all of Europe into 50 grid nodes. It says nothing about any particular sea.
+- The threshold of 3 hours for busy sea comes from someone else’s study. According to that study it was hours per year, not per month. That is why we also give the other thresholds.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md) and [PLAN-EVROPA.md](PLAN-EVROPA.md). They stay in Czech word for word, because they are the evidence of what was decided in advance.
+
+- **Question.** How much sea does PyPSA-Eur’s shipping layer exclude, and does it pick out the busy sea? First for Denmark and Greece, then for all 25 countries in the model that have a sea.
+- **Measure.** L is the share of the sea otherwise allowed by the model that the shipping layer removes. H − F is the share of busy sea excluded minus the share of quiet sea excluded; busy means at least 3 ship hours per km² per month according to EMODnet. The “contribution of the numbers” is H − F minus the same figure from a control in which every non-zero square counts equally.
+- **Conclusion for each country.** L below 3%: “the faulty map hardly changes the possible area here”. Otherwise H − F below 0.2: “the model does not exclude busy sea much more often than quiet sea”. H − F at least 0.2 and contribution below 0.1: “the places fit a little, but only because there were ships there at all”. Both at or above the limit: “the exclusion partly follows traffic”. If another threshold (0.25, 1 or 10), a single year or the second method gives a different row, the conclusion becomes “it depends on the method of calculation”. No verdict below 500 km² of assessed sea.
+- **Conclusion for all countries.** One sentence is allowed only if countries holding at least 75% of the assessed sea share the same main verdict as the average. Otherwise: “Countries differ, there is no common conclusion.”
+- **Stopping.** Two independent methods may differ by at most 1% of the sea in every country; otherwise no summary is produced.
+- **Not blind.** When the plan for 25 countries was written, the results for Denmark and Greece were already known. The plan says so and asks for the total without them as well.
+- **Changes.** Both plans were changed after the critic’s assessment and before the impact was calculated. Replaced sections are kept and marked.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md`, `PLAN-EVROPA.md` | předem zapsané plány se všemi změnami |
-| `evropa.py`, `zkouska.py`, `cesta_a.py`, `cesta_b.py`, `tvary.py`, `zaver.py`, `pricina.py` | výpočet vyřazeného moře dvěma cestami, závěry podle předem daných pravidel |
-| `test_*.py` | 56 zkoušek na umělých mapách |
-| `vysledky/evropa.csv`, `vysledek_evropa.json`, `vysledek.json` | výsledky pro 25 zemí a podrobně pro Dánsko a Řecko |
-| `kontrola_vstupu.json`, `kontrola_evropa.json` | otisky vstupů a technické kontroly |
-| `prepocet/` | nezávislý přepočet Dánska a Řecka, rozbor Norska a čísla bodového přepočtu všech zemí |
-| `oponent-vysledku/` | čtyři předem zapsané testy oponenta, program a výpis |
-| `kontrola.py`, `ukazka/` | krátké kontroly, na kterých je vada mapy vidět |
+| `PLAN.md`, `PLAN-EVROPA.md` | plans written in advance, with all changes |
+| `evropa.py`, `zkouska.py`, `cesta_a.py`, `cesta_b.py`, `tvary.py`, `zaver.py`, `pricina.py` | calculation of the excluded sea in two ways, conclusions according to rules set in advance |
+| `test_*.py` | 56 tests on artificial maps |
+| `vysledky/evropa.csv`, `vysledek_evropa.json`, `vysledek.json` | results for 25 countries, and in detail for Denmark and Greece |
+| `kontrola_vstupu.json`, `kontrola_evropa.json` | fingerprints of the inputs and technical checks |
+| `prepocet/` | independent recalculation of Denmark and Greece, analysis of Norway, and numbers from the point-based recalculation of all countries |
+| `oponent-vysledku/` | four tests by the critic, written in advance, with the program and its output |
+| `kontrola.py`, `ukazka/` | short checks that make the fault in the map visible |
 
-**Kdy vznikl plán:** `PLAN.md` (Dánsko a Řecko): 25. 12. 2026 18:08, změny po posudku 18:41, výpočet dopadu 18:49. `PLAN-EVROPA.md` (25 zemí): 25. 12. 2026 19:36, změny 19:58 a 20:14, výpočet 20:53. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** `PLAN.md` (Denmark and Greece): 25 December 2026 18:08, changes after the assessment 18:41, calculation of the impact 18:49. `PLAN-EVROPA.md` (25 countries): 25 December 2026 19:36, changes 19:58 and 20:14, calculation 20:53. The times come from the original private repository. This public history is younger and does not prove them on its own.
 
-**Převzatý kód.** Funkce `zjednodus`, `more_zemi` a `breh_zemi` v `tvary.py` jsou zkrácené z modelu [PyPSA-Eur](https://github.com/PyPSA/pypsa-eur) (© The PyPSA-Eur Authors) a zůstávají pod jeho licencí MIT, text je v [`LICENSES/PyPSA-Eur-MIT.txt`](LICENSES/PyPSA-Eur-MIT.txt).
+**Third-party code.** The functions `zjednodus`, `more_zemi` and `breh_zemi` in `tvary.py` are shortened from the model [PyPSA-Eur](https://github.com/PyPSA/pypsa-eur) (© The PyPSA-Eur Authors) and remain under its MIT licence; the text is in [`LICENSES/PyPSA-Eur-MIT.txt`](LICENSES/PyPSA-Eur-MIT.txt).
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`zkouska` pilot, `cesta_a` and `cesta_b` method A and method B, `tvary` shapes, `zaver` conclusion, `pricina` cause, `kontrola` check, `prepocet` recalculation, `oponent-vysledku` critic of the result, `ukazka` demonstration, `stahni` download.
+
+Columns in `vysledky/evropa.csv`: `zeme` country, `posuzovane_more_km2` assessed sea, `vyrazeno_km2` and `vyrazeno_proc` excluded sea in km² and per cent, `klidne_vyrazene_km2` excluded quiet sea, `rusne_propustene_km2` busy sea let through, `H`, `F`, `H_minus_F` as in the plan, `prinos` contribution of the numbers, `zaver` conclusion, `hlavni_verdikt` main verdict, `pevny` holds under other settings, `prah` threshold, `emodnet_nuly_proc` zeros in EMODnet in per cent.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [Global Shipping Traffic Density](https://datacatalog.worldbank.org/search/dataset/0037580/global-shipping-traffic-density), souhrnná vrstva z [Zenodo 16894236](https://zenodo.org/records/16894236) | Světová banka a MMF, CC BY 4.0 |
-| tamtéž, ropná vrstva *Ship Density - Oil and Gas* | Světová banka a MMF, CC BY 4.0; stahuje se ručně |
-| [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities), roční hustota lodí 2017–2020 | CC BY 4.0 |
-| Marine Regions v12, hranice moří ([archiv PyPSA](https://data.pypsa.org/workflows/eur)) | CC BY 4.0 |
-| Natura 2000 (tamtéž) | EEA, CC BY 4.0 |
-| GEBCO 2014, hloubky (tamtéž) | volné dílo |
-| Kraje NUTS 2021 (tamtéž) | © EuroGeographics, jen nekomerční užití |
+| [Global Shipping Traffic Density](https://datacatalog.worldbank.org/search/dataset/0037580/global-shipping-traffic-density), combined layer from [Zenodo 16894236](https://zenodo.org/records/16894236) | World Bank and IMF, CC BY 4.0 |
+| same source, oil layer *Ship Density - Oil and Gas* | World Bank and IMF, CC BY 4.0; downloaded by hand |
+| [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities), annual vessel density 2017–2020 | CC BY 4.0 |
+| Marine Regions v12, maritime boundaries ([PyPSA archive](https://data.pypsa.org/workflows/eur)) | CC BY 4.0 |
+| Natura 2000 (same source) | EEA, CC BY 4.0 |
+| GEBCO 2014, depths (same source) | public domain |
+| NUTS 2021 regions (same source) | © EuroGeographics, non-commercial use only |
 
-Staženo: 25. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí. Neplatí ani pro číselné výsledky v této složce (`vysledek*.json`, `kontrola_evropa.json`, `vysledky/`, `prepocet/**/*.md`, `oponent-vysledku/vypis-testu.txt`): jsou spočítané i z hranic © EuroGeographics a smějí se užít jen nekomerčně.
+Downloaded: 25 December 2026. The data are not distributed here and the licence of this repository does not apply to them. Nor does it apply to the numerical results in this folder (`vysledek*.json`, `kontrola_evropa.json`, `vysledky/`, `prepocet/**/*.md`, `oponent-vysledku/vypis-testu.txt`): they are calculated partly from boundaries © EuroGeographics and may be used only non-commercially.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
-# ropnou vrstvu nejdřív stáhněte ručně do data/ShipDensity_OilGas.zip
-./stahni.sh                                   # asi 1,3 GB
-uv run pytest -q                              # umělé mapy, asi minuta, data nepotřebuje
+# first download the oil layer by hand to data/ShipDensity_OilGas.zip
+./stahni.sh                                   # about 1.3 GB
+uv run pytest -q                              # artificial maps, about a minute, needs no data
 uv run python zkouska.py dopad --povolit-dopad
 uv run python evropa.py kontrola
-uv run python evropa.py dopad --povolit-dopad # desítky minut, do 12 GB paměti
+uv run python evropa.py dopad --povolit-dopad # tens of minutes, up to 12 GB of memory
 ```
 
-Rychlá ukázka vady jen pro Dánsko je v [`ukazka/`](ukazka/README.md).
+A quick demonstration of the fault, for Denmark only, is in [`ukazka/`](ukazka/README.md).
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- **Pokus s modelem evropské elektřiny.** Čísla z oddílu „Změnila by oprava výsledek?“ (57,2 a 58,2 GW, 0,02 % nákladů a další) z těchto programů nevzešla. Ten výpočet ještě běží a jeho program tu není.
-- **Program bodového přepočtu 25 zemí** se neuložil. Jsou tu jen jeho čísla (`prepocet/bodovy/`), první běh měl chybu na severním okraji a druhý ji opravuje.
-- Soubory s daty se nešíří. Otisky použitých souborů jsou v `kontrola_vstupu.json`; s jiným souborem se výpočet zastaví.
+- **The experiment with the model of European electricity.** The numbers in the section “Would the correction change the result?” (57.2 and 58.2 GW, 0.02% of costs and others) did not come from these programs. That calculation is still running and its program is not here.
+- **The program for the point-based recalculation of 25 countries** was not saved. Only its numbers are here (`prepocet/bodovy/`); the first run had an error on the northern edge and the second one corrects it.
+- The data files are not distributed. Fingerprints of the files used are in `kontrola_vstupu.json`; with a different file the calculation stops.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Čísla sedí, formálně ale přepočet neprošel celý. Dánsko a Řecko spočítal jiný program od začátku do konce, rozdíl je nejvýš 0,013 %. Všech 25 zemí prošel hrubší výpočet z bodů a podíl vyřazeného moře se v žádné neliší o víc než 0,49 bodu. Pravidlo ale chtělo i shodu plochy moře do 1 % v každé zemi. Bulharsko a Bosna ho o kousek nesplnily, a tak verdikt zní „nesouhlasí“. Pokus s modelem elektřiny zatím nezávislý přepočet nemá.
-- **Oponent:** Verdikt: obstojí po úpravě textu. Úpravy jsou zapracované. U pokusu s modelem elektřiny posoudil zatím jen plán, výsledek ne.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** The numbers agree, but formally the recalculation did not pass in full. Denmark and Greece were calculated from start to finish by a different program, and the difference is at most 0.013%. All 25 countries went through a coarser calculation from points, and the share of excluded sea does not differ by more than 0.49 points in any of them. But the rule also required the sea area to agree to within 1% in every country. Bulgaria and Bosnia narrowly missed that, so the verdict is “does not agree”. The experiment with the electricity model has no independent recalculation yet.
+- **Critic:** Verdict: stands after changes to the text. The changes have been made. For the experiment with the electricity model it has so far assessed only the plan, not the result.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.

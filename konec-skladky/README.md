@@ -1,68 +1,88 @@
-# Zavře se skládka v roce, který provozovatel ohlásil?
+# Does a landfill close in the year its operator reported?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/konec-skladky/](https://vyzkum.kobliha.dev/studie/konec-skladky/) · zastaveno, uzavřeno 24. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/landfill-closure/](https://vyzkum.kobliha.dev/en/studies/landfill-closure/) · stopped, closed 24 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Nevíme a ptali jsme se špatně. Kde šlo zjistit, co ohlášený rok znamená, nebyl to slib konce, ale rok, kdy dojde povolené místo.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We don’t know, and we asked the wrong question. Where it was possible to find out what the reported year means, it was not a promise to close but the year when the permitted space runs out.
+
+| Needed | Result | Gap |
 |---|---|---|
-| význam roku určený aspoň u 14 skládek z 20 | u 9 | chybělo pět skládek |
+| meaning of the year determined for at least 14 of 20 landfills | for 9 | five landfills short |
 
-Nejdřív jsme museli zjistit, co ohlášený rok vůbec znamená. U 20 vylosovaných skládek jsme hledali povolení a zprávy. Aspoň u 14 jsme potřebovali jasnou odpověď, dostali jsme ji u 9.
+First we had to find out what the reported year means at all. For 20 randomly drawn landfills we looked for permits and reports. We needed a clear answer for at least 14; we got one for 9.
 
-### Pravidla napsaná předem
+### Rules written in advance
 
-Osmé pravidlo hlídalo výpočet intervalu. Napoprvé těsně neprošlo, po opravě programu ano.
+The eighth rule guarded the calculation of the interval. It narrowly failed the first time, and passed after the program was corrected.
 
-| Pravidlo | Vyšlo | Verdikt |
+| Rule | Result | Verdict |
 |---|---|---|
-| Význam roku určen aspoň u 14 z 20 | 9 z 20 | neprošlo |
-| Jeden význam převažuje aspoň v 70 % | 89 % | prošlo |
-| Neznámý pozdější stav nejvýš u 10 % | 6,0 % | prošlo |
-| Navezené tuny ověřeny aspoň u 25 ze 40 | 11 | neprošlo |
-| Otevřeným skládkám chybí tuny nejvýš v 5 % | 6,0 % | neprošlo |
-| Zachytitelný rozdíl nejvýš 15 bodů | 16,0 | neprošlo |
-| Nezávislý státní záznam o stavu skládky | nedoměřeno | nešlo posoudit |
+| Meaning of the year determined for at least 14 of 20 | 9 of 20 | failed |
+| One meaning prevails in at least 70% | 89% | passed |
+| Later status unknown for at most 10% | 6.0% | passed |
+| Tonnes delivered verified for at least 25 of 40 | 11 | failed |
+| Tonnes missing for at most 5% of open landfills | 6.0% | failed |
+| Detectable difference at most 15 points | 16.0 | failed |
+| An independent state record of the landfill’s status | measurement not completed | could not be judged |
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že provozovatelé lžou nebo že něco slíbili.
-- Že skládky zavírají pozdě. Podíl naplněných termínů jsme nespočítali.
-- Nic o malých skládkách, které úřadu nic nehlásí, ani o skládkách v Česku.
+- That operators lie or that they promised anything.
+- That landfills close late. We did not calculate the share of dates that were met.
+- Anything about small landfills that report nothing to the authority, or about landfills in Czechia.
 
-### Omezení
+### Limitations
 
-- Závěr o významu roku stojí na devíti skládkách. Bez dvou slabších dokladů by jich bylo 7.
-- Doklad se s ohlášeným rokem směl rozejít nejvýš o 2 roky. S dvojnásobnou tolerancí by určených nebylo víc než 13, pořád pod čarou.
-- Při hledání jsme asi u osmi skládek zahlédli i jejich pozdější stav. Nesečetli jsme ho, ale úplně zakryté to nebylo.
+- The conclusion about the meaning of the year rests on nine landfills. Without two weaker pieces of evidence there would be 7.
+- The evidence was allowed to differ from the reported year by at most 2 years. With double the tolerance, no more than 13 would have been determined, still below the line.
+- While searching, we also glimpsed the later status of about eight landfills. We did not add it up, but it was not completely hidden.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md). It stays in Czech word for word, because it is the evidence of what was decided in advance.
+
+- **Question.** Of the US landfills that in 2011 reported closure in 2012–2021, how many stopped accepting waste no later than one year after the reported year? Before that: what does the reported year mean?
+- **Measure.** The share of such landfills with a 95% interval widened for landfills that share an owner. A landfill counts as stopped if in the second year after the date it took in at most 1% of its 2011 tonnes, or if an earlier report marked it as closed and later tonnes do not contradict that.
+- **Conclusion.** Interval entirely above 75%: the year usually comes true. Entirely below 50%: it mostly does not. Otherwise: in between, or undecided. It must hold with all unknown landfills counted as closed and again as open.
+- **Limits for the pilot.** Eight rules, P1 to P8. Among others: meaning of the year determined for at least 14 of 20 landfills and one meaning prevailing in at least 70%, status unknown for at most 10%, tonnes checked against state records for at least 25 of 40, tonnes missing for at most 5% of open landfills, smallest detectable difference at most 15 points, and an independent state record for at least 15 of 20.
+- **Rule.** Continue only if all rules pass.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md` | plán zkoušky |
-| `kod/` | stažení, úplnost, falešné testy; hlavní výpočet na skutečných datech neběžel |
-| `vysledky/vyznam.csv` | rok hlášený úřadu, rok podle dokladu a určený význam u 20 skládek |
-| `vysledky/uplnost.json` | úplnost, falešné testy a zachytitelný rozdíl |
-| `vysledky/test_hlavni*.json` | zkouška intervalu před opravou a po ní |
+| `PLAN.md` | plan of the pilot |
+| `kod/` | download, completeness, false tests; the main calculation did not run on real data |
+| `vysledky/vyznam.csv` | year reported to the authority, year according to the evidence and the meaning determined for 20 landfills |
+| `vysledky/uplnost.json` | completeness, false tests and the detectable difference |
+| `vysledky/test_hlavni*.json` | test of the interval before the correction and after it |
 
-**Kdy vznikl plán:** 24. 12. 2026 22:56, zkouška skončila 23:11. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** 24 December 2026 22:56, the pilot ended 23:11. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`doklad` evidence, `hlavni` main, `spolecne` shared functions, `stahni` download, `uplnost` completeness, `vyznam` meaning.
+
+Columns in `vysledky/vyznam.csv`: `poradi` order, `epa_rok` year reported to the EPA, `doklad_rok` year according to the evidence, `vyznam` meaning: `A` permitted capacity, `B` capacity including a planned expansion, `C` only the parts already built, `D` something else, `N` could not be determined.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [EPA Envirofacts](https://www.epa.gov/enviro/envirofacts-data-service-api), výkazy skládek 2011–2023 | US EPA, [zpravidla volné dílo](https://edg.epa.gov/data/EPA_Data_License.html) |
+| [EPA Envirofacts](https://www.epa.gov/enviro/envirofacts-data-service-api), landfill reports 2011–2023 | US EPA, [generally public domain](https://edg.epa.gov/data/EPA_Data_License.html) |
 
-Staženo: 24. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí.
+Downloaded: 24 December 2026. The data are not distributed here and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
 for r in $(seq 2011 2023); do python kod/stahni.py info:$r tuny:$r; done; python kod/stahni.py zarizeni:2011
@@ -70,17 +90,17 @@ python kod/uplnost.py
 python kod/hlavni.py --test
 ```
 
-Stačí Python 3.12 bez dalších knihoven.
+Python 3.12 is enough, with no other libraries.
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- **Jména skládek a odkazy na doklady** jsme z `vyznam.csv` vypustili. Pořadí skládek určuje `kod/spolecne.py`, dá se tedy dohledat z dat EPA.
-- **Srovnání tun se státními doklady** (11 ze 40) přiložené není, stojí na jednotlivých skládkách.
-- Povolení a zprávy států se hledaly ručně a nešíří se.
+- **We left the names of the landfills and links to the evidence** out of `vyznam.csv`. The order of landfills is set by `kod/spolecne.py`, so they can be traced from EPA data.
+- **The comparison of tonnes with state records** (11 of 40) is not included, as it rests on individual landfills.
+- State permits and reports were searched for by hand and are not distributed.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Žádný. Studie skončila před hlavním výpočtem.
-- **Oponent:** Posudek návrhu vedl k přísnější kontrole tun, samostatně ve složce studie uložený není.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** None. The study ended before the main calculation.
+- **Critic:** The assessment of the proposal led to a stricter check of the tonnes; it is not saved separately in the study folder.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.

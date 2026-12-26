@@ -1,85 +1,104 @@
-# Řídilo se počasí Stalinovým šestidenním týdnem?
+# Did the weather follow Stalin’s six-day week?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/stalinuv-kalendar/](https://vyzkum.kobliha.dev/studie/stalinuv-kalendar/) · dopočítáno, uzavřeno 24. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/stalins-calendar/](https://vyzkum.kobliha.dev/en/studies/stalins-calendar/) · completed, closed 24 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Nenašli jsme nic. Ve dnech společného volna nebyly teploty ve velkých sovětských městech průkazně jiné než jindy.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We found nothing. On the shared days off, temperatures in large Soviet cities were not demonstrably different from other days.
+
+| Needed | Result | Gap |
 |---|---|---|
-| rozdíl aspoň 0,068 °C | 0,037 °C | chybělo 0,031 °C |
+| a difference of at least 0.068 °C | 0.037 °C | short by 0.031 °C |
 
-Za nález jsme předem považovali jen rozdíl, jaký by náhodně posunutý kalendář vyrobil nejvýš v 5 % případů. Vyšlo to na 0,068 °C. Naměřili jsme 0,037 °C, takový rozdíl umí vyrobit i náhoda. Rozdíl je záporný, na čáře ukazujeme jen jeho velikost.
+We decided in advance to count as a finding only a difference that a randomly shifted calendar would produce in at most 5% of cases. That came to 0.068 °C. We measured 0.037 °C, a difference that chance can produce too. The difference is negative; the line shows only its size.
 
-### Pravidla napsaná předem
+### Rules written in advance
 
-Čtyři podmínky, za kterých se vůbec smělo počítat. Zkouška přitom skutečné dny volna mazala hned po načtení, aby nikdo neviděl výsledek předem.
+Four conditions under which the calculation was allowed at all. During the pilot, the real days off were erased as soon as the data were loaded, so that nobody would see the result in advance.
 
-| Pravidlo | Vyšlo | Verdikt |
+| Rule | Result | Verdict |
 |---|---|---|
-| Aspoň 20 průmyslových a 10 odlehlých stanic | 28 a 100 | prošlo |
-| Chyba průmyslové skupiny nejvýš 0,05 °C | 0,0345 °C | prošlo |
-| Uměle vložených 0,1 °C výpočet zase najde | 0,1002 °C | prošlo |
-| Dny v archivu nejsou posunuté | posun nula všude, kde bylo dost dat | prošlo |
+| At least 20 industrial and 10 remote stations | 28 and 100 | passed |
+| Error of the industrial group at most 0.05 °C | 0.0345 °C | passed |
+| An artificially inserted 0.1 °C is found again by the calculation | 0.1002 °C | passed |
+| Days in the archive are not shifted | a shift of zero wherever there were enough data | passed |
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že volno na počasí nemělo vůbec žádný vliv. Malý nebo rozředěný vliv test nevylučuje.
-- Že továrny ve dnech volna stály. 25,8 % průmyslových dělníků pracovalo k 1. 7. 1935 v nepřetržitém provozu.
-- Nic o sporu, zda dnešní víkendy mění počasí.
+- That the day off had no effect on the weather whatsoever. The test does not rule out a small or diluted effect.
+- That factories stood still on days off. On 1 July 1935, 25.8% of industrial workers were working in continuous operation.
+- Anything about the dispute over whether today’s weekends change the weather.
 
-### Omezení
+### Limitations
 
-- Jen 7 z 28 městských stanic leží u místa těžkého průmyslu. Jde spíš o velká města než o hutě.
-- Posun dnů jsme proti hodinovým hlášením ověřili u 19 z 28 městských stanic.
-- Dva přesunuté dny volna (30. 12. 1935 a 24. 6. 1938) výpočet nezohlednil. Je to dva z více než 500 dnů.
+- Only 7 of the 28 city stations lie near a site of heavy industry. This is about large cities rather than steelworks.
+- We checked the shift of days against hourly reports for 19 of the 28 city stations.
+- The calculation did not take into account two days off that had been moved (30 December 1935 and 24 June 1938). That is two out of more than 500 days.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md). It stays in Czech word for word, because it is the evidence of what was decided in advance.
+
+- **Question.** Did the difference between daytime and night-time temperature in large and industrial cities of the USSR differ on the shared days off (6th, 12th, 18th, 24th and 30th) from other days?
+- **Measure.** H is the average contrast of 28 city stations minus the average contrast of 100 remote stations. A contrast is the average of TMAX − TMIN on days off minus the average on other days. Chance is represented by 5,000 calendars with randomly shifted days off.
+- **Conclusion.** p(H) ≤ 0.05: a city difference, with an independent recalculation required before publication. p(H) > 0.05 but p ≤ 0.05 for the cities alone: undetermined, not presented as a finding. Otherwise: “we found nothing”, with the interval for H.
+- **Safeguards.** One run, with code and data locked by fingerprint. Secondary calculations do not change the main conclusion.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md` | konečný plán |
-| `kod/00` až `kod/04` | stažení, výběr stanic, kontrola dnů, zkouška se zakrytým výsledkem |
-| `kod/05_hlavni.py` | hlavní výpočet |
-| `kod/oponent/` | vlastní program oponenta ke zkoušce a jeho výpis |
-| `data/seznam_stanic.csv` | zmrazený seznam stanic, na jehož otisk se plán odkazuje |
-| `vysledky/` | výsledek, zkouška, kontrola dnů a otisky |
+| `PLAN.md` | the final plan |
+| `kod/00` to `kod/04` | download, selection of stations, check of days, pilot with the result hidden |
+| `kod/05_hlavni.py` | main calculation |
+| `kod/oponent/` | the critic’s own program for the pilot and its output |
+| `data/seznam_stanic.csv` | frozen list of stations, whose fingerprint the plan refers to |
+| `vysledky/` | result, pilot, check of days and fingerprints |
 
-**Kdy vznikl plán:** 24. 12. 2026 16:04; třetí, konečná verze 16:26, výpočet 16:30. Řádek „Stav“ přibyl po výsledku. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** 24 December 2026 16:04; third and final version 16:26, calculation 16:30. The line “Stav” (status) was added after the result. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`pokryti` coverage, `seznam` list, `dny` days, `zkouska` pilot, `hlavni` main, `zamek` lock, `prepocet` recalculation, `rozdil_mesta_odlehle` difference between cities and remote stations.
+
+Columns in `data/seznam_stanic.csv`: `jmeno` name, `podil_dnu` share of days, `skupina` group (`prumyslova` city and industrial, `odlehla` remote, `mimo_SSSR` outside the USSR), `tezky_prumysl_A` heavy industry, `nejblizsi_mesto` nearest city. In `vysledky/hlavni.json`: `H_mesta_minus_odlehle` main number, `rozdil` difference, `volno` days off, `nedele` Sunday.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [GHCN-Daily](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) | NOAA. CC0 podle [katalogu data.gov](https://catalog.data.gov/dataset/global-historical-climatology-network-daily-ghcn-daily-version-3), záznam NCEI žádá citaci: Menne, M. J. a kol. (2012): Global Historical Climatology Network – Daily, verze 3. https://doi.org/10.7289/V5D21VHZ |
-| [ISD, hodinová hlášení](https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database) | NOAA; podmínky ověřte u zdroje |
-| [GeoNames cities500](https://download.geonames.org/export/dump/), polohy měst | CC BY 4.0 |
+| [GHCN-Daily](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) | NOAA. CC0 according to the [data.gov catalogue](https://catalog.data.gov/dataset/global-historical-climatology-network-daily-ghcn-daily-version-3); the NCEI record asks for this citation: Menne, M. J. et al. (2012): Global Historical Climatology Network – Daily, Version 3. https://doi.org/10.7289/V5D21VHZ |
+| [ISD, hourly reports](https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database) | NOAA; check the terms at the source |
+| [GeoNames cities500](https://download.geonames.org/export/dump/), locations of cities | CC BY 4.0 |
 
-Staženo: 24. 12. 2026. Data se tu nešíří, kromě seznamu stanic (NOAA; GeoNames, CC BY 4.0, upraveno), a licence tohoto úložiště pro ně neplatí.
+Downloaded: 24 December 2026. The data are not distributed here, except for the list of stations (NOAA; GeoNames, CC BY 4.0, modified), and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
-sh kod/spust.sh          # stažení a zkouška; GeoNames viz poznámka v souboru
-rm vysledky/hlavni.json  # jinak program podruhé běžet odmítne
+sh kod/spust.sh          # download and pilot; for GeoNames see the note in the file
+rm vysledky/hlavni.json  # otherwise the program refuses to run a second time
 uv run --project kod kod/05_hlavni.py --ostry
 ```
 
-Se stejnými daty dá výpočet týž soubor. NOAA data průběžně opravuje, s novým stažením proto program ohlásí změněné soubory a chce nový zámek (`--zamek`).
+With the same data the calculation gives the same file. NOAA keeps correcting its data, so after a new download the program reports changed files and asks for a new lock (`--zamek`).
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- Dobové prameny k výběru měst nejsou přiložené, citace je v `kod/02_seznam.py`.
-- Samotný konečný výsledek druhý program nepřepočítal, oponent přepočítal zkoušku.
+- The period sources for the selection of cities are not included; the citation is in `kod/02_seznam.py`.
+- The final result itself was not recalculated by a second program; the critic recalculated the pilot.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Oponent před spuštěním přepočítal vlastním programem zkoušku: chybu, vložený rozdíl i falešné poplachy. Samotný konečný výsledek druhým programem přepočítaný není, plán to žádal jen u nálezu.
-- **Oponent:** Verdikt před spuštěním: spustit po úpravách. Všech šest úprav je v plánu.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** Before the run, the critic recalculated the pilot with its own program: the error, the inserted difference and the false alarms. The final result itself has not been recalculated by a second program; the plan required that only for a finding.
+- **Critic:** Verdict before the run: run after changes. All six changes are in the plan.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.

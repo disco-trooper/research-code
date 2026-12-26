@@ -1,73 +1,92 @@
-# Změní velký lesní požár na roky oblačnost nad spálenou zemí?
+# Does a large forest fire change the cloud cover over the burnt land for years?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/mraky-nad-spalenisti/](https://vyzkum.kobliha.dev/studie/mraky-nad-spalenisti/) · zastaveno, uzavřeno 24. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/clouds-over-burn-scars/](https://vyzkum.kobliha.dev/en/studies/clouds-over-burn-scars/) · stopped, closed 24 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Nevíme. Družice se nad černou zemí může mýlit a nenašli jsme dost přesný způsob, jak to ověřit.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We don’t know. A satellite may be wrong over black ground, and we did not find a precise enough way to check.
+
+| Needed | Result | Gap |
 |---|---|---|
-| přesnost aspoň ±1 bod | ±1,3 bodu v nejlepším případě | nepřesné o třetinu víc, než smělo být |
+| precision of at least ±1 point | ±1.3 points in the best case | error a third larger than allowed |
 
-Chybu družice bylo potřeba omezit aspoň na ±1 bod. I za nejpříznivějších předpokladů by to šlo jen na ±1,3 bodu, za opatrných na ±4,1. Tečka ukazuje ten nejlepší případ: 1 ÷ 1,3.
+The satellite’s error had to be limited to at least ±1 point. Even under the most favourable assumptions it would only be ±1.3 points, under cautious ones ±4.1. The dot shows the best case: 1 ÷ 1.3.
 
-### Pravidla napsaná předem
+### Rules written in advance
 
-Plán měl pět důvodů ke konci. Tenhle padl první, ostatní kroky už se nedělaly.
+The plan had five reasons to stop. This one failed first; the other steps were not carried out.
 
-| Pravidlo | Vyšlo | Verdikt |
+| Rule | Result | Verdict |
 |---|---|---|
-| Existuje nezávislé měření, které chybu omezí aspoň na ±1 bod | ±1,3 | neprošlo |
+| There is an independent measurement that limits the error to at least ±1 point | ±1.3 | failed |
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že požáry oblačnost nemění.
-- Že družicová měření mraků jsou špatná. Jen je v tomhle případě neumíme nezávisle ověřit.
+- That fires do not change cloud cover.
+- That satellite measurements of clouds are wrong. We just cannot check them independently in this case.
 
-### Omezení
+### Limitations
 
-- Neshoda obou družic 10 % je předpoklad, ne měření.
-- Počítali jsme okolí 30–60 km od spáleniště, vzdálenější pás ne.
+- The disagreement of 10% between the two satellites is an assumption, not a measurement.
+- We counted the surroundings 30–60 km from the burn scar, not the more distant band.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md). It stays in Czech word for word, because it is the evidence of what was decided in advance.
+
+- **Question.** In the four years after a large fire in Canadian forests, are there more or fewer clouds over the burn scar on summer afternoons than over the surrounding forest?
+- **Measure.** Burn scar minus surroundings, years +1 to +4 minus years −5 to −1, without the year of the fire. This was to be calculated only after the pilot.
+- **Limits for the pilot.** Stop if there are fewer than 60 fires or 30 independent clusters; if two assessments agree on fewer than 90% of points; if a manual check shows a satellite error whose 95% interval does not include zero; if no independent measurement limits the error to at least ±1 point; or if the noise allows only a change above 1 point to be detected.
+- **Rule.** Any one of these is enough to stop. The main conclusion could claim only a change larger than the verified error of the satellite.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md` | plán zkoušky |
-| `kod/prelety.py` | přelety družice nad spáleništi a dosažitelná přesnost |
-| `vysledky/prelety.csv` | přelety po požárech, ze kterých se přesnost počítá |
+| `PLAN.md` | plan of the pilot |
+| `kod/prelety.py` | satellite passes over burn scars and the achievable precision |
+| `vysledky/prelety.csv` | passes by fire, from which the precision is calculated |
 
-**Kdy vznikl plán:** 24. 12. 2026 16:04, zkouška skončila 16:09. Řádek „Stav“ přibyl po výsledku. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** 24 December 2026 16:04, the pilot ended 16:09. The line “Stav” (status) was added after the result. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`prelety` satellite passes.
+
+Columns in `vysledky/prelety.csv`: `pozar` fire, `zona` zone (`okoli` surroundings, otherwise the burn scar), `obdobi` period (`pred` before, `po` after), `drah` track (file name), `km` length in km.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [NBAC, obvody požárů 2008–2017](https://cwfis.cfs.nrcan.gc.ca/downloads/nbac/) | Open Government Licence – Canada. Canadian Forest Service. National Burned Area Composite (NBAC). Natural Resources Canada, Canadian Forest Service, Northern Forestry Centre, Edmonton, Alberta. https://cwfis.cfs.nrcan.gc.ca. Z dat je odvozený soubor `vysledky/prelety.csv`, platí pro něj tato licence, ne MITNC. |
-| [CALIPSO, katalog drah](https://cmr.earthdata.nasa.gov/search/) | NASA Earthdata, jen veřejný katalog bez účtu |
+| [NBAC, fire perimeters 2008–2017](https://cwfis.cfs.nrcan.gc.ca/downloads/nbac/) | Open Government Licence – Canada. Canadian Forest Service. National Burned Area Composite (NBAC). Natural Resources Canada, Canadian Forest Service, Northern Forestry Centre, Edmonton, Alberta. https://cwfis.cfs.nrcan.gc.ca. The file `vysledky/prelety.csv` is derived from the data and is covered by this licence, not by MITNC. |
+| [CALIPSO, catalogue of tracks](https://cmr.earthdata.nasa.gov/search/) | NASA Earthdata, public catalogue only, no account |
 
-Staženo: 24. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí.
+Downloaded: 24 December 2026. The data are not distributed here and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
 mkdir -p data/nbac
 uv run kod/prelety.py
 ```
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- Další kroky plánu se nedělaly, program pro ně není.
-- NBAC vychází v nových verzích. Adresa v programu míří na verzi z 27. 10. 2026.
+- The further steps of the plan were not carried out; there is no program for them.
+- NBAC comes out in new versions. The address in the program points to the version of 27 October 2026.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Žádný. Studie skončila před hlavním výpočtem.
-- **Oponent:** Připomínka oponenta k ověření družice je zapracovaná v plánu, samostatný posudek ve složce není.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** None. The study ended before the main calculation.
+- **Critic:** The critic’s comment on checking the satellite is included in the plan; there is no separate assessment in the folder.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.

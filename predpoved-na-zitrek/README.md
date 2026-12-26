@@ -1,78 +1,99 @@
-# Zlepšila se předpověď deště dřív, než přišly počítače?
+# Did rain forecasts improve before computers arrived?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/predpoved-na-zitrek/](https://vyzkum.kobliha.dev/studie/predpoved-na-zitrek/) · dopočítáno, uzavřeno 26. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/forecast-for-tomorrow/](https://vyzkum.kobliha.dev/en/studies/forecast-for-tomorrow/) · completed, closed 26 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Nevíme. Ani 84 tisíc předpovědí to nerozhodlo.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We don’t know. Not even 84 thousand forecasts settled it.
+
+| Needed | Result | Gap |
 |---|---|---|
-| aspoň 3 body, rozmezí nad nulou | +1,2 bodu, možná −0,7 až +3,0 | nerozhodnuto |
+| at least 3 points, range above zero | +1.2 points, possibly −0.7 to +3.0 | undecided |
 
-Za zlepšení jsme předem považovali aspoň 3 body, a to s rozmezím celým nad nulou. Vyšlo +1,2 bodu s rozmezím −0,7 až +3,0. Body říkají, o kolik procent menší chybu měl úřad než jednoduché pravidlo.
+We decided in advance that an improvement meant at least 3 points, with the whole range above zero. The result was +1.2 points with a range of −0.7 to +3.0. The points say by how many per cent the bureau’s error was smaller than that of a simple rule.
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že se předpověď nezlepšila.
-- Nic o teplotě, větru a výstrahách.
-- Nic o jiných úřadech nebo o celých USA.
+- That forecasts did not improve.
+- Anything about temperature, wind or warnings.
+- Anything about other bureaux or the whole of the US.
 
-### Omezení
+### Limitations
 
-- **Žádný člověk čtení neověřil, i když to plán žádal.** Až po výsledku jsme kontrolu 100 políček svěřili dvěma jazykovým modelům různých firem. První měl 3 chyby, druhý 2, povolené byly nejvýš 3. Za chybu se počítá i políčko, které model nerozhodl.
-- Omyl, který by udělaly všechny modely stejně, tím neodhalíme.
+- **No human verified the readings, although the plan required it.** Only after the result did we entrust a check of 100 entries to two language models from different companies. The first had 3 errors, the second 2; at most 3 were allowed. An entry that the model could not decide also counts as an error.
+- A mistake that all the models made in the same way would not be revealed by this.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN-2.md](PLAN-2.md) and [PLAN.md](PLAN.md). They stay in Czech word for word, because they are the evidence of what was decided in advance.
+
+- **Question.** Was the Washington bureau better at forecasting the next day’s rain in eight areas of the eastern US in 1926–1941 than in 1896–1910?
+- **Measure.** By how many per cent the forecast would reduce the squared error of a simple rule that knows the month and yesterday’s rain, if both periods announced rain equally often. The main number is the difference between the periods, in points. A check uses only “rain yes or no”.
+- **Conclusion** (tightened by the addendum before the full reading). Main number and check differ by more than 3 points: undecided. 95% interval above zero, estimate at least 3 points and the check’s 90% interval entirely above zero: improved. 90% intervals of both the main number and the check entirely within ±3 points: practically no change. The mirror image of “improved”: got worse. Otherwise: undecided.
+- **Limits.** At least 90% of sheets usable in each period, program and model agreeing on yes or no in at least 95%, at most 3% errors in the third reading of check entries, forecasts swapped between years giving at most 1 point, and a human finding blind at most 3 errors in 100 entries.
+- **Not met as written.** No human made that last check. After the result was known, it was replaced by two language models; the addendum admits this change.
+- **First plan.** It was stopped because a mere change of wording shifted its measure by 1.9 to 2.2 points. The second plan said there would be no third.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md`, `PLAN-2.md` | první a druhý plán s dodatky |
-| `PRAVIDLA-CTENI.md`, `POKYN-CTENAR-*.md` | pravidla čtení a pokyny, podle kterých listy četly jazykové modely |
-| `kod/ostry.py`, `kod/meritko2.py` | ostrý běh a měřítko |
-| `kod/` | stažení, rozpoznání textu, dávky, třetí čtení, umělé předpovědi |
-| `vysledky/cteni-ostre.csv.gz` | všech 84 360 políček: program, druhé, třetí a konečné čtení |
-| `vysledky/VYSLEDEK-2.json`, `ostry-meze.json` | výsledek a meze |
-| `vysledky/cteni-modely/` | kontrola 100 políček a 30 sporných dvěma modely |
-| `prepocet/`, `oponent/` | nezávislý přepočet a testy oponenta |
-| `losovani*.csv`, `poradi.csv` | vylosované listy a jejich pořadí |
+| `PLAN.md`, `PLAN-2.md` | first and second plan with addenda |
+| `PRAVIDLA-CTENI.md`, `POKYN-CTENAR-*.md` | reading rules and the instructions by which language models read the sheets |
+| `kod/ostry.py`, `kod/meritko2.py` | full run and the measure |
+| `kod/` | download, text recognition, batches, third reading, artificial forecasts |
+| `vysledky/cteni-ostre.csv.gz` | all 84,360 entries: program, second, third and final reading |
+| `vysledky/VYSLEDEK-2.json`, `ostry-meze.json` | result and limits |
+| `vysledky/cteni-modely/` | check of 100 entries and 30 disputed ones by two models |
+| `prepocet/`, `oponent/` | independent recalculation and the critic’s tests |
+| `losovani*.csv`, `poradi.csv` | the sheets drawn and their order |
 
-**Kdy vznikl plán:** první plán 25. 12. 2026 23:30, zastaven; druhý (`PLAN-2.md`) 26. 12. 1:26, opravy po posudku 1:59, dodatky do 7:49, potom výpočet. Poslední dodatek o náhradě člověka dvěma modely vznikl až po výsledku a sám to říká. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** first plan 25 December 2026 23:30, stopped; second (`PLAN-2.md`) 26 December 1:26, corrections after the assessment 1:59, addenda until 7:49, then the calculation. The last addendum, on replacing the human with two models, was written only after the result and says so itself. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`PRAVIDLA-CTENI` reading rules, `POKYN-CTENAR` instructions for the reader, `ostry` full run, `meritko` measure, `priprava` preparation, `davky` batches, `cteni` reading, `clovek` human, `stanice` stations, `umela` artificial forecasts, `sila` statistical power, `meze` limits, `losovani` random draw, `poradi` order.
+
+Columns in `vysledky/cteni-ostre.csv.gz`: `obdobi` period (1 is 1896–1910, 2 is 1926–1941), `den` day, `oblast` area, `program` first reading, `druhe`, `treti` and `konecne` second, third and final reading, `kontrolni` check entry. In `vysledky/VYSLEDEK-2.json`: `rozdil` difference, `chyba` error, `kontrola_ano_ne` yes-or-no check, `zaver` conclusion, `nerozhodnuto` undecided, `stav` status (preliminary until a human meets limit O5).
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [Denní mapy počasí](https://library.noaa.gov/weather-climate/daily-weather-maps) | knihovna NOAA, volné dílo vlády USA. Data jsme upravili a NOAA za úpravy ani za náš výklad neodpovídá. |
-| [GHCN-Daily](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) | NOAA. CC0 podle [katalogu data.gov](https://catalog.data.gov/dataset/global-historical-climatology-network-daily-ghcn-daily-version-3), záznam NCEI žádá citaci: Menne, M. J. a kol. (2012): Global Historical Climatology Network – Daily, verze 3. https://doi.org/10.7289/V5D21VHZ |
+| [Daily weather maps](https://library.noaa.gov/weather-climate/daily-weather-maps) | NOAA library, public domain work of the US government. We have modified the data, and NOAA is not responsible for the modifications or for our interpretation. |
+| [GHCN-Daily](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) | NOAA. CC0 according to the [data.gov catalogue](https://catalog.data.gov/dataset/global-historical-climatology-network-daily-ghcn-daily-version-3); the NCEI record asks for this citation: Menne, M. J. et al. (2012): Global Historical Climatology Network – Daily, Version 3. https://doi.org/10.7289/V5D21VHZ |
 
-Staženo: 25. a 26. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí.
+Downloaded: 25 and 26 December 2026. The data are not distributed here and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
 K='uv run --with rapidfuzz --with numpy --with pillow python'
-shasum -a 256 -c vysledky/otisky-po-oprave.txt   # programy jsou ty, které běžely
-$K kod/zkus_pravidla.py                          # zkouška pravidel čtení na 42 větách
-$K kod/ostry.py 31                               # potřebuje celou složku data/plny
+shasum -a 256 -c vysledky/otisky-po-oprave.txt   # the programs are the ones that ran
+$K kod/zkus_pravidla.py                          # test of the reading rules on 42 sentences
+$K kod/ostry.py 31                               # needs the whole folder data/plny
 ```
 
-Celý postup od začátku: `kod/priprava.py` stáhne listy a rozpozná text (potřebuje macOS, `vision.swift` přeložený příkazem `swiftc` do `data/nastroje/vision`, `ddjvu` v `data/nastroje/dj/bin/` a `tesseract`), `kod/davky.py` připraví dávky, `kod/cti3.sh` třetí čtení.
+The whole procedure from the start: `kod/priprava.py` downloads the sheets and recognises the text (requires macOS, `vision.swift` compiled with `swiftc` to `data/nastroje/vision`, `ddjvu` in `data/nastroje/dj/bin/` and `tesseract`), `kod/davky.py` prepares the batches, `kod/cti3.sh` does the third reading.
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- **Obrázky listů a soubory jednotlivých čtení** přiložené nejsou (přes 25 GB). Konečná čtení všech políček v `cteni-ostre.csv.gz` jsou, `ostry.py` je ale sám nenačte.
-- Čtení jazykovými modely nemusí napodruhé vyjít stejně.
-- Pokyn a výstupy druhého čtenáře z první zkoušky přiložené nejsou, první plán na ně jen odkazuje.
-- Žádný člověk čtení neověřil. Soubor `VYSLEDEK-2.json` proto výsledek označuje za předběžný.
+- **The images of the sheets and the files of the individual readings** are not included (over 25 GB). The final readings of all entries are in `cteni-ostre.csv.gz`, but `ostry.py` does not load them by itself.
+- Readings by language models may not come out the same a second time.
+- The instructions and outputs of the second reader from the first pilot are not included; the first plan only refers to them.
+- No human verified the readings. The file `VYSLEDEK-2.json` therefore marks the result as preliminary.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Souhlasí. Druhý program na výpočet, napsaný jen podle plánu, dal +1,1 bodu a stejný závěr.
-- **Oponent:** Také AI. Verdikt: obstojí po úpravě textu. Zveřejnění podmínil kontrolou člověkem, ta neproběhla.
-- **Co ověřil člověk:** Nic. Žádný člověk čtení neověřil, i když to plán žádal.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** Agrees. A second program for the calculation, written from the plan alone, gave +1.1 points and the same conclusion.
+- **Critic:** Also an AI. Verdict: stands after changes to the text. It made publication conditional on a check by a human, which did not take place.
+- **What a human verified:** Nothing. No human verified the readings, although the plan required it.

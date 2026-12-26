@@ -1,76 +1,95 @@
-# Měří dotazník PISA zčásti jen náladu po právě dopsaném testu?
+# Does the PISA questionnaire partly just capture pupils’ mood right after the test?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/dotaznik-pisa/](https://vyzkum.kobliha.dev/studie/dotaznik-pisa/) · zastaveno, uzavřeno 24. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/pisa-questionnaire/](https://vyzkum.kobliha.dev/en/studies/pisa-questionnaire/) · stopped, closed 24 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Nevíme. Část žáků dostala losem těžší úlohy, jenže jim test skoro o nic těžší nepřipadal.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We don’t know. Some pupils were given harder questions at random, but the test hardly felt any harder to them.
+
+| Needed | Result | Gap |
 |---|---|---|
-| aspoň 0,05 směrodatné odchylky | 0,038 | chyběla čtvrtina |
+| at least 0.05 standard deviations | 0.038 | short by a quarter |
 
-Ptali jsme se: připadal test těžší těm, kdo dostali těžší úlohy? Aby mělo smysl hledat stopu v dalších odpovědích, musel by se pocit obtížnosti lišit aspoň o 0,05 směrodatné odchylky. Lišil se o 0,038, s chybou 0,003.
+We asked: did the test feel harder to those who got harder questions? For it to make sense to look for a trace in the other answers, the feeling of difficulty would have to differ by at least 0.05 standard deviations. It differed by 0.038, with an error of 0.003.
 
-### Pravidla napsaná předem
+### Rules written in advance
 
-| Pravidlo | Vyšlo | Verdikt |
+| Rule | Result | Verdict |
 |---|---|---|
-| Podíly losu sedí do 2 bodů | nejvýš 0,31 bodu | prošlo |
-| Původ žáků v obou větvích stejný do 0,05 SD | nejvýš 0,006 | prošlo |
-| Rozdíl úspěšnosti aspoň 8 bodů | 9,07 | prošlo |
-| Pocit obtížnosti se liší aspoň o 0,05 SD | 0,038 | neprošlo |
-| Chybějící dotazníky se liší nejvýš o 1 bod | 0,18 | prošlo |
-| Chyba odhadu nejvýš 0,010 SD | 0,0035 | prošlo |
+| Shares of the draw correct to within 2 points | at most 0.31 points | passed |
+| Background of pupils in the two branches the same to within 0.05 SD | at most 0.006 | passed |
+| Difference in success rate at least 8 points | 9.07 | passed |
+| Feeling of difficulty differs by at least 0.05 SD | 0.038 | failed |
+| Missing questionnaires differ by at most 1 point | 0.18 | passed |
+| Error of the estimate at most 0.010 SD | 0.0035 | passed |
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že dotazník PISA je v pořádku. Hlavní výsledek jsme nespočítali ani neviděli.
-- Že je zkreslený. Ani to jsme nezjistili.
-- Nic o tom, jak čtou čeští žáci.
+- That the PISA questionnaire is fine. We neither calculated nor saw the main result.
+- That it is distorted. We did not establish that either.
+- Anything about how Czech pupils read.
 
-### Omezení
+### Limitations
 
-- U 16 403 žáků chybí údaj o výkonu v úvodu, takže je nešlo zařadit. Většina je z Emirátů.
-- Ukazatel jsme vážili stejně pro každého žáka. S vahami OECD vyjde rozdíl ještě menší, 0,026.
+- For 16,403 pupils there is no record of performance in the introductory part, so they could not be classified. Most of them are from the Emirates.
+- We weighted the indicator equally for every pupil. With OECD weights the difference is even smaller, 0.026.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md). It stays in Czech word for word, because it is the evidence of what was decided in advance.
+
+- **Question.** Do pupils who were given harder reading at random answer questions about their own reading ability differently from pupils with easier reading?
+- **Measure.** The difference in `SCREADCOMP` between the harder and the easier first branch within country × introductory part × performance group. Two-sided 5% test; a difference within ±0.02 SD would count as negligible. This was to be calculated only after the pilot.
+- **Limits for the pilot.** Stop if the shares of the draw differ from the rule by more than 2 points or the pupils’ background by more than 0.05 SD; if the difference in success rate is below 8 points; if the perceived difficulty differs by less than 0.05 SD; if missing questionnaires differ by more than 1 point; or if the error of the estimate is above 0.010 SD.
+- **Rule.** Any one of these is enough to stop. During the pilot the answers that mattered stayed hidden.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md` | plán zkoušky |
-| `kod/` | stažení, načtení se zakrytím odpovědí, zkouška |
-| `vysledky/zkouska.json` | všechna čísla zkoušky |
-| `vysledky/sha256.txt` | otisky stažených souborů |
+| `PLAN.md` | plan of the pilot |
+| `kod/` | download, loading with the answers hidden, pilot |
+| `vysledky/zkouska.json` | all the numbers of the pilot |
+| `vysledky/sha256.txt` | fingerprints of the downloaded files |
 
-**Kdy vznikl plán:** 24. 12. 2026 16:56, zkouška skončila 17:16. Řádek „Stav“ přibyl po výsledku. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** 24 December 2026 16:56, the pilot ended 17:16. The line “Stav” (status) was added after the result. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`stahni` download, `nacti` load, `zkouska` pilot, `spust` run.
+
+Fields in `vysledky/zkouska.json`: `vzorek` sample, `los` random draw, `puvod_SD` background in SD, `uspesnost_b` success rate in points, `nedosazene_ulohy` questions not reached, `PISADIFF_SD` perceived difficulty in SD, `slabí`, `střední`, `silní` weak, average and strong readers, `vse` all.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [PISA 2018](https://www.oecd.org/en/data/datasets/pisa-2018-database.html), žákovský dotazník a kognitivní soubor | OECD, [podmínky užití](https://www.oecd.org/en/about/terms-conditions.html), nutná citace |
+| [PISA 2018](https://www.oecd.org/en/data/datasets/pisa-2018-database.html), student questionnaire and cognitive file | OECD, [terms of use](https://www.oecd.org/en/about/terms-conditions.html), citation required |
 
-Staženo: 24. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí.
+Downloaded: 24 December 2026. The data are not distributed here and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
 sh kod/spust.sh
 ```
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- Program pro hlavní výsledek neexistuje. Studie skončila před ním.
-- Data OECD se tu nešíří, stáhnou se bez registrace.
+- There is no program for the main result. The study ended before it.
+- OECD data are not distributed here; they can be downloaded without registration.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Žádný. Studie skončila před hlavním výpočtem.
-- **Oponent:** Ve složce studie není samostatný posudek uložený.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** None. The study ended before the main calculation.
+- **Critic:** No separate assessment is saved in the study folder.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.

@@ -1,56 +1,58 @@
-# Kód ke studiím na vyzkum.kobliha.dev
+# Code for the studies at vyzkum.kobliha.dev
 
-Programy, předem zapsané plány a malé výsledky ke studiím, které vyšly na [vyzkum.kobliha.dev](https://vyzkum.kobliha.dev/). Složka se jmenuje stejně jako adresa studie.
+Česky: [README.cs.md](README.cs.md)
 
-*Code, pre-written analysis plans and small result files for the studies published in Czech at vyzkum.kobliha.dev.*
+Programs, analysis plans written in advance and small result files for the studies published at [vyzkum.kobliha.dev](https://vyzkum.kobliha.dev/en/). Each folder has the same name as the Czech address of its study.
 
-## Studie
+## Studies
 
-| Složka | Otázka | Stav | Co tu je |
+| Folder | Question | Status | What is here |
 |---|---|---|---|
-| [mapa-lodi](mapa-lodi/) | [Kolik moře vezme větrníkům vadná mapa lodí?](https://vyzkum.kobliha.dev/studie/mapa-lodi/) | dopočítáno | plán, kód, výsledky |
-| [stalinuv-kalendar](stalinuv-kalendar/) | [Řídilo se počasí Stalinovým šestidenním týdnem?](https://vyzkum.kobliha.dev/studie/stalinuv-kalendar/) | dopočítáno | plán, kód, výsledky |
-| [losovani-voleb](losovani-voleb/) | [Vytáhne si starosta jedničku, když losuje jeho vlastní úřad?](https://vyzkum.kobliha.dev/studie/losovani-voleb/) | dopočítáno | plán, kód, výsledky |
-| [mapa-sucha](mapa-sucha/) | [Záleží u mapy sucha na tom, kdo ji zrovna kreslí?](https://vyzkum.kobliha.dev/studie/mapa-sucha/) | zastaveno | plán, kód, výsledky |
-| [dotaznik-pisa](dotaznik-pisa/) | [Měří dotazník PISA zčásti jen náladu po právě dopsaném testu?](https://vyzkum.kobliha.dev/studie/dotaznik-pisa/) | zastaveno | plán, kód, výsledky |
-| [mraky-nad-spalenisti](mraky-nad-spalenisti/) | [Změní velký lesní požár na roky oblačnost nad spálenou zemí?](https://vyzkum.kobliha.dev/studie/mraky-nad-spalenisti/) | zastaveno | plán, kód, výsledky |
-| [poradi-na-stk](poradi-na-stk/) | [Záleží na technické kontrole na autě, které šlo na řadu před vámi?](https://vyzkum.kobliha.dev/studie/poradi-na-stk/) | zastaveno | plán, kód, výsledky |
-| [konec-skladky](konec-skladky/) | [Zavře se skládka v roce, který provozovatel ohlásil?](https://vyzkum.kobliha.dev/studie/konec-skladky/) | zastaveno | plán, kód, výsledky |
-| [narozeniny-o-dvanact-dni](narozeniny-o-dvanact-dni/) | [Kolik lidí má v katalogu narozeniny posunuté o dvanáct dní?](https://vyzkum.kobliha.dev/studie/narozeniny-o-dvanact-dni/) | zastaveno | plán, kód, výsledky |
-| [vlaky-pod-hranici](vlaky-pod-hranici/) | [Dojíždějí belgické vlaky podezřele často těsně před limitem zpoždění?](https://vyzkum.kobliha.dev/studie/vlaky-pod-hranici/) | zastaveno | jen plán, kód nevznikl |
-| [prvni-predpovedi-pocasi](prvni-predpovedi-pocasi/) | [Uměl první předpovídač počasí víc než říct „zítra jako dnes“?](https://vyzkum.kobliha.dev/studie/prvni-predpovedi-pocasi/) | zastaveno | plán, kód, výsledky |
-| [meze-v-krajine](meze-v-krajine/) | [Kolik kilometrů mezí zmizelo z české krajiny?](https://vyzkum.kobliha.dev/studie/meze-v-krajine/) | zastaveno | plán, kód, výsledky |
-| [poplatky-bez-vyhlasky](poplatky-bez-vyhlasky/) | [Vybírají obce poplatky, ke kterým jim zanikla vyhláška?](https://vyzkum.kobliha.dev/studie/poplatky-bez-vyhlasky/) | zastaveno | plán, kód |
-| [stesti-losu](stesti-losu/) | [Je šťastný los na dráze tenisty znát i za pět let?](https://vyzkum.kobliha.dev/studie/stesti-losu/) | dopočítáno | plán, kód |
-| [zlevnovani](zlevnovani/) | [Zlevňuje dál to, co zlevňovalo doteď?](https://vyzkum.kobliha.dev/studie/zlevnovani/) | dopočítáno | plán, kód, výsledky |
-| [predpoved-na-zitrek](predpoved-na-zitrek/) | [Zlepšila se předpověď deště dřív, než přišly počítače?](https://vyzkum.kobliha.dev/studie/predpoved-na-zitrek/) | dopočítáno | plán, kód, výsledky |
+| [mapa-lodi](mapa-lodi/) | [How much sea does a faulty shipping map take away from wind turbines?](https://vyzkum.kobliha.dev/en/studies/ship-map/) | completed | plan, code, results |
+| [stalinuv-kalendar](stalinuv-kalendar/) | [Did the weather follow Stalin’s six-day week?](https://vyzkum.kobliha.dev/en/studies/stalins-calendar/) | completed | plan, code, results |
+| [losovani-voleb](losovani-voleb/) | [Does the mayor draw number one when their own office holds the draw?](https://vyzkum.kobliha.dev/en/studies/ballot-draw/) | completed | plan, code, results |
+| [mapa-sucha](mapa-sucha/) | [Does it matter who happens to be drawing the drought map?](https://vyzkum.kobliha.dev/en/studies/drought-map/) | stopped | plan, code, results |
+| [dotaznik-pisa](dotaznik-pisa/) | [Does the PISA questionnaire partly just capture pupils’ mood right after the test?](https://vyzkum.kobliha.dev/en/studies/pisa-questionnaire/) | stopped | plan, code, results |
+| [mraky-nad-spalenisti](mraky-nad-spalenisti/) | [Does a large forest fire change the cloud cover over the burnt land for years?](https://vyzkum.kobliha.dev/en/studies/clouds-over-burn-scars/) | stopped | plan, code, results |
+| [poradi-na-stk](poradi-na-stk/) | [At a roadworthiness test, does it matter which car went before yours?](https://vyzkum.kobliha.dev/en/studies/inspection-order/) | stopped | plan, code, results |
+| [konec-skladky](konec-skladky/) | [Does a landfill close in the year its operator reported?](https://vyzkum.kobliha.dev/en/studies/landfill-closure/) | stopped | plan, code, results |
+| [narozeniny-o-dvanact-dni](narozeniny-o-dvanact-dni/) | [How many people in the catalogue have a birthday shifted by twelve days?](https://vyzkum.kobliha.dev/en/studies/birthdays-twelve-days-off/) | stopped | plan, code, results |
+| [vlaky-pod-hranici](vlaky-pod-hranici/) | [Do Belgian trains arrive suspiciously often just under the delay limit?](https://vyzkum.kobliha.dev/en/studies/trains-under-the-limit/) | stopped | plan only, no code was written |
+| [prvni-predpovedi-pocasi](prvni-predpovedi-pocasi/) | [Could the first weather forecaster do better than “tomorrow, same as today”?](https://vyzkum.kobliha.dev/en/studies/first-weather-forecasts/) | stopped | plan, code, results |
+| [meze-v-krajine](meze-v-krajine/) | [How many kilometres of grassy field boundaries have vanished from the Czech countryside?](https://vyzkum.kobliha.dev/en/studies/field-boundaries/) | stopped | plan, code, results |
+| [poplatky-bez-vyhlasky](poplatky-bez-vyhlasky/) | [Do Czech municipalities collect fees whose bylaw has lapsed?](https://vyzkum.kobliha.dev/en/studies/fees-without-a-bylaw/) | stopped | plan, code |
+| [stesti-losu](stesti-losu/) | [Does a lucky draw still show in a tennis career five years later?](https://vyzkum.kobliha.dev/en/studies/luck-of-the-draw/) | completed | plan, code |
+| [zlevnovani](zlevnovani/) | [Do things that have been getting cheaper keep getting cheaper?](https://vyzkum.kobliha.dev/en/studies/falling-costs/) | completed | plan, code, results |
+| [predpoved-na-zitrek](predpoved-na-zitrek/) | [Did rain forecasts improve before computers arrived?](https://vyzkum.kobliha.dev/en/studies/forecast-for-tomorrow/) | completed | plan, code, results |
 
-Každá složka má README s výsledkem, zdroji dat, návodem a seznamem toho, co chybí. Zastavené studie jsou tu také: jejich hlavní výsledek nikdo nespočítal.
+Each folder has a README with the result, the data sources, instructions and a list of what is missing. Stopped studies are here too: nobody has calculated their main result.
 
-## Kdo to dělal
+The READMEs are in English. The plans, the code and its comments, and the names of files and columns stay in Czech. Each README summarises the plan and explains the main Czech names; the Czech plan is the binding one.
 
-Výpočty, kontroly, oponentury i texty připravily modely AI. „My“ znamená jednoho člověka a tyhle programy. Člověk vybírá otázky, schvaluje spuštění a rozhoduje, co se zveřejní. U žádné studie nemáme zapsáno, že by výpočet nebo čtení dat ověřil člověk. Studie neprošly recenzním řízením. Jak pracujeme, popisuje [web](https://vyzkum.kobliha.dev/jak-pracujeme/).
+## Who did this
 
-## Co čekat
+AI models prepared the calculations, the checks, the critiques and the texts. “We” means one person and these programs. A human chooses the questions, approves each run and decides what gets published. For none of the studies do we have a record of a human having verified the calculation or the reading of the data. The studies have not been peer reviewed. How we work is described on [the website](https://vyzkum.kobliha.dev/en/how-we-work/).
 
-- **Programy jsou ty, ze kterých vyšla čísla na webu.** Měnili jsme jen osobní cesty a věci nutné ke spuštění. U losování ve volbách jsme navíc vyňali jména dvou obcí, popisuje to jeho README. Kde program chybí, píše to README studie.
-- **Nejde o uhlazenou knihovnu.** Komentáře a názvy jsou česky, programy psala AI pro jedno použití.
-- **Plány jsou doslovné**, každé vynechané nebo upravené místo je v nich označené. „Majitel“ v nich znamená autora webu, „oponent“ jiný model AI. Odkazují i na interní zprávy a posudky, které tu nejsou.
-- **Historie začíná zveřejněním.** Kdy který plán vznikl, píšeme podle původního soukromého úložiště.
-- **Názvy složek v komentářích** mohou být původní: `sucho-autori` je `mapa-sucha`, `pisa-pisemka` je `dotaznik-pisa`, `stk-poradi` je `poradi-na-stk`, `skladky` je `konec-skladky`, `narozeniny-12-dni` je `narozeniny-o-dvanact-dni`, `vlaky-hranice` je `vlaky-pod-hranici`, `prvni-predpovedi` je `prvni-predpovedi-pocasi`, `meze` je `meze-v-krajine`, `poplatky-obci` je `poplatky-bez-vyhlasky`, `predpoved-zitra` je `predpoved-na-zitrek`.
-- **Stažená data tu nejsou.** Programy je ukládají do složky `data/`, kterou git vynechává.
+## What to expect
+
+- **The programs are the ones that produced the numbers on the website.** We changed only personal paths and things needed to run them. In the ballot draw study we also removed the names of two municipalities, as its README explains. Where a program is missing, the README of the study says so.
+- **This is not a polished library.** Comments and names are in Czech, and the programs were written by an AI for a single use.
+- **The plans are verbatim**, and every place left out or altered is marked in them. In them, “majitel” (owner) means the author of the website and “oponent” (critic) another AI model. They also refer to internal reports and assessments that are not here.
+- **The history starts with publication.** We state when each plan was written according to the original private repository.
+- **Folder names in comments** may be the original ones: `sucho-autori` is `mapa-sucha`, `pisa-pisemka` is `dotaznik-pisa`, `stk-poradi` is `poradi-na-stk`, `skladky` is `konec-skladky`, `narozeniny-12-dni` is `narozeniny-o-dvanact-dni`, `vlaky-hranice` is `vlaky-pod-hranici`, `prvni-predpovedi` is `prvni-predpovedi-pocasi`, `meze` is `meze-v-krajine`, `poplatky-obci` is `poplatky-bez-vyhlasky`, `predpoved-zitra` is `predpoved-na-zitrek`.
+- **Downloaded data are not here.** The programs save them to the folder `data/`, which git leaves out.
 
 ## Licence
 
-**MIT + No Capture (MITNC-1.1)**, celý text je v souboru [LICENSE](LICENSE). Kód je veřejně dostupný, licence ale není schválená OSI. Vylučuje firmy vyvíjející AI, které splní podmínky v jejím oddílu 2.
+**MIT + No Capture (MITNC-1.1)**, the full text is in the file [LICENSE](LICENSE). The code is publicly available, but the licence is not OSI-approved. It excludes companies developing AI that meet the conditions in its section 2.
 
-Licence platí pro vlastní kód, plány, texty a výsledky v tomto úložišti. **Neplatí** pro:
+The licence applies to our own code, plans, texts and results in this repository. It does **not apply** to:
 
-- zdrojová data třetích stran, ta mají vlastní podmínky uvedené v README každé studie,
-- `mraky-nad-spalenisti/vysledky/prelety.csv`: obsahuje informace pod [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada),
-- číselné výsledky v `mapa-lodi/` (`vysledek*.json`, `kontrola_evropa.json`, `vysledky/`, `prepocet/**/*.md`, `oponent-vysledku/vypis-testu.txt`): spočítané i z hranic © EuroGeographics, jen pro nekomerční užití,
-- převzatý kód: tři funkce v `mapa-lodi/tvary.py` pocházejí z PyPSA-Eur a zůstávají pod licencí MIT ([text](mapa-lodi/LICENSES/PyPSA-Eur-MIT.txt)).
+- source data of third parties, which have their own terms, given in the README of each study,
+- `mraky-nad-spalenisti/vysledky/prelety.csv`: contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada),
+- numerical results in `mapa-lodi/` (`vysledek*.json`, `kontrola_evropa.json`, `vysledky/`, `prepocet/**/*.md`, `oponent-vysledku/vypis-testu.txt`): calculated partly from boundaries © EuroGeographics, non-commercial use only,
+- third-party code: three functions in `mapa-lodi/tvary.py` come from PyPSA-Eur and remain under the MIT licence ([text](mapa-lodi/LICENSES/PyPSA-Eur-MIT.txt)).
 
-## Našli jste chybu?
+## Found a mistake?
 
-Kontakt je na [kobliha.dev](https://kobliha.dev). Opravu připíšeme ke studii i s datem.
+Contact details are at [kobliha.dev](https://kobliha.dev). We will add the correction to the study, with the date.

@@ -1,83 +1,103 @@
-# Vytáhne si starosta jedničku, když losuje jeho vlastní úřad?
+# Does the mayor draw number one when their own office holds the draw?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/losovani-voleb/](https://vyzkum.kobliha.dev/studie/losovani-voleb/) · dopočítáno, uzavřeno 24. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/ballot-draw/](https://vyzkum.kobliha.dev/en/studies/ballot-draw/) · completed, closed 24 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Přebytek jedniček jsme nenašli. Že bylo poctivé každé jednotlivé losování, to neznamená.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We did not find an excess of number ones. That does not mean every single draw was fair.
+
+| Needed | Result | Gap |
 |---|---|---|
-| aspoň 578 prvních míst | 562 | chybělo 16 |
+| at least 578 first places | 562 | short by 16 |
 
-Levý okraj je čistá náhoda, tedy 542 prvních míst. Teprve od 578 by to náhoda vyrobila nejvýš v pěti případech ze sta. Úřadující starostové jich měli 562.
+The left edge is pure chance, that is 542 first places. Only from 578 upwards would chance produce it in at most five cases in a hundred. Sitting mayors had 562.
 
-### Pravidla napsaná předem
+### Rules written in advance
 
-Zkouška na začátku ověřovala, jestli se na registry dá spolehnout. Tři podmínky prošly, čtvrtá ne, a otázka se proto zúžila: neptáme se proč, jen zda.
+The pilot at the start checked whether the registers can be relied on. Three conditions passed, the fourth did not, and so the question was narrowed: we do not ask why, only whether.
 
-| Pravidlo | Vyšlo | Verdikt |
+| Rule | Result | Verdict |
 |---|---|---|
-| Aspoň 90 ze 100 starostů rozpoznáno správně | 98 | prošlo |
-| S registrem nesouhlasí nejvýš 5 % protokolů | 0 z 25 | prošlo |
-| Aspoň 2 400 použitelných losování | 3 127 | prošlo |
-| Pořadí podání listin známé aspoň u 15 z 50 měst | 8 | neprošlo |
+| At least 90 of 100 mayors identified correctly | 98 | passed |
+| At most 5% of the records of the draw disagree with the register | 0 of 25 | passed |
+| At least 2,400 usable draws | 3,127 | passed |
+| Order in which the lists were submitted known for at least 15 of 50 towns | 8 | failed |
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že každé losování bylo náhodné. Jednotlivé případy v celku zaniknou.
-- Nic o konkrétní obci ani o konkrétním člověku. Jména nezveřejňujeme, protože z těchto dat nikoho podezírat nejde.
-- Nic o tom, kolik hlasů první místo přinese.
+- That every draw was random. Individual cases get lost in the total.
+- Anything about a particular municipality or a particular person. We do not publish names, because these data give no grounds for suspecting anyone.
+- Anything about how many votes first place brings.
 
-### Omezení
+### Limitations
 
-- Nevíme, kolik starostů pravidlo přehlédlo. U 452 losování žádného nenašlo; část z nich nejspíš nekandidovala.
-- Rok 2026 sám vyšel vysoko, 96 jedniček proti čekaným 79. Je to jeden z 12 vedlejších testů a závěr nemění.
-- Mimořádné volby jsme vynechali.
+- We do not know how many mayors the rule missed. In 452 draws it found none; some of them were most likely not standing.
+- The year 2026 on its own came out high, 96 number ones against an expected 79. It is one of 12 secondary tests and does not change the conclusion.
+- We left out elections held outside the regular term.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md). It stays in Czech word for word, because it is the evidence of what was decided in advance.
+
+- **Question.** Does the list with the sitting mayor get number 1 more often than chance would give, when the order is drawn by the office of the same municipality or city district?
+- **Measure.** The number of first places of the mayor’s list, without two municipalities known beforehand, against the exact distribution of chance (probability 1/k in each draw, k being the number of lists). One-sided test, 5% level.
+- **Conclusion.** p ≤ 0.05: first places do not match chance, with an independent recalculation required before publication. p > 0.05: we did not find an excess, which does not mean the draws were random; the 95% upper bound is stated.
+- **Second step.** Only if the main calculation gave p ≤ 0.05 were municipalities to be asked how they had held the draw. It did not, so the step was not taken.
+- **Safeguards.** One run with locked code and data. Only summaries are published, with no towns or people named as suspicious.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md` | konečný plán |
-| `kod/hlavni.py`, `kod/starosta.py`, `kod/spolecne.py` | hlavní výpočet a rozpoznání úřadujícího starosty |
-| `kod/01` až `kod/13` | stažení registrů a zkouška dat |
-| `vysledky/hlavni_vysledek.json` | výsledek jediného ostrého běhu |
-| `vysledky/zamek_hlavni.json` | otisky dat a původních programů před během |
-| ostatní `vysledky/*.json` | zkouška: počty, simulace, porovnání s protokoly |
+| `PLAN.md` | the final plan |
+| `kod/hlavni.py`, `kod/starosta.py`, `kod/spolecne.py` | main calculation and identification of the sitting mayor |
+| `kod/01` to `kod/13` | download of the registers and pilot of the data |
+| `vysledky/hlavni_vysledek.json` | result of the only full run |
+| `vysledky/zamek_hlavni.json` | fingerprints of the data and the original programs before the run |
+| other `vysledky/*.json` | pilot: counts, simulations, comparison with the records of the draws |
 
-**Kdy vznikl plán:** 24. 12. 2026 16:04; čtvrtá, konečná verze 17:36, výpočet 17:44. `PLAN.md` je konečná verze, změny proti předchozím popisuje na konci. Řádek „Stav“ přibyl po výsledku. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** 24 December 2026 16:04; fourth and final version 17:36, calculation 17:44. `PLAN.md` is the final version and describes the changes from the earlier ones at the end. The line “Stav” (status) was added after the result. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`hlavni` main, `starosta` mayor, `spolecne` shared functions, `stahni` download, `vyber_mest` selection of towns, `pouzitelna` usable draws, `protokoly` records of draws, `simulace` simulations, `uplnost` completeness, `zamek` lock.
+
+Fields in `vysledky/hlavni_vysledek.json`: `losovani` draws, `pozorovano` observed, `ocekavano` expected, `horni_mez_95` 95% upper bound, `odhad_podilu` estimated share, `nalez` finding, `zaver` conclusion, `vedlejsi` secondary calculations, `starosta_na_cisle_2` mayor at number 2, `po_volbach` election by election.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [Volební registry a číselníky ČSÚ](https://www.volby.cz/opendata/opendata.htm), 2006–2026 | ČSÚ, CC BY 4.0 |
+| [Election registers and code lists of the Czech Statistical Office](https://www.volby.cz/opendata/opendata.htm), 2006–2026 | Czech Statistical Office, CC BY 4.0 |
 
-Staženo: 24. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí.
+Downloaded: 24 December 2026. The data are not distributed here and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
 bash kod/01_stahni.sh
 uv run --project kod kod/hlavni.py --test
 ```
 
-Ostrý běh se podruhé nespustí, výsledek už existuje. Kdo ho chce zopakovat, smaže `vysledky/hlavni_vysledek.json` a `vysledky/zamek_hlavni.json`, spustí `kod/hlavni.py --zamek`, nový zámek uloží do gitu a pak spustí `kod/hlavni.py --ostry`.
+The full run will not start a second time, because the result already exists. To repeat it, delete `vysledky/hlavni_vysledek.json` and `vysledky/zamek_hlavni.json`, run `kod/hlavni.py --zamek`, commit the new lock to git and then run `kod/hlavni.py --ostry`.
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- **Jména dvou předem známých obcí** nezveřejňujeme, hlavní výpočet je vynechává. Bez nich program spočítá 3 198 losování a 567 jedniček (p = 0,13), tedy vedlejší výpočet, který je i v `hlavni_vysledek.json`. Se jmény v souboru `data/zname_obce.json` vyjde zveřejněných 562 z 3 191.
-- Pět programů (`02`, `03`, `07`, `12` a `hlavni.py`) se proto v pár řádcích liší od těch, které běžely. V zámku je z nich jen `hlavni.py`, jeho otisk tedy nesedí. Program 07 čte pořadová čísla pro druhé kolo hledání z `data/nejiste.txt`, který přiložený není (čísla na jednom řádku, oddělená mezerou).
-- **Ruční ověření** 100 starostů a protokolů z 50 měst: tabulky obsahují jména lidí a obcí, zveřejněné jsou jen součty. Programy 04 a 07 volaly vyhledávač, jehož výsledky se mění.
+- **We do not publish the names of the two municipalities known beforehand**, and the main calculation leaves them out. Without the names the program counts 3,198 draws and 567 number ones (p = 0.13), which is a secondary calculation also found in `hlavni_vysledek.json`. With the names in the file `data/zname_obce.json` it gives the published 562 out of 3,191.
+- Five programs (`02`, `03`, `07`, `12` and `hlavni.py`) therefore differ in a few lines from those that ran. Of these, only `hlavni.py` is in the lock, so its fingerprint does not match. Program 07 reads the serial numbers for the second round of searching from `data/nejiste.txt`, which is not included (numbers on one line, separated by a space).
+- **Manual check** of 100 mayors and of the records of draws from 50 towns: the tables contain names of people and municipalities, so only the totals are published. Programs 04 and 07 called a search engine whose results change.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Druhý program výsledek nepřepočítával, plán to žádal jen u nálezu. Kód prošel zkouškou s náhodnými čísly.
-- **Oponent:** Verdikt před spuštěním: spustit po úpravách. Čtyři nutné úpravy jsou v plánu.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** A second program did not recalculate the result; the plan required that only for a finding. The code passed a trial with random numbers.
+- **Critic:** Verdict before the run: run after changes. The four necessary changes are in the plan.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.

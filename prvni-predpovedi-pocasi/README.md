@@ -1,85 +1,106 @@
-# Uměl první předpovídač počasí víc než říct „zítra jako dnes“?
+# Could the first weather forecaster do better than “tomorrow, same as today”?
 
-Studie na webu: [vyzkum.kobliha.dev/studie/prvni-predpovedi-pocasi/](https://vyzkum.kobliha.dev/studie/prvni-predpovedi-pocasi/) · zastaveno, uzavřeno 25. 12. 2026
+Česky: [README.cs.md](README.cs.md)
 
-## Výsledek
+Study on the website: [vyzkum.kobliha.dev/en/studies/first-weather-forecasts/](https://vyzkum.kobliha.dev/en/studies/first-weather-forecasts/) · stopped, closed 25 December 2026
 
-Stejně jako na webu:
+## Result
 
-> Nevíme. Staré listy se přečíst dají, ale výpočet neprošel vlastní kontrolou, a tak jsme ho na skutečná data nepustili.
+As on the website:
 
-| Potřeba | Vyšlo | Rozdíl |
+> We don’t know. The old sheets can be read, but the calculation did not pass its own check, so we did not let it loose on the real data.
+
+| Needed | Result | Gap |
 |---|---|---|
-| odchylka nejvýš ±1 bod | 1,4 bodu v nejhorším případě | nepřesné o dvě pětiny víc, než smělo být |
+| deviation of at most ±1 point | 1.4 points in the worst case | error two fifths larger than allowed |
 
-Vymyslíme si předpovídače, který zná jen obvyklý vítr. Ten nemá porazit nikoho, jeho náskok má být nula, nejvýš ±1 bod. Ve třech umělých počasích měl 1,2, 1,4 a 0,8. Tečka ukazuje ten nejhorší případ.
+We invent a forecaster who knows only the usual wind. He should not beat anyone; his lead should be zero, within ±1 point. In three versions of artificial weather it was 1.2, 1.4 and 0.8. The dot shows the worst case.
 
-### Pravidla napsaná předem
+### Rules written in advance
 
-Nejdůležitější z nich. První tři se měřily na starých listech, ostatní na umělém počasí.
+The most important of them. The first three were measured on the old sheets, the others on artificial weather.
 
-| Pravidlo | Vyšlo | Verdikt |
+| Rule | Result | Verdict |
 |---|---|---|
-| Dva přepisy předpovědi se shodnou aspoň v 90 % | 91,1 % | prošlo |
-| Dva přepisy ranního větru se shodnou aspoň v 90 % | 100 % | prošlo |
-| Směr je použitelný aspoň v 70 % předpovědí | 89 % | prošlo |
-| Zachytitelný rozdíl nejvýš 6 bodů | nejvýš 5,8 | prošlo |
-| Interval obsahuje pravdu v 92–98 % pokusů | 94–97 % | prošlo |
-| Kdo zná jen obvyklý vítr, vyjde do ±1 bod | až 1,4 | neprošlo |
+| Two transcriptions of a forecast agree for at least 90% | 91.1% | passed |
+| Two transcriptions of the morning wind agree for at least 90% | 100% | passed |
+| The direction is usable in at least 70% of forecasts | 89% | passed |
+| Detectable difference at most 6 points | at most 5.8 | passed |
+| The interval contains the truth in 92–98% of trials | 94–97% | passed |
+| Someone who knows only the usual wind comes out within ±1 point | up to 1.4 | failed |
 
-### Co z toho neplyne
+### What does not follow from this
 
-- Že FitzRoy předpovídal špatně, ani že dobře. Úspěšnost nikdo nespočítal.
-- Nic o jeho výstrahách před bouřkami. Ty jsme nezkoumali.
-- Že otázka nemá odpověď. S jinou kontrolou by šlo začít znovu, ale s novým plánem.
+- That FitzRoy forecast badly, or that he forecast well. Nobody calculated the success rate.
+- Anything about his storm warnings. We did not examine those.
+- That the question has no answer. With a different check it would be possible to start again, but with a new plan.
 
-### Omezení
+### Limitations
 
-- Předpověď platila na celý den, měření je z osmi ráno. I dobrý předpovídač by na tom část bodů ztratil.
-- Na některých listech jsou barevné opravy. Zda vznikly před vydáním, nebo až odpoledne, nevíme.
-- Listy četly jen programy, člověk zatím žádný.
+- The forecast applied to the whole day; the measurement is from eight in the morning. Even a good forecaster would lose some points on that.
+- Some sheets have corrections in colour. We do not know whether they were made before publication or only in the afternoon.
+- Only programs have read the sheets, no human so far.
 
-## Co je ve složce
+## The plan in brief
 
-| Soubor | Obsah |
+This is a summary in English. The binding version is the Czech original, [PLAN.md](PLAN.md), [zkouska-2/PLAN.md](zkouska-2/PLAN.md) and [zkouska-1/PLAN.md](zkouska-1/PLAN.md). They stay in Czech word for word, because they are the evidence of what was decided in advance.
+
+- **Question.** Did Robert FitzRoy determine the wind direction at 8 o’clock the next morning better than a simple rule?
+- **Measure.** δ is FitzRoy’s share of hits minus the share of a rival that combines “tomorrow as today” with the usual wind for the month, always with an equally wide sector.
+- **Conclusion.** A 95% interval without zero means better or worse, and “slightly” if the whole 90% interval stays within 5 points. If it includes zero: “practically the same” when the whole 90% interval is within ±5 points, otherwise undecided. Safeguards for corrected fields and air pressure can turn the conclusion into undecided.
+- **Limits on artificial weather.** Reversed directions within 0.5 points, a forecaster who knows only the usual wind within ±1 point, smallest detectable difference up to 6 points, bias up to 1 point and coverage of 92–98%.
+- **Rule.** An error in the code may be corrected once. If a limit fails after that: stop. The supplement of 25 December 2026 records the single permitted correction before it was run.
+- **Earlier versions.** The first pilot ended because two transcriptions agreed on only 43% of forecasts. The second met all eleven of its limits. The third plan followed the critic’s assessment and added the condition that then failed.
+
+## What is in the folder
+
+| File | Contents |
 |---|---|
-| `PLAN.md`, `zkouska-2/PLAN.md`, `zkouska-1/PLAN.md` | třetí, druhý a první plán |
-| `PRAVIDLA-TEXTU.md` | jak se text předpovědi převede na čísla |
-| `kod/` | programy druhé zkoušky a zkoušek na umělém počasí; hlavní test na skutečných datech neběžel |
-| `zkouska-1/` | programy, pravidla a výsledky první zkoušky (43 %) |
-| `vysledky/zkouska2.json` | shoda přepisů ve druhé zkoušce (91,1 %) |
-| `vysledky/umela-3-po-oprave.json` | podmínka, která neprošla (1,2, 1,4 a 0,8 bodu) |
-| `losovani.csv` | vylosované dny pro ostrý běh |
+| `PLAN.md`, `zkouska-2/PLAN.md`, `zkouska-1/PLAN.md` | third, second and first plan |
+| `PRAVIDLA-TEXTU.md` | how the text of a forecast is converted into numbers |
+| `kod/` | programs of the second pilot and of the tests on artificial weather; the main test did not run on real data |
+| `zkouska-1/` | programs, rules and results of the first pilot (43%) |
+| `vysledky/zkouska2.json` | agreement between transcriptions in the second pilot (91.1%) |
+| `vysledky/umela-3-po-oprave.json` | the condition that was not met (1.2, 1.4 and 0.8 points) |
+| `losovani.csv` | days drawn for the full run |
 
-**Kdy vznikl plán:** první plán 24. 12. 2026 22:58 (`zkouska-1/PLAN.md`), druhý 25. 12. 2:33 (`zkouska-2/PLAN.md`), třetí 3:58 a doplněk 4:09 (`PLAN.md`), konec 4:18. Časy jsou z původního soukromého úložiště. Tahle veřejná historie je mladší a sama to nedokazuje.
+**When the plan was written:** first plan 24 December 2026 22:58 (`zkouska-1/PLAN.md`), second 25 December 2:33 (`zkouska-2/PLAN.md`), third 3:58 and supplement 4:09 (`PLAN.md`), end 4:18. The times come from the original private repository. This public history is younger and does not prove them on its own.
+
+### Czech names
+
+Programs and result files keep their Czech names. The main ones:
+
+`PRAVIDLA-TEXTU` rules for the text, `losovani` random draw, `prepis` transcription, `rozhodci` arbiters, `rozrizni` cutting the images, `shoda` agreement, `tlak` pressure, `vitr` wind, `umela` artificial weather, `vyhodnot` evaluation, `zkouska` pilot, `po-oprave` after the correction, `pred-opravou` before the correction.
+
+Columns in `losovani.csv`: `mesic` month, `poradi` order, `datum` date, `skupina` group (`hlavni` main). In `vysledky/umela-3-po-oprave.json`: `chyba` error, `kryti` coverage, `zkresleni` bias, `prumer` mean, `obvykly` a forecaster who knows only the usual wind, `mdd` smallest detectable difference.
 
 ## Data
 
-| Zdroj | Licence a podmínky |
+| Source | Licence and terms |
 |---|---|
-| [Denní zprávy o počasí](https://digital.nmla.metoffice.gov.uk/SO_8b73c30c-dd68-462a-8046-596fb60ef9be/) | Met Office, Open Government Licence |
-| [Tlak vzduchu ze stejných let](https://zenodo.org/records/11001125) | Zenodo, CC BY 4.0 |
+| [Daily weather reports](https://digital.nmla.metoffice.gov.uk/SO_8b73c30c-dd68-462a-8046-596fb60ef9be/) | Met Office, Open Government Licence |
+| [Air pressure from the same years](https://zenodo.org/records/11001125) | Zenodo, CC BY 4.0 |
 
-Staženo: 24. a 25. 12. 2026. Data se tu nešíří a licence tohoto úložiště pro ně neplatí.
+Downloaded: 24 and 25 December 2026. The data are not distributed here and the licence of this repository does not apply to them.
 
-## Jak výpočet spustit
+## How to run the calculation
 
-Příkazy se spouštějí z této složky. Potřeba je [uv](https://docs.astral.sh/uv/).
+Run the commands from this folder. You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
-uv run --no-project --with numpy --with pillow python kod/umela.py   # umělé počasí, data nepotřebuje
+uv run --no-project --with numpy --with pillow python kod/umela.py   # artificial weather, needs no data
 ```
 
-Listy se stahují ručně v prohlížeči po měsících do `data/`. Přepisy volaly jazykové modely přes nástroje `omp` a `agy`.
+The sheets are downloaded by hand in a browser, month by month, to `data/`. The transcriptions called language models through the tools `omp` and `agy`.
 
-## Co chybí a co se nedá zopakovat
+## What is missing and what cannot be repeated
 
-- **Přepisy listů** se neuložily do historie verzí a přiložené nejsou, zůstaly jen součty. Nový přepis stejnými modely nemusí vyjít stejně.
-- Úspěšnost FitzRoyových předpovědí nikdo nespočítal.
+- **The transcriptions of the sheets** were not saved to version history and are not included; only totals remain. A new transcription by the same models may not come out the same.
+- Nobody has calculated the success rate of FitzRoy’s forecasts.
 
-## Kdo to připravil a zkontroloval
+## Who prepared and checked it
 
-- **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Žádný. Studie skončila před hlavním výpočtem.
-- **Oponent:** Verdikt: spustit po opravách. Opravy jsou hotové, jedna z nových podmínek ale neprošla.
-- **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.
+- **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
+- **Independent recalculation:** None. The study ended before the main calculation.
+- **Critic:** Verdict: run after corrections. The corrections have been made, but one of the new conditions was not met.
+- **What a human verified:** So far we have no record of a human having verified anything in this study with their own hands.
