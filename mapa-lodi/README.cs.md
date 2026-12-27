@@ -8,7 +8,7 @@ Studie na webu: [vyzkum.kobliha.dev/studie/mapa-lodi/](https://vyzkum.kobliha.de
 
 Stejně jako na webu:
 
-> Evropský energetický model PyPSA-Eur kvůli ní předem škrtne asi 40 % moře, které by jinak pro větrníky připadalo v úvahu. Skutečný provoz by při stejném prahu neškrtl skoro nic. Výsledek modelu se ale opravou při zhruba dnešní spotřebě elektřiny skoro nezmění, větší spotřebu teprve počítáme.
+> Evropský energetický model PyPSA-Eur kvůli ní předem škrtne asi 40 % moře, které by jinak pro větrníky připadalo v úvahu. Skutečný provoz by při stejném prahu neškrtl skoro nic. Výsledek modelu se ale opravou při zhruba dnešní spotřebě elektřiny skoro nezmění. Při dvojnásobné vyšlo v nejlevnějším řešení víc větru na moři, předpověď to ale není.
 
 | Potřeba | Vyšlo | Rozdíl |
 |---|---|---|
@@ -20,7 +20,7 @@ Stejně jako na webu:
 
 - Že je vyřazené moře volné pro větrníky. Lodím se vyhnout musí, jen podle správné mapy.
 - Že chyba mění účty za elektřinu. Modelová cena není cena pro domácnost, chybí v ní daně, distribuce i obchodníci.
-- Že na mapě nezáleží. Vyzkoušeli jsme jen samotnou elektřinu a zhruba dnešní spotřebu. S teplem, dopravou a výrobou vodíku může být moře potřeba víc.
+- Že na mapě nezáleží. Vyzkoušeli jsme jen samotnou elektřinu, se zhruba dnešní a s dvojnásobnou spotřebou. S teplem, dopravou a výrobou vodíku může být vliv větší i menší.
 - Že je mapa v pořádku. Opravit se má tak jako tak.
 - Že jsou špatně studie, které model používají. Mohly mít jiné nastavení nebo jinou spotřebu.
 - Nic o zemích mimo tabulku. Chybí třeba Turecko, Ukrajina a Island.
@@ -30,7 +30,7 @@ Stejně jako na webu:
 - Jak čísla v mapě vznikla, nevíme jistě. Počítadlo je vysvětlení, které na ně sedí.
 - Evropská mapa EMODnet taky není pravda sama. Nula v ní může znamenat špatný příjem signálu, ve Finsku jich je 7,8 %.
 - Model počítá po menších oblastech. Vyřazená plocha se tím změní nejvýš o 0,7 % moře, ve Slovinsku o 1,0 %.
-- Pokus s modelem má jeden rok počasí a celou Evropu shrnuje do 50 bodů sítě. O konkrétním moři nic neříká.
+- Pokus s modelem má jeden rok počasí, 2013, a celou Evropu shrnuje do 50 bodů sítě. O konkrétním moři nic neříká.
 - Práh 3 hodiny pro rušné moře pochází z cizí studie. Podle ní šlo o hodiny za rok, ne za měsíc. Proto uvádíme i ostatní prahy.
 
 ## Co je ve složce
@@ -81,13 +81,13 @@ Rychlá ukázka vady jen pro Dánsko je v [`ukazka/`](ukazka/README.md).
 
 ## Co chybí a co se nedá zopakovat
 
-- **Pokus s modelem evropské elektřiny.** Čísla z oddílu „Změnila by oprava výsledek?“ (57,2 a 58,2 GW, 0,02 % nákladů a další) z těchto programů nevzešla. Ten výpočet ještě běží a jeho program tu není.
+- **Pokus s modelem evropské elektřiny.** Čísla z oddílů „Změnila by oprava výsledek?“ (57,2 a 58,2 GW, 0,02 % nákladů a další) a „A při dvojnásobné spotřebě?“ (122,6 a 144,4 GW, −0,11 % nákladů a další) z těchto programů nevzešla. Výpočet je hotový, jeho program tu ale není.
 - **Program bodového přepočtu 25 zemí** se neuložil. Jsou tu jen jeho čísla (`prepocet/bodovy/`), první běh měl chybu na severním okraji a druhý ji opravuje.
 - Soubory s daty se nešíří. Otisky použitých souborů jsou v `kontrola_vstupu.json`; s jiným souborem se výpočet zastaví.
 
 ## Kdo to připravil a zkontroloval
 
 - **Příprava:** Výpočty, kontroly i text připravily modely AI podle zadání autora.
-- **Nezávislý přepočet:** Čísla sedí, formálně ale přepočet neprošel celý. Dánsko a Řecko spočítal jiný program od začátku do konce, rozdíl je nejvýš 0,013 %. Všech 25 zemí prošel hrubší výpočet z bodů a podíl vyřazeného moře se v žádné neliší o víc než 0,49 bodu. Pravidlo ale chtělo i shodu plochy moře do 1 % v každé zemi. Bulharsko a Bosna ho o kousek nesplnily, a tak verdikt zní „nesouhlasí“. Pokus s modelem elektřiny zatím nezávislý přepočet nemá.
-- **Oponent:** Verdikt: obstojí po úpravě textu. Úpravy jsou zapracované. U pokusu s modelem elektřiny posoudil zatím jen plán, výsledek ne.
+- **Nezávislý přepočet:** Čísla sedí, formálně ale přepočet neprošel celý. Dánsko a Řecko spočítal jiný program od začátku do konce, rozdíl je nejvýš 0,013 %. Všech 25 zemí prošel hrubší výpočet z bodů a podíl vyřazeného moře se v žádné neliší o víc než 0,49 bodu. Pravidlo ale chtělo i shodu plochy moře do 1 % v každé zemi. Bulharsko a Bosna ho o kousek nesplnily, a tak verdikt zní „nesouhlasí“. Výsledky pokusu s modelem elektřiny přepočítala z uložených výstupů jiná instance AI a čísla jí vyšla stejně. Samotné běhy modelu nikdo neopakoval.
+- **Oponent:** Verdikt: obstojí po úpravě textu. Úpravy jsou zapracované. Výsledek pokusu s modelem elektřiny dostal stejný verdikt. Doplňkové běhy posoudila tatáž instance AI, která je navrhla, jejich volbu tedy nikdo nezávislý neposoudil.
 - **Co ověřil člověk:** Zatím nemáme zapsáno, že by něco z této studie ověřil člověk vlastníma rukama.

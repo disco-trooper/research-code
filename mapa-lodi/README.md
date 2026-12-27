@@ -8,7 +8,7 @@ Study on the website: [vyzkum.kobliha.dev/en/studies/ship-map/](https://vyzkum.k
 
 As on the website:
 
-> Because of the faulty map, the European energy model PyPSA-Eur rules out in advance about 40% of the sea that would otherwise be considered for wind turbines. At the same threshold, real traffic would rule out almost nothing. At roughly today’s electricity consumption, though, correcting the map hardly changes the model’s result; we are still running the model with higher consumption.
+> Because of the faulty map, the European energy model PyPSA-Eur rules out in advance about 40% of the sea that would otherwise be considered for wind turbines. At the same threshold, real traffic would rule out almost nothing. At roughly today’s electricity consumption, though, correcting the map hardly changes the model’s result. With double the consumption, the cheapest solution had more offshore wind, but that is not a forecast.
 
 | Needed | Result | Gap |
 |---|---|---|
@@ -20,7 +20,7 @@ That the map is faulty is certain even without the line. The line belongs to a d
 
 - That the excluded sea is free for wind turbines. They do have to keep clear of ships, but on the basis of a correct map.
 - That the error changes electricity bills. The modelled price is not a household price; it leaves out taxes, distribution and suppliers.
-- That the map does not matter. We tested only electricity on its own and roughly today’s consumption. With heating, transport and hydrogen production, more sea may be needed.
+- That the map does not matter. We tested only electricity on its own, with roughly today’s consumption and with double the consumption. With heating, transport and hydrogen production, the effect may be larger or smaller.
 - That the map is fine. It should be corrected either way.
 - That the studies using the model are wrong. They may have had different settings or different consumption.
 - Anything about countries outside the table. Turkey, Ukraine and Iceland, for example, are missing.
@@ -30,7 +30,7 @@ That the map is faulty is certain even without the line. The line belongs to a d
 - We do not know for certain how the numbers in the map came about. A counter is an explanation that fits them.
 - The European EMODnet map is not the truth itself either. A zero in it can mean poor signal reception; in Finland zeros make up 7.8%.
 - The model calculates in smaller regions. That changes the excluded area by at most 0.7% of the sea, and by 1.0% in Slovenia.
-- The experiment with the model uses one year of weather and condenses all of Europe into 50 grid nodes. It says nothing about any particular sea.
+- The experiment with the model uses one year of weather, 2013, and condenses all of Europe into 50 grid nodes. It says nothing about any particular sea.
 - The threshold of 3 hours for busy sea comes from someone else’s study. According to that study it was hours per year, not per month. That is why we also give the other thresholds.
 
 ## The plan in brief
@@ -101,13 +101,13 @@ A quick demonstration of the fault, for Denmark only, is in [`ukazka/`](ukazka/R
 
 ## What is missing and what cannot be repeated
 
-- **The experiment with the model of European electricity.** The numbers in the section “Would the correction change the result?” (57.2 and 58.2 GW, 0.02% of costs and others) did not come from these programs. That calculation is still running and its program is not here.
+- **The experiment with the model of European electricity.** The numbers in the sections “Would the correction change the result?” (57.2 and 58.2 GW, 0.02% of costs and others) and “And with double the consumption?” (122.6 and 144.4 GW, −0.11% of costs and others) did not come from these programs. The calculation is finished, but its program is not here.
 - **The program for the point-based recalculation of 25 countries** was not saved. Only its numbers are here (`prepocet/bodovy/`); the first run had an error on the northern edge and the second one corrects it.
 - The data files are not distributed. Fingerprints of the files used are in `kontrola_vstupu.json`; with a different file the calculation stops.
 
 ## Who prepared and checked it
 
 - **Preparation:** AI models prepared the calculations, the checks and the text to the author’s brief.
-- **Independent recalculation:** The numbers agree, but formally the recalculation did not pass in full. Denmark and Greece were calculated from start to finish by a different program, and the difference is at most 0.013%. All 25 countries went through a coarser calculation from points, and the share of excluded sea does not differ by more than 0.49 points in any of them. But the rule also required the sea area to agree to within 1% in every country. Bulgaria and Bosnia narrowly missed that, so the verdict is “does not agree”. The experiment with the electricity model has no independent recalculation yet.
-- **Critic:** Verdict: stands after changes to the text. The changes have been made. For the experiment with the electricity model it has so far assessed only the plan, not the result.
+- **Independent recalculation:** The numbers agree, but formally the recalculation did not pass in full. Denmark and Greece were calculated from start to finish by a different program, and the difference is at most 0.013%. All 25 countries went through a coarser calculation from points, and the share of excluded sea does not differ by more than 0.49 points in any of them. But the rule also required the sea area to agree to within 1% in every country. Bulgaria and Bosnia narrowly missed that, so the verdict is “does not agree”. The results of the experiment with the electricity model were recalculated from the saved outputs by a different AI instance, which got the same numbers. Nobody has repeated the model runs themselves.
+- **Critic:** Verdict: stands after changes to the text. The changes have been made. The result of the experiment with the electricity model received the same verdict. The extra runs were assessed by the same AI instance that proposed them, so nobody independent has assessed the choice of runs.
 - **What a human verified:** So far we have no record of a human having personally verified anything in this study.
